@@ -1,0 +1,23 @@
+# v0.3: tre generatori lunghi (2026-11-27). 5.529.600 pezzi = 43.200 passi x 128, ricetta migliore,
+# 12 strati normali, seed 42, curva a coseno (quella usata finora).
+#   NOI   = tokenizer nostro del mix (480.000 passi), generatore sul mix
+#   PONTE = stesso tokenizer, generatore solo sugli inizi delle storie TinyStories
+#   LORO  = tokenizer ufficiale (release di ottobre 2026), generatore su TinyStories
+# Regola di lettura: docs/esperimenti/2026-11-27_v03-generatori-lunghi.md
+nome: 2026-11-27_v03-generatori-lunghi
+riferimento: LORO
+rumore: [UFF_409k_s42, UFF_409k_s43]
+base_overrides:
+  - train.steps=43200
+  - train.accum=8
+  - train.warmup=2160
+  - train.eval_every=2160
+  - train.log_every=50
+  - train.keep_ckpts=2
+  - train.ckpt_every_minutes=5
+runs:
+  - {id: UFF_409k_s42, run: gen-tokuff_409600_3200x128_c50_lr1e-3_flex_s42, descr: "ufficiale, 409.600 storie (v0.1)", overrides: [train.seed=42]}
+  - {id: UFF_409k_s43, run: gen-tokuff_409600_3200x128_c50_lr1e-3_flex_s43, descr: "ufficiale, 409.600 storie, seed 43 (v0.1)", overrides: [train.seed=43]}
+  - {id: NOI, descr: "tokenizer nostro del mix, generatore sul mix", overrides: [train.seed=42, base_config=runs/mytok-12std-dati-rv-mix_122880000_480000x256_s42/export/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4]}
+  - {id: PONTE, descr: "tokenizer nostro del mix, generatore sugli inizi TinyStories", overrides: [train.seed=42, base_config=runs/mytok-12std-dati-rv-mix_122880000_480000x256_s42/export/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, data.solo_fonte=0, data.solo_inizi=true, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4]}
+  - {id: LORO, descr: "tokenizer ufficiale, generatore su TinyStories", overrides: [train.seed=42, data.codes_file=data/processed/tinystories_codes_official_L128.u16, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4]}

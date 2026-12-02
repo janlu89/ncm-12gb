@@ -1,20 +1,20 @@
 # Experiment log
 
 *Training a Next-Concept Model on a single 12 GB GPU* — Gianluca Meola. NCM paper: arXiv 2610.14162.
-All experiments of 2026-11-16 to 2026-11-23, in chronological order (sections 1-16: v0.1; sections 17-22: added in v0.2). Data: `results/runs/<run>/`, `results/runs_index.csv`, cycle tables in `results/runs/_cicli/`.
+All experiments of 2026-11-16 to 2026-11-30, in chronological order (sections 1-16: v0.1; sections 17-22: added in v0.2; sections 23-27: added in v0.3). Data: `results/runs/<run>/`, `results/runs_index.csv`, cycle tables in `results/runs/_cicli/`.
 
 ## How the experiments were run
 
-- One RTX 3080 Ti (12 GB); TinyStories, 128 BPE tokens per story; generator of 88.6M parameters for the standard 12-level configuration (other level counts change the parameter count).
+- One RTX 3080 Ti (12 GB); TinyStories, 128 BPE tokens per story; generator of 88.6M parameters for the standard 12-level configuration (other level counts change the parameter count). Sections 23-27 (v0.3) also use a mixed dataset of TinyStories, SimpleStories and Cosmopedia stories cut into pieces of at most 128 tokens, with its own BPE; there "stories seen" counts pieces, and Gen. PPL values of generators trained on different data are not comparable with each other.
 - Comparisons only at the same number of stories seen (standard: 51,200 = 400 steps × 128), same data order, one variable changed.
 - Gen. PPL = generative perplexity with GPT-2 large on 1,280 generated samples = 256 × 5 sampling seeds; "±" is the standard deviation over those 5 seeds. Lower is better.
 - Entropy of the generated text is a guard: not more than 0.1 below the reference, otherwise a low Gen. PPL may just be repetitive text.
 - Thresholds, from the seed noise measured at 51,200 stories (2.4% per run): 6.7% between single runs, 4.7% between means of two seeds. The first cycles used earlier thresholds, given in their sections.
 - "Seed" = model initialisation/training seed (42, 43); the data order is fixed.
 - "Official tokenizer" and "official generator" = the authors' TinyStories release of 14-16 October 2026 (`hazyresearch/ncm-checkpoints`, revision `d342ce8aaea58830eef3b8ad473664673e41f692`), in every section. The authors replaced these files on 23 November 2026; the new release was not evaluated.
-- The verdict line at the bottom of each cycle table in `results/runs/_cicli/` applies an automatic 5% single-run rule against the cycle's reference run (and may compare different seeds); it is a screening aid, not the decision rule. Decisions use the rules stated in each section below.
-- Decision rules were written before looking at the data. Gen. PPL decides; validation loss and reconstruction are reported only, and losses are not comparable across tokenizers.
-- All trainings are short: the paper (Tables 5-6) reports training its tokenizer on about 123 million stories and its generator on 102 million (budgets reported in the paper, not stated separately for the released checkpoints); my longest runs saw 9.8 million and 409,600.
+- The verdict line at the bottom of each cycle table in `results/runs/_cicli/` applies an automatic 5% single-run rule against the cycle's reference run (and may compare different seeds); it is a screening aid, not the decision rule. Decisions use the rules stated in each section below. In the v0.3 tables it also compares runs trained on different data: the "MIGLIORA" lines of `2026-11-24_mix-f1b.md` and `2026-11-24_mix-tok-lungo.md` for the rows trained on TinyStories openings set them against a reference trained on the mix and mean nothing; the one for code corruption was not confirmed at a meaningful budget (section 25).
+- Decision rules were written before looking at the data. Exceptions in v0.3: sections 25-27 list a rule that was not followed, a reading changed after a value was known, and a planned confirmation that was not run. Gen. PPL decides; validation loss and reconstruction are reported only, and losses are not comparable across tokenizers.
+- All trainings are short: the paper (Tables 5-6) reports training its tokenizer on about 123 million stories and its generator on 102 million (budgets reported in the paper, not stated separately for the released checkpoints); my longest runs saw 9.8 million and 409,600 in v0.1 and v0.2. In v0.3 one tokenizer sees 122.88 million pieces of the mixed dataset and three generators 5.53 million texts.
 
 ## Glossary
 
@@ -38,6 +38,11 @@ All experiments of 2026-11-16 to 2026-11-23, in chronological order (sections 1-
 | applied layers | Transformer layers evaluated per forward pass; a repeated block counts once per repetition. Averaged over the training steps it is used as a compute proxy, not a FLOP count |
 | `-pNNNN`, `-ts43` | Generator on a tokenizer snapshot at step NNNN; on a tokenizer trained with seed 43 |
 | codes in use | Distinct codes chosen on 4,096 validation stories, out of 4,096 per level (`codici_usati`) |
+| mix, piece (v0.3) | The mixed dataset (TinyStories + SimpleStories + Cosmopedia stories, own BPE of 8,192 tokens); a piece is one training row: at most 128 consecutive tokens of a story. 26.7% of the pieces open a story |
+| `-mix`, `-corr`, `-bil` | Tokenizer trained on the mix; with code corruption during its training; with the three sources drawn in equal shares |
+| `ts-inizi` | Generator trained only on the pieces of the mix that open a TinyStories story (`data.solo_fonte=0 data.solo_inizi=true`) |
+| official / bridge / mixed (LORO / PONTE / NOI in the cycle table) | The three long generators of section 27: official tokenizer on TinyStories; our mixed-data tokenizer with a generator on TinyStories openings; our tokenizer with a generator on the whole mix |
+| real text | Gen. PPL of real training pieces, measured with `evaluation/genppl_testo_vero.py`: 8.57 for TinyStories (official BPE), against 9.67 reported in the paper |
 | live codes | Codes whose usage statistic in the codebook is at least 0.1 |
 | perfect stories | Perfectly reconstructed validation stories (`sequenze_perfette`) |
 | cycle | Runs compared in one table (`configs/cicli/`); `_interrotta`, `_annullata` = interrupted, cancelled, never used |
@@ -98,7 +103,7 @@ Step-12 loss 8.2682213783 in all three. Stop-file pause on a 400-step run: stopp
 | Official, as reported in the paper | 15.41 | — | 3.98 |
 | 300-step run | 214.07 | 5.24 | 3.890 |
 
-- **Conclusion.** The script learns; fine levels learn much faster than coarse ones (L1, L2 almost flat). The acceptance test passed at its upper edge. The +1.2 from the paper is unexplained (unverified guesses: library version, sampling differences); all later comparisons refer to my 16.58. (Added in v0.2: the authors replaced this checkpoint on 23 November 2026 and report 15.40 for the new release in their commit message; not remeasured here.) Sampling-seed noise is about 3% of the value. Nothing can be extrapolated from 300 steps (the learning rate had already reached its minimum). Unverified: with an unweighted per-code loss level 1 is 8/640 of the loss, so coarse levels get little signal.
+- **Conclusion.** The script learns; fine levels learn much faster than coarse ones (L1, L2 almost flat). The acceptance test passed at its upper edge. The +1.2 from the paper is unexplained (unverified guesses: library version, sampling differences); all later comparisons refer to my 16.58. (Added in v0.2: the authors replaced this checkpoint on 23 November 2026 and report 15.40 for the new release in their commit message; not remeasured here. Corrected in v0.3: the 15.40 belongs to the first of three commits of that day, `64de807f`; the current files, `171e156f`, come with no score.) Sampling-seed noise is about 3% of the value. Nothing can be extrapolated from 300 steps (the learning rate had already reached its minimum). Unverified: with an unweighted per-code loss level 1 is 8/640 of the loss, so coarse levels get little signal.
 
 ## 4. Cycles 1 and 2: input corruption and FlexAttention
 
@@ -549,9 +554,190 @@ End to end, including validation and compilation, uninterrupted looped runs took
 
   Prior work: growing a looped transformer by increasing the number of loops during training is not new; Chen et al. (2026, arXiv:2609.19107) state that looping "provides a mechanism for model growth, by increasing the number of loops during training", and UpLoop (Liang et al. 2026, arXiv:2610.41720) grows depth by copying learned layers and later loops a shared middle block. Depth growth by stacking goes back to Gong et al. (2019) and Du et al. (2024). What is new here is only the measurement on an NCM generator at this budget on a 12 GB GPU.
 
+## 23. A mixed dataset and its BPE
+
+*2026-11-23 · new in v0.3*
+
+- **Question.** Can a dataset several times larger than TinyStories be prepared on the study machine in the format the training code already reads, with a BPE vocabulary of its own that the upstream code encodes in exactly the same way?
+- **Setup.** Three sources: TinyStories (the authors' pre-tokenised files, decoded back to text with their BPE; apparently TinyStoriesV2-GPT4, inferred from the number of stories; licence CDLA-Sharing-1.0), SimpleStories (`SimpleStories/SimpleStories`, Finke et al., 2025, arXiv:2504.09184, MIT; column `story`, its `test` split used as validation) and the `stories` subset of Cosmopedia (`HuggingFaceTB/cosmopedia`, Apache-2.0; column `text`; 2 of 256 values of a hash of the text go to validation). Steps, all on CPU: `scripts/scarica_dataset_mix.sh` (download), `data/mix/prepara_testi.py` (texts stripped, empty texts and exact duplicates removed per source), `data/mix/allena_bpe.py` (byte-level BPE of 8,192 tokens trained with the `tokenizers` library on an 11.0% sample of the stories of each source, about 2 GB of text, with the pre-tokenisation regex of the upstream encoder; converted to the authors' pickle format: 0 = end of text, 1 = padding, 256 bytes, 7,934 merges), `data/mix/tokenizza.py` (every story tokenised, closed by an end-of-text token and cut into pieces of at most 128 tokens; a last piece shorter than 16 tokens is not made, and those tokens are lost to truncation), `data/mix/valida_alternata.py` (validation file with the three sources in turn). A piece is one training row; `train_fonte.npy` records its source.
+- **Decision rule.** Not a comparison. Acceptance checks: on held-out stories the encoding of the `tokenizers` library and that of `third_party/ncm/tokenization/bpe_tokenizer.py` must be identical token for token and decode back to the exact text; the training loader must read the whole file.
+- **Results.**
+
+| Source | Stories (train) | Removed: empty / duplicate | Mean characters | Tokens with end-of-text | Tokens per story | Pieces | Pieces per story | Validation stories |
+|---|---|---|---|---|---|---|---|---|
+| TinyStories | 2,717,494 | 205 / 1 | 804 | 557,744,527 | 205.2 | 5,599,532 | 2.06 | 27,630 |
+| SimpleStories | 2,115,671 | 0 / 25 | 1,237 | 620,051,460 | 293.1 | 5,705,214 | 2.70 | 21,371 |
+| Cosmopedia stories | 4,954,049 | 0 / 0 | 2,717 | 3,006,324,443 | 606.8 | 25,366,898 | 5.12 | 38,915 |
+| **Total** | **9,787,214** | | | **4,184,120,430** | | **36,671,644** | | 87,916 |
+
+Share of the pieces: TinyStories 15.3%, SimpleStories 15.6%, Cosmopedia 69.2%. 26.7% of the pieces open a story (9,787,214); the others continue one. 76.7% of the pieces are full (128 tokens); 99.8% of all tokens fall inside a piece. Cosmopedia stories by declared audience (train and validation together): general 3,706,833, young children 1,286,131; five formats (life lessons, children, Reddit-style, morality, forums). BPE check: 666 validation stories per source, 0 different encodings, exact decoding (`results/data_mix/bpe_verifica.json`). On TinyStories the new BPE uses 205.2 tokens per story against 199.7 for the official BPE (+2.8%). Times on a four-core CPU: text extraction about 4 minutes, BPE training 221 s, tokenisation about 42 minutes with three threads (peak memory 1.9 GB).
+
+- **Conclusion.** The mix has 3.6 times the stories of TinyStories and 13.5 times as many training rows, in the same file format. Limits and incidents. (a) Cosmopedia is 69% of the pieces and is mostly written for a general audience: the mix is not a larger TinyStories. (b) Only about a quarter of the rows are story openings; a generator trained on all of them also learns to write text that starts mid-story, which a judge model reads without context. (c) Three attempts at tokenisation failed before the fourth succeeded: the first was cut by an unplanned shutdown, the next two were killed for lack of memory (the second of them at a 5 GB limit): pyarrow's `iter_batches` kept the compressed data already read in memory, about 0.11 GB more per 100,000 Cosmopedia stories. The script now reads one row group at a time and stays at 1.9 GB; it also writes one part per source and skips finished parts when restarted. (d) An earlier note of mine had compared 199.8 tokens (a validation sample, new BPE) with 199.7 (training mean, official BPE) and concluded the two BPEs were equally compact; that comparison was invalid, the right figure is +2.8%. (e) The interleaved validation file was first made by hand; `data/mix/valida_alternata.py` reproduces it byte for byte. (f) Re-running the BPE training on the same texts gave byte-identical files on the study machine (checked on 30 November 2026); the vocabulary used is in `data/mix/base/`.
+
+## 24. First tokenizer on the mix
+
+*2026-11-23 to 2026-11-24 · new in v0.3*
+
+- **Question.** Does the best tokenizer recipe of v0.1 (R12, 38,400 steps) give a usable tokenizer on the mixed dataset?
+- **Setup.** `mytok-12std-dati-rv-mix_9830400_38400x256_s42`: 12 levels with the official spacing, codebooks initialised from data, dead-code restart until step 1,200, 38,400 steps × 256 = 9,830,400 pieces (27% of one pass over the mix), lr 5e-4 → 5e-5 on a cosine curve, warm-up 1,920 steps, seed 42, `base_config=data/mix/base/config.yaml` (the authors' architecture, the BPE of the mix), `data.dir=data/mix/bpe8192`. Snapshots at steps 9,600 and 19,200. Validation: the first 4,096 stories of the interleaved validation file, that is 1,366 + 1,365 + 1,365 story openings truncated to 128 tokens; training also sees pieces that start mid-story, validation only openings. The suffix `-mix` was added to run names so that the run could not be confused with the TinyStories tokenizer of the same settings. A 50-step trial before the run checked training, evaluation, export and loading in the upstream code. Paused once at step 20,678 and resumed.
+- **Decision rule.** None: there is no external reference on the mix and this run is a baseline. Recorded: reconstruction, codes in use at levels 0-2, their course at the snapshots. Expected beforehand: lower reconstruction than on TinyStories, because the text is more varied. Quality is judged only with a generator (section 25).
+- **Results.**
+
+| Step | Tokens correct | Perfect stories | Codes in use L0 / L1 / L2 | Mean over levels |
+|---|---|---|---|---|
+| 9,600 (snapshot) | 99.73% | 73.9% | 2.9% / 10.9% / 25.3% | 59.7% |
+| 19,200 (snapshot) | 99.87% | 85.4% | 3.5% / 12.7% / 31.3% | 61.6% |
+| 38,400 | 99.90% | 88.9% | 4.2% / 14.0% / 36.2% | 63.0% |
+
+Exported tokenizer loaded in the upstream code: identical codes. Training time 3.2 hours (about 850 pieces per second, 5.5 GiB).
+
+- **Conclusion.** The recipe trains on the mix without changes. Against expectation, reconstruction is higher than for the same recipe on TinyStories (88.9% against 82.7% perfect stories, on different validation sets), while the coarse levels are emptier (4% / 14% / 36% against 12% / 35% / 58%). One tokenizer, one seed. Reconstruction says nothing yet about generated text.
+
+## 25. Phase 1 on the mix: short tests and the real-text reference
+
+*2026-11-24 · new in v0.3*
+
+- **Question.** With the short budgets of v0.1, which tokenizer choices look best on the mix: number of levels (8, 12, 16), code corruption during tokenizer training, balanced sources? Does a tokenizer trained on the mix do as well on TinyStories as one trained on TinyStories only? Why does the 38,400-step tokenizer give worse text than a 2,400-step one, and what is the Gen. PPL of real text?
+- **Setup.** Tokenizers: R12, 2,400 steps × 256 = 614,400 pieces (1.7% of one pass), seed 42: 12 levels (official spacing), 8 and 16 levels (linear spacing, as in section 10), 12 levels with code corruption (`-corr`), 12 levels with the three sources drawn in equal shares (`-bil`, `data.pesi_fonti=[1,1,1]`). Code corruption (`tokenizer.corruzione_codici`, new): in each story a fraction r, drawn uniformly between 0 and 1, of the codes of levels 1-11 is replaced by random codes, and the decoder must also reconstruct the story from these codes (straight-through input, loss weight 0.5). It follows the `code_corruption` option of the authors' LM1B tokenizer configurations (`config/eval/lm1b-small.yaml`, `-medium`, `-large`; their TinyStories configuration does not use it) and ja-ncm (github.com/ronantak/ja-ncm, a training implementation with Japanese models, commits signed by Ronan Takizawa), from which the loss weight 0.5 is taken. Judge: standard generator, best recipe, 51,200 pieces (400 × 128); the 16-level generator with micro-batch 8 × 16 for memory, as in section 10. Three cycles: `configs/cicli/2026-11-24_mix-f1a.yaml` (levels, and the 38,400-step tokenizer of section 24 as an anchor), `…_mix-f1b.yaml` (code corruption, balanced sources, and the "hook" to TinyStories: a generator trained only on the pieces of the mix that open a TinyStories story, `data.solo_fonte=0 data.solo_inizi=true`, 2,717,494 pieces, suffix `ts-inizi`), `…_mix-tok-lungo.yaml` (generators on the snapshots at 9,600 and 19,200 steps of the tokenizer of section 24; snapshots still have a high learning rate and are not tokenizers trained for that long). Real text: `evaluation/genppl_testo_vero.py` (new) scores 1,280 real training pieces per group (5 × 256) with GPT-2 large through the same upstream function as generated samples, and computes the same unigram entropy.
+- **Decision rule.** Written before each cycle. Levels, code corruption, balanced sources: reference = 12 levels at 2,400 steps, mean of generator seeds 42 and 43; a variant is discarded if it is more than 6.7% above it, otherwise it stays in the race; the two best were to go to a confirmation at a medium budget with two seeds ("short tests serve to discard, not to pick the winner"). Anchor: difference to the reference reported (on TinyStories the longer tokenizer had been about 11% better). Hook: "does as well as the TinyStories tokenizer" if within 6.7% of 106.54 (2,400 steps) and 91.46 (38,400 steps). Snapshots: if the text gets worse monotonically from 9,600 steps on, the long tokenizer "as it is" is to be dropped for the long run and the cause understood; if there is a minimum, the long run stops at that exposure. Real text: no rule; as a check, TinyStories story openings should score close to the paper's 9.67, and "if it is very different the script does not reproduce the protocol and the numbers of the mix are not to be used". Entropy guard as usual.
+- **Results.** Generator of 51,200 pieces trained on the mix. Reference: 900.9 (929.12 / 872.75, a 6% spread); discard threshold 961.3.
+
+| Tokenizer (2,400 steps unless stated) | Tokens / perfect stories | Gen. PPL | vs reference | Entropy | By the rule |
+|---|---|---|---|---|---|
+| 12 levels (generator seed 42 / 43) | 98.46% / 24.2% | 929.12 / 872.75 | — | 3.939 / 3.911 | reference |
+| 8 levels | 97.99% / 17.3% | 1,338.79 | +48.6% | 4.009 | discarded |
+| 16 levels | 99.42% / 54.3% | 716.41 | −20.5% | 3.830 | in the race; entropy 0.095 below the reference, at the edge of the guard |
+| 12 levels, code corruption | 98.34% / 21.9% | 660.16 | −26.7% | 3.861 | in the race (best) |
+| 12 levels, balanced sources | 97.86% / 30.8% | 1,052.17 | +16.8% | 3.969 | discarded |
+| 12 levels, 38,400 steps (section 24) | 99.90% / 88.9% | 1,069.76 | +18.7% | 3.864 | worse than the 2,400-step one |
+
+Tokenizer training speed: 853 pieces per second for the reference, 404 with code corruption (the decoder runs twice; 7.4 GiB against 5.5).
+
+By tokenizer training steps (the 2,400-step tokenizer is a separate run; the others are one run):
+
+| Tokenizer steps | Gen. PPL, generator on the mix | Gen. PPL, generator on TinyStories openings | Perfect stories | Codes in use L0 / L1 / L2 |
+|---|---|---|---|---|
+| 2,400 | 929.12 (two-seed mean 900.9) | 141.45 | 24% | 0.5% / 3.8% / 11.8% |
+| 9,600 (snapshot) | 960.32 | 190.67 | 74% | 2.9% / 10.9% / 25.3% |
+| 19,200 (snapshot) | 1,071.72 | 200.32 | 85% | 3.5% / 12.7% / 31.3% |
+| 38,400 | 1,069.76 | 204.75 | 89% | 4.2% / 14.0% / 36.2% |
+
+Hook to TinyStories, same generator budget: 141.45 against 106.54 for the TinyStories-only tokenizer of 2,400 steps (+32.8%); 204.75 against 91.46 at 38,400 steps (+123.9%); the official tokenizer gives 65.89. The BPE differs (+2.8% tokens per story).
+
+Real text, 1,280 pieces per group (`results/evaluation/genppl_testo_vero_bpe8192.json`):
+
+| Real text (BPE of the mix) | Gen. PPL: story openings | random pieces | Entropy: story openings | random pieces |
+|---|---|---|---|---|
+| Whole mix | 12.62 | 18.73 | 4.259 | 4.225 |
+| TinyStories | 8.40 | 10.50 | 3.977 | 3.763 |
+| SimpleStories | 14.68 | 16.11 | 4.200 | 4.012 |
+| Cosmopedia stories | 15.13 | 22.51 | 4.450 | 4.351 |
+
+The TinyStories check with the official BPE failed that day through an error in `common/data.py` (story openings required the source file of the mix; fixed). It was run on 27 November and returned 20 seconds before the first long generator started: **8.57** (entropy 3.955) against 9.67 in the paper, −11% (`results/evaluation/genppl_testo_vero_tinystories.json`).
+
+- **Conclusion.** By the rules: 8 levels and balanced sources are discarded; code corruption and 16 levels stay in the race; the tokenizer of the mix does not do as well on TinyStories as a TinyStories tokenizer; the text gets worse from the snapshot at 9,600 steps on (clearly on TinyStories openings; on the mix the 9,600-step snapshot is within noise, +3.4%, and the 19,200-step one is 11.6% above it) and then flattens, together with the filling of levels 0-2, so by the rule the longer-trained tokenizer was to be dropped. **None of these verdicts should be trusted beyond "8 levels is clearly worst", which agrees with section 10.** The generators are about 48 times above real mixed text (900 against 18.73; on TinyStories the same budget was about 8 times above real text with the official tokenizer and 11 to 12 times with the TinyStories tokenizers of v0.1): they write text close to random words, and their validation loss is still falling fast when they stop. Such a generator rewards codes that are easy to learn, which favours barely trained tokenizers and decoders that tolerate wrong codes; both advantages can shrink or reverse with a trained generator. The confirmation at a medium budget planned by the rule was **not run**: code corruption, 16 levels and balanced sources are unconfirmed in either direction. Section 26 explains why the rule on the longer-trained tokenizer was not followed, and section 27 shows that tokenizer at 1.10× of the official one with a long generator.
+
+  Deviation: the real-text check did not reproduce the paper's value. By the criterion above the real-text numbers of the mix were not to be used; they were kept, in two steps. On 24 November, with the official-BPE check failed, TinyStories openings with the BPE of the mix already gave 8.40 (−13%): the numbers of the mix were kept as "indicative until the check is redone" instead of being withdrawn, and 18.73 entered the reading rules of sections 26 and 27 with that label. On 27 November 8.57 came in one minute after the rules of section 27 had been written and 20 seconds before the mixed run started; about eight minutes after that start, and before any long-generator result, the reading was changed to "the same script on both sides": ratios to real text use 8.57 (TinyStories, official BPE), 8.40 (TinyStories, BPE of the mix) and 18.73 (mix), and the paper's 9.67 is quoted separately. The cause of the difference is not known; the script scores training stories truncated to 128 tokens, and the paper does not describe its "Data" row in enough detail to match it.
+
+  Limits: one tokenizer per variant, one generator seed except the reference; all generators far from convergence; the verdict lines of the three cycle tables apply the automatic 5% screening rule against a reference trained on the mix, so their "MIGLIORA" lines for the rows trained on TinyStories openings (and for code corruption) are not findings.
+
+## 26. Our tokenizer at the paper's exposure
+
+*2026-11-24 to 2026-11-27 · new in v0.3*
+
+- **Question.** Is a tokenizer trained on the mix with the exposure the paper reports for its tokenizer (122.88M training examples) a good base for a generator? It is the "ours" side of section 27.
+- **Setup.** Budgets in proportion, worked out on 24 November from the data of section 25, with no new run: the mix has 13.5 times as many rows as TinyStories has stories (36.67M against 2.72M), so 51,200 pieces are 0.14% of it (1.9% on TinyStories); a 2,400-step tokenizer sees 1.7% of the mix, which corresponds to about 180 steps on TinyStories, and the 38,400-step one (27%) to the *short* TinyStories tokenizer (2,400 steps, 23%). By this proportion section 25 had compared barely trained tokenizers under a barely trained generator. The proportion is a rule of thumb, not a tested fact, and it was worked out after the snapshot results of section 25 were known (the paper's exposure had been chosen as the target of the long run earlier that day). **On that ground the rule of section 25 on the longer-trained tokenizer was not followed**; its second part, to understand the cause of the worsening, was not carried out either. 12 levels were kept, as in the official configuration; 16 levels, still in the race in section 25, were not tried at length. The medium-budget confirmation was replaced by one long tokenizer and long generators, as in the paper. Run `mytok-12std-dati-rv-mix_122880000_480000x256_s42`: the settings of section 24 for 480,000 steps × 256 = 122,880,000 pieces = 3.35 passes over the mix; lr 5e-4 → 5e-5 on one cosine curve; warm-up 1,920 steps as in section 24; no code corruption (as in the paper's TinyStories configuration, and because it halves the speed: about 85 hours instead of 39); snapshots at steps 38,400, 120,000, 240,000 and 360,000; validation every 24,000 steps on the interleaved validation set.
+- **Decision rule.** Written before the run: reconstruction and code usage are recorded and compared with section 24, but do not decide; the judgement comes from the three long generators of section 27. Caveat written with it: if the bridge run is still far behind the official tokenizer, the weak point remains our tokenizer.
+- **Results.**
+
+| Step | Tokens correct | Perfect stories | Codes in use L0 / L1 / L2 | Mean over levels |
+|---|---|---|---|---|
+| 24,000 | 99.91% | 90.3% | 4.2% / 14.6% / 34.7% | 61.7% |
+| 38,400 (snapshot) | 99.95% | 93.7% | 5.5% / 15.1% / 39.1% | 61.6% |
+| 120,000 | 99.96% | 95.8% | 10.4% / 15.1% / 40.9% | 60.1% |
+| 240,000 | 99.97% | 95.8% | 9.9% / 16.0% / 42.1% | 59.9% |
+| 360,000 | 99.97% | 96.1% | 9.3% / 16.0% / 42.3% | 60.2% |
+| 480,000 | 99.97% | **96.3%** | 9.1% / 15.7% / 43.2% | 60.4% |
+
+Exported tokenizer loaded in the upstream code: identical codes; codes that change between batch sizes 256 and 16: 0.01%. Training time 39.3 hours (about 870 pieces per second, 5.5 GiB), spread over 62 hours: five pauses and one unplanned interruption shortly after the checkpoint at step 82,281, from which it resumed; all 2,400 logged steps are present once.
+
+- **Conclusion.** Reconstruction rises until about step 120,000 and is almost flat afterwards (95.8% → 96.3% perfect stories): by this measure three quarters of the training change little. Level 0 uses about 9% of its codes (374 of 4,096 on the validation stories), level 1 16%, level 2 43%: far fewer than the official tokenizer on TinyStories (40% / 75% / 95% on its validation stories, sections 8 and 13). Whether the long training was worth its cost against, say, 120,000 steps cannot be told from reconstruction and was not tested with a generator. Limits: one tokenizer, one seed; the tokenizer's own validation loss wobbles around 0.0012-0.0014 after step 120,000; snapshots are not tokenizers trained for that long; the comparison with the official tokenizer's code usage is across different validation sets.
+
+## 27. Three long generators: official, bridge, mixed
+
+*2026-11-27 to 2026-11-30 · new in v0.3*
+
+- **Question.** (1) How good is a generator trained for long on the mix on top of our tokenizer? (2) With the same tokenizer, how far is a generator trained only on TinyStories story openings from one on the official tokenizer, at equal stories and on the same kind of text? (3) How close does the generator recipe of this study come to the authors' full model with the official tokenizer and 13.5 times more stories than before?
+- **Setup.** `configs/cicli/2026-11-27_v03-generatori-lunghi.yaml`. All three: standard 12-layer generator (88.6M), best recipe (constant corruption 0.5, FlexAttention, lr 1e-3 → 1e-4 on one cosine curve, warm-up 2,160 steps = 5%), 43,200 steps × 128 = 5,529,600 texts, seed 42, validation every 2,160 steps, a checkpoint every 5 minutes. Labels in the cycle table: NOI ("us") = mixed, PONTE = bridge, LORO ("them") = official.
+  - **Mixed:** `gen-mytok12std-dati-rv-mix-480000x256_5529600_43200x128_c50_lr1e-3_flex_s42`, tokenizer of section 26, all pieces of the mix (15% of one pass).
+  - **Bridge:** `…_flex_ts-inizi_s42`, same tokenizer, only the 2,717,494 pieces that open a TinyStories story (about 2 passes). Its logged validation loss is computed on the mixed validation set, not on TinyStories.
+  - **Official:** `gen-tokuff_5529600_43200x128_c50_lr1e-3_flex_s42`, official tokenizer with pre-computed codes, TinyStories (about 2 passes).
+
+  Order: mixed, bridge, official. The 409,600-story runs of section 14 are listed in the cycle only as references. Gen. PPL as always: 1,280 unconditional samples; the mixed generator's samples may start mid-story, like 73% of its training pieces. All three final evaluations ran without the memory cap described below.
+- **Decision rule.** Written on 27 November 2026 about one minute before the cycle started, before any of the three runs had a result and before the real-text check of section 25 returned; the Mixed clause was changed nine and a half minutes later, as stated below, the others were not. One seed per run: only large differences count (the rule text named 5%; two seeds had differed by 1.3% at 409,600 stories). **Official:** references 25.88 (same recipe, 409,600 stories, two seeds), 16.58 (authors' full model, October release, my measurement), 9.67 (real text, paper); "close to the authors' model" if within 10% of 16.58. **Bridge against official:** ratio of the two Gen. PPL; references from v0.1: 1.39 (38,400-step tokenizer, 51,200-story generator) and 1.62 (2,400-step tokenizer, 409,600 stories); gap **closed** if the ratio is at most 1.05, **reduced** if below 1.39, **not reduced** otherwise; caveat written with the rule: the BPE changes too. **Mixed:** ratio to real mixed text (18.73) reported next to the official run's ratio to real TinyStories text from the same script; no threshold, it is the first point on the mix. As first written, this clause called the 18.73 "indicative until the TinyStories check confirms the script" and set the official run against the paper's 9.67; after the check had given 8.57 and the mixed run had started, it was changed to "the same script" (deviation, section 25). **Guard:** sample entropy not more than 0.1 below that of the corresponding real text. **Learning rate:** lr 1e-3 had never been tried beyond 3,200 steps; if the validation loss rises at two consecutive evaluations, or the run stops on a non-finite loss, the run is repeated with lr 3e-4 and the result reported as "recipe not suited to the long budget".
+- **Results.**
+
+| Run | Gen. PPL (five sampling seeds) | Entropy | Final validation loss | Real text, same script (entropy) | Ratio to real text | Training time |
+|---|---|---|---|---|---|---|
+| Official | **18.66** ± 0.15 (18.80 · 18.54 · 18.72 · 18.78 · 18.47) | 3.953 | 1.376 (TinyStories validation) | 8.57 (3.955) | 2.18 | 13.9 h |
+| Bridge | **20.59** ± 0.38 (20.12 · 20.94 · 20.31 · 20.61 · 20.97) | 3.989 | 2.622 (mixed validation) | 8.40 (3.977) | 2.45 | 14.9 h |
+| Mixed | 184.54 ± 16.17 (169.72 · 169.15 · 185.12 · 208.01 · 190.70) | 4.037 | 1.993 (mixed validation) | 18.73 (4.225) | 9.85 | 15.4 h |
+
+Bridge / official = 20.59 / 18.66 = **1.10** (1.103). Official against 25.88: −27.9%; against 16.58: +12.5% (the 10% line is 18.24). Entropy against real text: official −0.002, bridge +0.012, mixed **−0.188**. Validation loss falls at each of the 20 evaluations in all three runs. Peak memory 5.8 GiB in training and 7.0 GiB in validation. Distinct level-0 codes among 65,536 training sequences: 2,558 (official), 456 (bridge), 608 (mixed).
+
+Additional measurements, evaluation only (`evaluation/analisi_v03.py`, `evaluation/statistiche_campioni.py`; outputs in `results/evaluation/`).
+
+Tokenizer floor: 1,280 real validation story openings encoded and decoded with no generator, scored like generated samples; accuracy on non-padding tokens.
+
+| Tokenizer | Text | Gen. PPL, reconstructed | Gen. PPL, real text (another sample) | Tokens correct | Stories perfect |
+|---|---|---|---|---|---|
+| Ours, mixed data, 480,000 steps | TinyStories | 8.45 | 8.40 | 99.984% | 98.0% |
+| Ours | SimpleStories | 14.72 | 14.68 | 99.978% | 97.3% |
+| Ours | Cosmopedia stories | 15.23 | 15.13 | 99.946% | 93.4% |
+| Official | TinyStories | 8.54 | 8.57 | 99.975% | 97.3% |
+
+Validation loss per source, 2,048 story openings each; mixed and bridge share one code space, the official run has another:
+
+| Generator | TinyStories | SimpleStories | Cosmopedia stories |
+|---|---|---|---|
+| Mixed | 1.729 | 1.946 | 2.296 |
+| Bridge | 1.387 | 2.531 | 3.931 |
+| Official (its own codes) | 1.375 | — | — |
+
+Per level on TinyStories openings, official / bridge, in nats: L1 6.48 / 4.68 · L2 4.99 / 4.71 · L3 3.54 / 3.67 · L4 2.50 / 2.73 · L5 1.69 / 1.82 · L6 1.25 / 1.22 · L7 0.47 / 0.58 · L8-L10 within 0.06 · L11 0.28 / 0.36.
+
+Samples (1,280 per run):
+
+| Run | End before position 128 | Mean length in tokens | Entropy, all / full-length samples | Doubled words |
+|---|---|---|---|---|
+| Official, 5.53M | 6.7% | 127.2 | 3.953 / 3.965 | 1.0% |
+| Bridge, 5.53M | 3.0% | 127.6 | 3.989 / 3.993 | 1.0% |
+| Mixed, 5.53M | 36.8% | 103.3 | 4.037 / 4.316 | 2.1% |
+| Official, 409,600 stories (section 14, seed 42 / 43) | 6.0% / 5.0% | 127.1 / 127.2 | 3.952 / 3.946 (all) | 2.0% / 1.9% |
+
+- **Conclusion.** By the rules written before the runs:
+  1. **Bridge against official: the gap is reduced, not shown closed** (1.10 is below 1.39 and above 1.05). With one seed per run 1.10 is clearly different from 1.39 and 1.62 and cannot be told from 1.05: 1.103 is 5.0% above 1.05, at the 5% named in the rule and inside the 6.7% single-run threshold. Which change lowered the ratio is not identified: against v0.1 the tokenizer saw 12.5 times more pieces, of mixed data (counted in TinyStories story openings about 9.1M, 3.35 passes, close to the 9.83M and 3.6 passes of the 38,400-step tokenizer), and the generators were trained 13.5 to 108 times longer. No TinyStories-only tokenizer was paired with a 5.53M-text generator; in v0.1 the ratio did not move between 51,200 and 409,600 stories (1.63 and 1.62, section 14).
+  2. **Official tokenizer:** the recipe of this study reaches 18.66 at 5.53M stories, not "close" to the authors' full model by the 10% rule: +12.5%, that is 2.3% above the 18.24 line, a distance smaller than the single-run threshold. The learning-rate clause did not trigger in any run; whether a lower learning rate would do better at this budget was not tested.
+  3. **Mixed:** 9.85 times real mixed text, with the entropy guard **not met**; a likely cause, looked for after the result, is that 37% of its samples end early (the full-length ones have entropy 4.32; about 23% of the real pieces are also shorter than 128 tokens, and real text of matching length was not measured), so its Gen. PPL should not be read as a clean quality figure. It saw 15% of one pass, its validation loss was still falling, and its loss is lower on TinyStories openings (1.73) than on Cosmopedia ones (2.30), sources that also differ in difficulty (real openings score 8.40 against 15.13). It is the weak point of v0.3.
+  4. **Reconstruction of real text is not the bottleneck** for either tokenizer: real text decoded from its own codes scores like real text. The remaining distance lies in the codes a generator produces and in how the decoder handles them; how robust each decoder is to imperfect codes was not measured. This also rules out one guess about the paper's 9.67 (that it scored reconstructed text): reconstructed text scores 8.54.
+  5. Training only on TinyStories openings is worth 0.34 nats on TinyStories against the mixed generator on the same tokenizer (1.387 against 1.729); the mixed run saw about 410,000 TinyStories openings, the bridge run 5.53M.
+  6. The per-level losses of bridge and official are only indicative (different code spaces): our level 1 is much easier to predict, consistent with few codes in use, and the difference builds up at levels 3-5, 7 and at the last level.
+
+  Limits and caveats; (b) to (e) were written down in a re-check of the method on 29 November, after the mixed run and before the other two were finished (the BPE caveat of (b) was already in the rule).
+  (a) One training seed per run and one tokenizer. The 6.7% single-run threshold of this study comes from seed noise at 51,200 stories; at 409,600 stories two seeds differed by 1.3%; no pair exists at 5.53M. The rule named 5%, before the data; reading the result with the 6.7% threshold instead was decided in the re-check of 29 November, after the mixed result. The conclusion is the same with either: 1.103 is 5.0% above 1.05.
+  (b) The bridge does not change "only the tokenizer": also the data the tokenizer was trained on (15% of its pieces are TinyStories), its BPE (2.8% more tokens per story, so 128 tokens hold slightly less text), the method that trained it, and 206 stories removed in cleaning, so the two generators see a different set and order of stories (the rule "same data order" above does not hold here). The official run uses pre-computed codes, the bridge run computes them during training.
+  (c) The thresholds 1.05 and 1.39 come from other budgets and from tokenizers trained on TinyStories only; "closed" at 1.05 is not decidable with one seed.
+  (d) The reading of the real-text check was changed after its value was known, about eight minutes after the mixed run had started and before any long-run result (section 25). The ratios to real text depend on it; the bridge/official ratio does not.
+  (e) The bridge run's logged validation loss (2.622) is on the mixed validation set, two thirds outside its training data.
+  (f) In the floor table the reconstructed text comes from validation stories and the real-text reference from training stories: differences of 0.1 are within sampling spread. Section 12 reports 93.3% perfect stories for the official tokenizer counting padded positions; the 97.3% here ignores them.
+  (g) Execution history. Mixed run: unplanned shutdown at step 1,350 (resumed from the checkpoint at 1,257); crash of the training process (segmentation fault) nine seconds after the checkpoint at step 6,235; pause at step 14,584; on resuming, a second process was started by mistake at the same moment, and another one about four and a half hours later, mid-run: both stopped with an out-of-memory error without taking a step; second crash at step 38,800, inside the NVIDIA driver library (resumed from 38,725). From step 1,257 to 38,725 a cap of 7.5 GB on the GPU memory of the process was active (`common/gpu.py`, added because the GPU was shared with other work), and the in-training validation used batch 16 instead of 64; the cap was the main suspect for the two crashes and was removed for the last 4,475 steps and for the other runs, which had no crash of the training process. The cause was not established: the two changes of 27 November (the cap, and other programs on the GPU) coincide. Bridge run: one pause (step 13,763); on resuming, a second process was again started by mistake at the same moment and stopped with an out-of-memory error without taking a step (the guard added on 28 November ran only after the model had been built; it was moved to the start of the script on 29 November). Official run: one pause (step 15,964); the computer froze after step 39,150 (cause unknown) and the run resumed from the checkpoint at 39,069. `scripts/controlla_log.py` finds none of the 864 logged steps missing in each final trajectory, with the learning rate on the cosine curve; the only repeated steps are those between a checkpoint and an interruption, which were recomputed. Training runs in non-deterministic mode: a resumed run is not bit-identical to an uninterrupted one. After the double starts, a start of a run that is already training stops at once when the run is launched by its name, as the cycle runner does (on Linux only; a command with `--run auto` is not caught), and the cycle runner restarts a crashed training from its last checkpoint.
+  (h) "Official tokenizer" = the authors' October 2026 release. The v0.1 references (409,600 stories here; 106.54, 91.46 and 65.89 in section 25) were trained on Windows 10, the v0.3 runs on Linux. 5.53M texts are 18.5 times fewer than the paper's generator budget.
+
+  Not run: a second seed of the bridge and official runs (about 28 hours), which would fix the 1.10; a 5.53M-text generator on a TinyStories-only tokenizer of v0.1, which would separate the generator budget from the tokenizer's data and training length; a 51,200- or 409,600-text bridge generator on the 480,000-step tokenizer, which would show whether short tests mislead for one and the same tokenizer; a generator on the 120,000-step snapshot; a longer mixed run.
+
 ## Tooling added in v0.2, not yet used in an experiment
 
 - **Warmup-stable-decay schedule** (`train.schedule=wsd`, `train.decay_steps`; `common/trainer.py`): linear warm-up, constant learning rate, then a linear decay to `min_lr` over the last `decay_steps`. The cosine schedule is unchanged and stays the default.
 - **Extending a run** (`generator/train_generator.py --run <name> --estendi <new total steps>`): only for runs with `schedule=wsd` and no decay.
 - **Descent branch** (`scripts/discesa.py`): copies the last checkpoint of a WSD run into a new run, decays the learning rate over D steps, exports and measures Gen. PPL, leaving the main run untouched. **Checkpoint evaluation** (`scripts/valuta_checkpoint.py`): exports and evaluates a paused run's checkpoint.
-- Checked without GPU training: the learning-rate values of both schedules; the creation of a descent branch on a dummy run; a CPU export of the step-400 checkpoint of the grown run of section 20, which gives the same weights as its original export. A real extension and a complete descent branch have not been run on the GPU. No reported result uses these tools.
+- Checked without GPU training: the learning-rate values of both schedules; the creation of a descent branch on a dummy run; a CPU export of the step-400 checkpoint of the grown run of section 20, which gives the same weights as its original export. A real extension and a complete descent branch have not been run on the GPU. No reported result uses these tools; this is still the case in v0.3, whose long runs use the cosine schedule.

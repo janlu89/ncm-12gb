@@ -98,6 +98,15 @@ def nome_generatore(cfg):
             parti[-1] += "-cresce" + "-".join(str(int(x)) for x in c["crescita_ai_passi"])
         elif int(_g(c, "crescita_al_passo", 0) or 0) > 0:   # cresce: ripetizioni accese da quel passo
             parti[-1] += f"-cresce{int(c['crescita_al_passo'])}"
+    sel = []
+    if _g(cfg, "data.pesi_fonti", None):
+        sel.append("bil")
+    if _g(cfg, "data.solo_fonte", None) is not None:
+        sel.append({0: "ts", 1: "ss", 2: "cosmo"}.get(int(_g(cfg, "data.solo_fonte")), f"f{_g(cfg, 'data.solo_fonte')}"))
+    if _g(cfg, "data.solo_inizi", False):
+        sel.append("inizi")
+    if sel:                            # 2026-11-24: selezione dei pezzi del dataset misto
+        parti.append("-".join(sel))
     if _g(cfg, "nome_extra"):          # etichetta libera per run di controllo (es. micro-batch diverso)
         parti.append(str(_g(cfg, "nome_extra")))
     parti.append(f"s{int(t['seed'])}")
@@ -118,6 +127,13 @@ def nome_tokenizer(cfg):
     if dec is not None:   # 2026-11-22: decay EMA diverso da quello ufficiale (0,95), es. -d9968
         dec = [dec] if isinstance(dec, (int, float)) else list(dec)
         extra += "-d" + "_".join(f"{float(x):.4f}".split(".")[1] for x in dec)
+    if _g(cfg, "tokenizer.corruzione_codici.enabled", False):   # 2026-11-24: codici corrotti nel training
+        extra += "-corr"
+    if _g(cfg, "data.pesi_fonti", None):                         # 2026-11-24: sorgenti pesate (bilanciate)
+        extra += "-bil"
+    ds = os.path.basename(str(_g(cfg, "data.dir", "tinystories")).rstrip("/"))
+    if ds != "tinystories":   # 2026-11-23: dataset diverso da TinyStories (bpe8192 = mix TinyStories+SimpleStories+Cosmopedia)
+        extra += "-" + {"bpe8192": "mix"}.get(ds, ds)
     if _g(cfg, "tokenizer.norma_livello0", True) is False:   # prova B: senza la normalizzazione del livello 0
         extra += "-nonorm"
     return f"{MIO}-{k}{schema}{extra}_{passi * batch}_{passi}x{batch}_s{int(t['seed'])}"  # -dati / -rv = rimedi R1 / R2

@@ -23,6 +23,25 @@ from .control import StopControl
 from .runlog import JsonlLog, gpu_telemetry, write_metadata
 
 
+def _gia_attivo(run_dir):
+    """ Se la stessa run è già in training in un altro processo (pid.txt vivo, stesso run nella riga di comando),
+    esce senza toccare nulla. Prima (28/11) un secondo avvio dal pulsante della dashboard sovrascriveva pid.txt,
+    andava in errore di memoria GPU e la dashboard mostrava come "interrotta" la run che invece girava. Solo Linux. """
+    pf = os.path.join(run_dir, "pid.txt")
+    if not os.path.exists(pf) or not os.path.isdir("/proc"):
+        return
+    try:
+        pid = int(open(pf).read().strip())
+    except ValueError:
+        return
+    if pid == os.getpid() or not os.path.exists(f"/proc/{pid}/cmdline"):
+        return
+    cmd = open(f"/proc/{pid}/cmdline", "rb").read().decode(errors="ignore")
+    if os.path.basename(os.path.normpath(run_dir)) in cmd and "python" in cmd:
+        print(f"[trainer] la run è già in training (pid {pid}): questo avvio si ferma senza fare nulla.", flush=True)
+        sys.exit(3)
+
+
 def set_seed(seed):
     random.seed(seed)
     np.random.seed(seed)
@@ -141,6 +160,7 @@ class Trainer:
     def run(self):
         cfg = self.cfg
         os.makedirs(self.run_dir, exist_ok=True)
+        _gia_attivo(self.run_dir)   # 2026-11-28: un secondo avvio della stessa run si ferma subito
         with open(os.path.join(self.run_dir, "pid.txt"), "w") as f:  # letto dalla dashboard
             f.write(str(os.getpid()))
         if cfg.get("deterministic", False):

@@ -21,6 +21,8 @@ from omegaconf import OmegaConf  # noqa: E402
 from common.data import TrainStories  # noqa: E402
 from common.rundirs import run_dir as prepara_run_dir  # noqa: E402
 from common.trainer import Trainer  # noqa: E402
+from common import gpu as _gpu  # noqa: E402
+_gpu.applica()   # limite di memoria GPU di questo PC (configs/locale.yaml), se impostato
 from tokenizer.stage1 import P, build  # noqa: E402
 
 ap = argparse.ArgumentParser()
@@ -34,6 +36,10 @@ if a.run == "auto":
     print(f"[nome] {a.run}", flush=True)
 
 run_dir = prepara_run_dir(a.run)
+from common.trainer import _gia_attivo  # noqa: E402
+_gia_attivo(run_dir)   # se la stessa run è già in training, questo avvio si ferma qui (prima di toccare la GPU)
+with open(os.path.join(run_dir, "pid.txt"), "w") as _f:   # subito, così un secondo avvio la vede attiva
+    _f.write(str(os.getpid()))
 saved_cfg = os.path.join(run_dir, "config.yaml")
 if os.path.exists(saved_cfg):
     # Ripresa: si usa la config salvata alla prima partenza, per non cambiare il run a metà.
@@ -54,7 +60,8 @@ def dopo_passo(step):
         s.export(s.net, run_dir, sub=f"passo_{step:08d}", passo=step)
 
 
-data = TrainStories(P(config.data.dir), int(config.data.length), int(config.data.seed))
+from common.data import dati_train  # noqa: E402
+data = dati_train(config)
 rim = config.tokenizer.get("rimedi") or {}
 if rim.get("init_dati", False) and not os.path.isdir(os.path.join(run_dir, "checkpoints")):
     s.init_dai_dati()   # solo alla prima partenza: alla ripresa i codebook vengono dal checkpoint

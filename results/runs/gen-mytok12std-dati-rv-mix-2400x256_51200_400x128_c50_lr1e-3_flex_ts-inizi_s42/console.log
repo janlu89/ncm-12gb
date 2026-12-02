@@ -1,0 +1,60 @@
+VQVAE, Total parameter count: 36.43M
+VQVAE, Non embedding parameter count: 33.24M
+NCP Transformer, Total parameter count: 88.61M
+NCP Transformer, Non embedding parameter count: 88.30M
+[corruzione] lineare, tasso per livello: [0.0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.0]
+passo 10/400 loss 7.6065 lr 5.00e-04 gnorm 0.14 60 seq/s GPU 72°C 328.4W
+passo 20/400 loss 7.5120 lr 1.00e-03 gnorm 0.27 106 seq/s GPU 74°C 328.4W
+passo 30/400 loss 7.4106 lr 9.99e-04 gnorm 0.12 105 seq/s GPU 75°C 331.39W
+passo 40/400 loss 7.2871 lr 9.94e-04 gnorm 0.13 105 seq/s GPU 76°C 334.06W
+passo 50/400 loss 7.1340 lr 9.87e-04 gnorm 0.17 105 seq/s GPU 76°C 331.8W
+passo 60/400 loss 6.9936 lr 9.77e-04 gnorm 0.15 105 seq/s GPU 76°C 330.37W
+passo 70/400 loss 6.8962 lr 9.64e-04 gnorm 0.22 105 seq/s GPU 76°C 330.99W
+passo 80/400 loss 6.7132 lr 9.48e-04 gnorm 0.20 105 seq/s GPU 76°C 329.86W
+passo 90/400 loss 6.5668 lr 9.29e-04 gnorm 0.23 105 seq/s GPU 76°C 333.86W
+passo 100/400 loss 6.3882 lr 9.07e-04 gnorm 0.26 105 seq/s GPU 76°C 332.11W
+passo 110/400 loss 6.2774 lr 8.84e-04 gnorm 0.25 105 seq/s GPU 76°C 334.55W
+passo 120/400 loss 6.1259 lr 8.58e-04 gnorm 0.27 105 seq/s GPU 75°C 329.82W
+passo 130/400 loss 6.0562 lr 8.29e-04 gnorm 0.26 105 seq/s GPU 75°C 329.89W
+passo 140/400 loss 5.9041 lr 7.99e-04 gnorm 0.28 105 seq/s GPU 76°C 331.02W
+passo 150/400 loss 5.8336 lr 7.67e-04 gnorm 0.29 105 seq/s GPU 76°C 331.36W
+passo 160/400 loss 5.7542 lr 7.34e-04 gnorm 0.29 105 seq/s GPU 75°C 332.42W
+passo 170/400 loss 5.6329 lr 7.00e-04 gnorm 0.31 105 seq/s GPU 75°C 330.72W
+passo 180/400 loss 5.6068 lr 6.64e-04 gnorm 0.31 105 seq/s GPU 75°C 330.67W
+passo 190/400 loss 5.5369 lr 6.28e-04 gnorm 0.32 105 seq/s GPU 76°C 331.36W
+passo 200/400 loss 5.5115 lr 5.91e-04 gnorm 0.32 105 seq/s GPU 75°C 328.54W
+~/venv/ncm/lib/python3.10/site-packages/torch/nn/attention/flex_attention.py:2596: UserWarning: flex_attention called without torch.compile() - this will use an unfused implementation that materializes the full scores matrix instead of generating a fused kernel.
+
+SOLUTION: Use torch.compile(flex_attention)(...)
+
+If you want to debug your score_mod/mask_mod, you can set:
+torch.nn.attention.flex_attention._FLEX_ATTENTION_DISABLE_COMPILE_DEBUG = True
+
+This will allow you to use print statements or breakpoints. Note: This doesn't work with the backwards pass and may produce incorrect results.
+  _warn_once(
+[W1124 18:55:08.528087390 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1262485504 bytes (free: 933888000, total: 12486836224).
+[eval] passo 200: val_loss=5.601 val_L1=7.225 val_acc_L1=0.04803 val_L6=6.287 val_acc_L6=0.1245 val_L11=3.411 val_acc_L11=0.4892 val_per_livello=[7.2254, 6.5092, 6.2477, 6.3339, 6.5364, 6.2873, 5.7006, 6.227, 6.0586, 6.0128, 3.4105]
+passo 210/400 loss 5.4186 lr 5.54e-04 gnorm 0.33 17 seq/s GPU 75°C 329.57W
+passo 220/400 loss 5.3156 lr 5.17e-04 gnorm 0.35 105 seq/s GPU 75°C 329.11W
+passo 230/400 loss 5.2423 lr 4.80e-04 gnorm 0.35 105 seq/s GPU 75°C 333.22W
+passo 240/400 loss 5.2589 lr 4.43e-04 gnorm 0.35 105 seq/s GPU 75°C 332.66W
+passo 250/400 loss 5.1511 lr 4.07e-04 gnorm 0.36 105 seq/s GPU 75°C 329.89W
+passo 260/400 loss 5.2268 lr 3.73e-04 gnorm 0.33 105 seq/s GPU 75°C 330.48W
+passo 270/400 loss 5.0924 lr 3.39e-04 gnorm 0.36 105 seq/s GPU 75°C 330.61W
+passo 280/400 loss 5.0564 lr 3.07e-04 gnorm 0.36 105 seq/s GPU 76°C 332.04W
+passo 290/400 loss 5.1140 lr 2.77e-04 gnorm 0.36 105 seq/s GPU 76°C 330.48W
+passo 300/400 loss 4.9870 lr 2.48e-04 gnorm 0.37 105 seq/s GPU 75°C 330.45W
+passo 310/400 loss 5.0318 lr 2.21e-04 gnorm 0.38 105 seq/s GPU 75°C 329.46W
+passo 320/400 loss 5.0530 lr 1.97e-04 gnorm 0.40 105 seq/s GPU 75°C 332.16W
+passo 330/400 loss 5.0008 lr 1.75e-04 gnorm 0.36 105 seq/s GPU 76°C 332.17W
+passo 340/400 loss 4.9584 lr 1.56e-04 gnorm 0.39 105 seq/s GPU 76°C 333.17W
+passo 350/400 loss 4.9382 lr 1.39e-04 gnorm 0.38 105 seq/s GPU 75°C 329.61W
+passo 360/400 loss 4.8821 lr 1.26e-04 gnorm 0.38 105 seq/s GPU 75°C 329.61W
+passo 370/400 loss 4.9662 lr 1.15e-04 gnorm 0.38 105 seq/s GPU 75°C 329.61W
+passo 380/400 loss 4.8606 lr 1.07e-04 gnorm 0.39 105 seq/s GPU 75°C 330.61W
+passo 390/400 loss 4.9481 lr 1.02e-04 gnorm 0.38 105 seq/s GPU 76°C 331.4W
+passo 400/400 loss 4.8646 lr 1.00e-04 gnorm 0.40 105 seq/s GPU 75°C 333.4W
+[eval] passo 400: val_loss=5.013 val_L1=7.204 val_acc_L1=0.05292 val_L6=5.919 val_acc_L6=0.1572 val_L11=2.644 val_acc_L11=0.5898 val_per_livello=[7.2044, 6.3351, 5.9832, 6.0399, 6.2556, 5.9194, 5.0887, 5.5994, 5.357, 5.2961, 2.6445]
+[checkpoint] passo 400 salvato (fine, 1.2s)
+[export] ./runs/gen-mytok12std-dati-rv-mix-2400x256_51200_400x128_c50_lr1e-3_flex_ts-inizi_s42/export: generator.pt, storie_di_prova.txt
+done

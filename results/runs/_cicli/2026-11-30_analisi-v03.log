@@ -1,0 +1,51 @@
+Loading weights:   0%|          | 0/436 [00:00<?, ?it/s]Loading weights: 100%|██████████| 436/436 [00:00<00:00, 8794.70it/s]
+VQVAE, Total parameter count: 36.43M
+VQVAE, Non embedding parameter count: 33.24M
+NCP Transformer, Total parameter count: 88.61M
+NCP Transformer, Non embedding parameter count: 88.30M
+[corruzione] lineare, tasso per livello: [0.0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.0]
+[W1130 21:27:49.545979412 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 536870912 bytes (free: 372572160, total: 12486836224).
+~/venv/ncm/lib/python3.10/site-packages/torch/nn/attention/flex_attention.py:2596: UserWarning: flex_attention called without torch.compile() - this will use an unfused implementation that materializes the full scores matrix instead of generating a fused kernel.
+
+SOLUTION: Use torch.compile(flex_attention)(...)
+
+If you want to debug your score_mod/mask_mod, you can set:
+torch.nn.attention.flex_attention._FLEX_ATTENTION_DISABLE_COMPILE_DEBUG = True
+
+This will allow you to use print statements or breakpoints. Note: This doesn't work with the backwards pass and may produce incorrect results.
+  _warn_once(
+[val] NOI su tinystories: 1.7293
+[val] NOI su simplestories: 1.9457
+[val] NOI su cosmopedia: 2.2955
+[W1130 21:29:32.449441736 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 864026624 bytes (free: 549191680, total: 12486836224).
+[W1130 21:29:42.183654225 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 895483904 bytes (free: 179503104, total: 12486836224).
+[W1130 21:29:44.438356318 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 920649728 bytes (free: 252837888, total: 12486836224).
+[pavimento] nostro_mix su tinystories: {'genppl': 8.45, 'std': 0.19, 'entropia': 3.9745, 'token_giusti': 0.99984, 'storie_perfette': 0.9797, 'storie': 1280}
+[pavimento] nostro_mix su simplestories: {'genppl': 14.72, 'std': 0.12, 'entropia': 4.1959, 'token_giusti': 0.99978, 'storie_perfette': 0.9727, 'storie': 1280}
+[pavimento] nostro_mix su cosmopedia: {'genppl': 15.23, 'std': 0.24, 'entropia': 4.4501, 'token_giusti': 0.99946, 'storie_perfette': 0.9344, 'storie': 1280}
+[NOI] 159s
+VQVAE, Total parameter count: 36.43M
+VQVAE, Non embedding parameter count: 33.24M
+NCP Transformer, Total parameter count: 88.61M
+NCP Transformer, Non embedding parameter count: 88.30M
+[corruzione] lineare, tasso per livello: [0.0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.0]
+[W1130 21:30:28.768149896 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 536870912 bytes (free: 375848960, total: 12486836224).
+[val] PONTE su tinystories: 1.3867
+[val] PONTE su simplestories: 2.5308
+[val] PONTE su cosmopedia: 3.9305
+[PONTE] 104s
+VQVAE, Total parameter count: 36.43M
+VQVAE, Non embedding parameter count: 33.24M
+NCP Transformer, Total parameter count: 88.61M
+NCP Transformer, Non embedding parameter count: 88.30M
+[corruzione] lineare, tasso per livello: [0.0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.0]
+[W1130 21:32:12.206338840 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 536870912 bytes (free: 430309376, total: 12486836224).
+[val] LORO su tinystories: 1.3753
+[W1130 21:32:50.355754109 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 876609536 bytes (free: 707198976, total: 12486836224).
+[W1130 21:32:50.910660983 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 920649728 bytes (free: 401014784, total: 12486836224).
+[W1130 21:32:51.848422945 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 901775360 bytes (free: 300679168, total: 12486836224).
+[W1130 21:32:54.631642758 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 933232640 bytes (free: 239534080, total: 12486836224).
+[W1130 21:33:01.064384760 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 979369984 bytes (free: 90636288, total: 12486836224).
+[pavimento] ufficiale su tinystories: {'genppl': 8.54, 'std': 0.18, 'entropia': 3.951, 'token_giusti': 0.99975, 'storie_perfette': 0.9734, 'storie': 1280}
+[LORO] 58s
+-> ./evaluation/results/analisi_v03.json

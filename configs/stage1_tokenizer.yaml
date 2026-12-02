@@ -10,6 +10,12 @@ tokenizer:
   codebook: 4096         # codici per livello
   norma_livello0: true   # normalizza l'uscita della riduzione appresa del livello 0 (toglie le norme ~1e11 dell'ufficiale)
   vqvae_overrides: {}    # altre modifiche alla sezione tokenizer.vqvae (es. {dropout: 0.1})
+  corruzione_codici:     # 2026-11-24: codici sbagliati di proposito nel training (ja-ncm / config LM1B degli autori)
+    enabled: false
+    basso: 0.0
+    alto: 1.0
+    salta_livello0: true
+    peso: 0.5
   rimedi:                # contro il collasso dei codici ai livelli grossolani (Fase 1c dello studio A)
     init_dati: false           # R1: codebook inizializzati dai dati (k-means) invece che a caso
     init_storie: 8192
@@ -20,6 +26,9 @@ tokenizer:
 data:
   dir: data/raw/tinystories
   length: 128
+  pesi_fonti: null       # es. [1,1,1]: sorgenti bilanciate (dataset misto, 2026-11-24)
+  solo_fonte: null       # 0 tinystories, 1 simplestories, 2 cosmopedia
+  solo_inizi: false      # solo i pezzi che iniziano una storia
   seed: 1234
 
 eval:

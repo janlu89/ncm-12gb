@@ -1,0 +1,1105 @@
+VQVAE, Total parameter count: 36.43M
+VQVAE, Non embedding parameter count: 33.24M
+NCP Transformer, Total parameter count: 88.61M
+NCP Transformer, Non embedding parameter count: 88.30M
+[corruzione] lineare, tasso per livello: [0.0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.0]
+passo 50/43200 loss 7.8977 lr 2.31e-05 gnorm 0.12 97 seq/s GPU 73°C 332.65W
+passo 100/43200 loss 7.7019 lr 4.63e-05 gnorm 0.27 115 seq/s GPU 74°C 334.32W
+passo 150/43200 loss 7.4469 lr 6.94e-05 gnorm 0.59 114 seq/s GPU 74°C 334.47W
+passo 200/43200 loss 7.2563 lr 9.26e-05 gnorm 0.74 115 seq/s GPU 74°C 334.14W
+passo 250/43200 loss 7.0104 lr 1.16e-04 gnorm 0.84 115 seq/s GPU 74°C 335.02W
+[checkpoint] passo 261 salvato (periodico, 1.2s)
+passo 300/43200 loss 6.8096 lr 1.39e-04 gnorm 1.05 113 seq/s GPU 74°C 332.64W
+passo 350/43200 loss 6.5581 lr 1.62e-04 gnorm 1.03 115 seq/s GPU 75°C 334.86W
+passo 400/43200 loss 6.2876 lr 1.85e-04 gnorm 1.13 115 seq/s GPU 74°C 333.2W
+passo 450/43200 loss 6.0720 lr 2.08e-04 gnorm 1.09 115 seq/s GPU 74°C 331.97W
+passo 500/43200 loss 5.8022 lr 2.31e-04 gnorm 1.03 115 seq/s GPU 74°C 335.86W
+[checkpoint] passo 532 salvato (periodico, 1.3s)
+passo 550/43200 loss 5.5954 lr 2.55e-04 gnorm 1.00 113 seq/s GPU 74°C 336.79W
+passo 600/43200 loss 5.3813 lr 2.78e-04 gnorm 1.07 115 seq/s GPU 75°C 336.27W
+passo 650/43200 loss 5.2363 lr 3.01e-04 gnorm 0.92 115 seq/s GPU 75°C 329.6W
+passo 700/43200 loss 5.0856 lr 3.24e-04 gnorm 0.95 115 seq/s GPU 74°C 331.24W
+passo 750/43200 loss 4.9778 lr 3.47e-04 gnorm 0.93 115 seq/s GPU 75°C 330.27W
+passo 800/43200 loss 4.8303 lr 3.70e-04 gnorm 0.89 115 seq/s GPU 74°C 331.85W
+[checkpoint] passo 803 salvato (periodico, 1.0s)
+passo 850/43200 loss 4.7724 lr 3.94e-04 gnorm 0.87 113 seq/s GPU 74°C 332.89W
+passo 900/43200 loss 4.5941 lr 4.17e-04 gnorm 0.88 115 seq/s GPU 74°C 336.76W
+passo 950/43200 loss 4.5260 lr 4.40e-04 gnorm 0.81 115 seq/s GPU 75°C 335.97W
+passo 1000/43200 loss 4.4893 lr 4.63e-04 gnorm 0.78 115 seq/s GPU 75°C 331.77W
+passo 1050/43200 loss 4.4533 lr 4.86e-04 gnorm 0.74 115 seq/s GPU 74°C 331.62W
+[checkpoint] passo 1074 salvato (periodico, 1.3s)
+passo 1100/43200 loss 4.4270 lr 5.09e-04 gnorm 0.77 113 seq/s GPU 74°C 333.59W
+passo 1150/43200 loss 4.2896 lr 5.32e-04 gnorm 0.70 115 seq/s GPU 75°C 335.77W
+passo 1200/43200 loss 4.2510 lr 5.56e-04 gnorm 0.72 115 seq/s GPU 74°C 336.76W
+passo 1250/43200 loss 4.2181 lr 5.79e-04 gnorm 0.66 115 seq/s GPU 74°C 333.12W
+passo 1300/43200 loss 4.1095 lr 6.02e-04 gnorm 0.64 115 seq/s GPU 75°C 333.82W
+[checkpoint] passo 1345 salvato (periodico, 1.3s)
+passo 1350/43200 loss 4.1011 lr 6.25e-04 gnorm 0.65 113 seq/s GPU 74°C 330.77W
+passo 1400/43200 loss 4.0970 lr 6.48e-04 gnorm 0.61 115 seq/s GPU 74°C 331.04W
+passo 1450/43200 loss 4.0602 lr 6.71e-04 gnorm 0.59 115 seq/s GPU 74°C 334.3W
+passo 1500/43200 loss 4.0314 lr 6.94e-04 gnorm 0.61 115 seq/s GPU 75°C 332.91W
+passo 1550/43200 loss 3.9871 lr 7.18e-04 gnorm 0.57 115 seq/s GPU 75°C 333.95W
+passo 1600/43200 loss 3.9729 lr 7.41e-04 gnorm 0.57 115 seq/s GPU 75°C 331.19W
+[checkpoint] passo 1616 salvato (periodico, 1.3s)
+passo 1650/43200 loss 3.8898 lr 7.64e-04 gnorm 0.53 113 seq/s GPU 74°C 331.92W
+passo 1700/43200 loss 3.9547 lr 7.87e-04 gnorm 0.56 115 seq/s GPU 75°C 332.52W
+passo 1750/43200 loss 3.7854 lr 8.10e-04 gnorm 0.55 115 seq/s GPU 75°C 337.2W
+passo 1800/43200 loss 3.8891 lr 8.33e-04 gnorm 0.53 115 seq/s GPU 75°C 333.98W
+passo 1850/43200 loss 3.8347 lr 8.56e-04 gnorm 0.50 115 seq/s GPU 75°C 333.17W
+[checkpoint] passo 1887 salvato (periodico, 1.2s)
+passo 1900/43200 loss 3.8103 lr 8.80e-04 gnorm 0.53 112 seq/s GPU 74°C 319.34W
+passo 1950/43200 loss 3.8331 lr 9.03e-04 gnorm 0.48 115 seq/s GPU 75°C 336.63W
+passo 2000/43200 loss 3.7894 lr 9.26e-04 gnorm 0.50 115 seq/s GPU 75°C 333.02W
+passo 2050/43200 loss 3.8080 lr 9.49e-04 gnorm 0.45 115 seq/s GPU 75°C 336.52W
+passo 2100/43200 loss 3.8022 lr 9.72e-04 gnorm 0.47 115 seq/s GPU 75°C 334.39W
+passo 2150/43200 loss 3.6898 lr 9.95e-04 gnorm 0.46 115 seq/s GPU 75°C 338.18W
+[checkpoint] passo 2157 salvato (periodico, 1.2s)
+~/venv/ncm/lib/python3.10/site-packages/torch/nn/attention/flex_attention.py:2596: UserWarning: flex_attention called without torch.compile() - this will use an unfused implementation that materializes the full scores matrix instead of generating a fused kernel.
+
+SOLUTION: Use torch.compile(flex_attention)(...)
+
+If you want to debug your score_mod/mask_mod, you can set:
+torch.nn.attention.flex_attention._FLEX_ATTENTION_DISABLE_COMPILE_DEBUG = True
+
+This will allow you to use print statements or breakpoints. Note: This doesn't work with the backwards pass and may produce incorrect results.
+  _warn_once(
+[W1129 21:45:17.612426111 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1262485504 bytes (free: 1031536640, total: 12486836224).
+[eval] passo 2160: val_loss=2.406 val_L1=6.603 val_acc_L1=0.04907 val_L6=3.025 val_acc_L6=0.374 val_L11=0.4901 val_acc_L11=0.8602 val_per_livello=[6.6027, 5.8618, 4.6298, 3.9353, 3.4827, 3.0254, 1.3355, 2.3125, 2.6934, 2.6633, 0.4901]
+passo 2200/43200 loss 3.6698 lr 1.00e-03 gnorm 0.44 53 seq/s GPU 75°C 332.62W
+passo 2250/43200 loss 3.6977 lr 1.00e-03 gnorm 0.44 115 seq/s GPU 75°C 338.17W
+passo 2300/43200 loss 3.5987 lr 1.00e-03 gnorm 0.44 115 seq/s GPU 75°C 336.32W
+passo 2350/43200 loss 3.6622 lr 1.00e-03 gnorm 0.42 116 seq/s GPU 75°C 337.21W
+[checkpoint] passo 2371 salvato (periodico, 1.3s)
+passo 2400/43200 loss 3.5816 lr 1.00e-03 gnorm 0.42 113 seq/s GPU 75°C 336.0W
+passo 2450/43200 loss 3.6509 lr 1.00e-03 gnorm 0.42 115 seq/s GPU 75°C 335.69W
+passo 2500/43200 loss 3.5383 lr 1.00e-03 gnorm 0.41 115 seq/s GPU 75°C 333.6W
+passo 2550/43200 loss 3.5453 lr 1.00e-03 gnorm 0.39 116 seq/s GPU 75°C 335.53W
+passo 2600/43200 loss 3.6096 lr 1.00e-03 gnorm 0.42 116 seq/s GPU 75°C 337.38W
+[checkpoint] passo 2642 salvato (periodico, 1.2s)
+passo 2650/43200 loss 3.4844 lr 1.00e-03 gnorm 0.41 112 seq/s GPU 75°C 335.96W
+passo 2700/43200 loss 3.4438 lr 1.00e-03 gnorm 0.40 115 seq/s GPU 75°C 334.61W
+passo 2750/43200 loss 3.5362 lr 1.00e-03 gnorm 0.40 116 seq/s GPU 75°C 336.48W
+passo 2800/43200 loss 3.5601 lr 9.99e-04 gnorm 0.40 116 seq/s GPU 75°C 337.73W
+passo 2850/43200 loss 3.5108 lr 9.99e-04 gnorm 0.38 116 seq/s GPU 75°C 336.22W
+passo 2900/43200 loss 3.4550 lr 9.99e-04 gnorm 0.39 116 seq/s GPU 75°C 333.13W
+[checkpoint] passo 2914 salvato (periodico, 1.3s)
+passo 2950/43200 loss 3.4228 lr 9.99e-04 gnorm 0.39 113 seq/s GPU 75°C 335.8W
+passo 3000/43200 loss 3.4596 lr 9.99e-04 gnorm 0.41 116 seq/s GPU 75°C 336.79W
+passo 3050/43200 loss 3.5195 lr 9.99e-04 gnorm 0.39 116 seq/s GPU 75°C 335.2W
+passo 3100/43200 loss 3.4436 lr 9.99e-04 gnorm 0.40 116 seq/s GPU 75°C 337.25W
+passo 3150/43200 loss 3.3443 lr 9.99e-04 gnorm 0.38 116 seq/s GPU 75°C 336.33W
+[checkpoint] passo 3186 salvato (periodico, 1.3s)
+passo 3200/43200 loss 3.4078 lr 9.99e-04 gnorm 0.40 113 seq/s GPU 75°C 337.54W
+passo 3250/43200 loss 3.3438 lr 9.98e-04 gnorm 0.41 116 seq/s GPU 75°C 335.97W
+passo 3300/43200 loss 3.4078 lr 9.98e-04 gnorm 0.40 116 seq/s GPU 75°C 337.15W
+passo 3350/43200 loss 3.4839 lr 9.98e-04 gnorm 0.41 115 seq/s GPU 75°C 331.74W
+passo 3400/43200 loss 3.3272 lr 9.98e-04 gnorm 0.40 115 seq/s GPU 75°C 333.84W
+passo 3450/43200 loss 3.3840 lr 9.98e-04 gnorm 0.40 116 seq/s GPU 75°C 335.95W
+[checkpoint] passo 3457 salvato (periodico, 1.3s)
+passo 3500/43200 loss 3.3546 lr 9.98e-04 gnorm 0.39 113 seq/s GPU 75°C 337.85W
+passo 3550/43200 loss 3.2928 lr 9.97e-04 gnorm 0.37 116 seq/s GPU 75°C 335.18W
+passo 3600/43200 loss 3.2837 lr 9.97e-04 gnorm 0.38 116 seq/s GPU 75°C 337.65W
+passo 3650/43200 loss 3.3377 lr 9.97e-04 gnorm 0.37 115 seq/s GPU 75°C 333.58W
+passo 3700/43200 loss 3.2191 lr 9.97e-04 gnorm 0.38 116 seq/s GPU 75°C 336.1W
+[checkpoint] passo 3728 salvato (periodico, 1.3s)
+passo 3750/43200 loss 3.3084 lr 9.97e-04 gnorm 0.38 113 seq/s GPU 75°C 338.16W
+passo 3800/43200 loss 3.2321 lr 9.96e-04 gnorm 0.36 116 seq/s GPU 75°C 333.3W
+passo 3850/43200 loss 3.2598 lr 9.96e-04 gnorm 0.38 115 seq/s GPU 75°C 333.12W
+passo 3900/43200 loss 3.1879 lr 9.96e-04 gnorm 0.38 116 seq/s GPU 75°C 336.66W
+passo 3950/43200 loss 3.2320 lr 9.96e-04 gnorm 0.37 116 seq/s GPU 75°C 333.34W
+passo 4000/43200 loss 3.3172 lr 9.96e-04 gnorm 0.38 116 seq/s GPU 75°C 337.42W
+[checkpoint] passo 4000 salvato (periodico, 1.3s)
+passo 4050/43200 loss 3.3324 lr 9.95e-04 gnorm 0.36 113 seq/s GPU 75°C 332.89W
+passo 4100/43200 loss 3.2421 lr 9.95e-04 gnorm 0.37 116 seq/s GPU 75°C 336.63W
+passo 4150/43200 loss 3.2425 lr 9.95e-04 gnorm 0.37 115 seq/s GPU 75°C 332.74W
+passo 4200/43200 loss 3.2355 lr 9.95e-04 gnorm 0.36 115 seq/s GPU 75°C 336.84W
+passo 4250/43200 loss 3.1996 lr 9.94e-04 gnorm 0.38 115 seq/s GPU 75°C 335.67W
+[checkpoint] passo 4271 salvato (periodico, 1.3s)
+passo 4300/43200 loss 3.2162 lr 9.94e-04 gnorm 0.35 113 seq/s GPU 75°C 336.83W
+[eval] passo 4320: val_loss=1.987 val_L1=6.563 val_acc_L1=0.05347 val_L6=2.342 val_acc_L6=0.463 val_L11=0.4013 val_acc_L11=0.8749 val_per_livello=[6.563, 5.4608, 4.2301, 3.501, 2.8772, 2.3419, 0.9495, 1.7745, 2.1586, 2.185, 0.4013]
+passo 4350/43200 loss 3.1603 lr 9.94e-04 gnorm 0.36 53 seq/s GPU 75°C 333.47W
+passo 4400/43200 loss 3.1712 lr 9.93e-04 gnorm 0.36 115 seq/s GPU 75°C 336.97W
+passo 4450/43200 loss 3.1158 lr 9.93e-04 gnorm 0.34 115 seq/s GPU 75°C 331.95W
+[checkpoint] passo 4483 salvato (periodico, 1.2s)
+passo 4500/43200 loss 3.1471 lr 9.93e-04 gnorm 0.36 113 seq/s GPU 75°C 335.58W
+passo 4550/43200 loss 3.1290 lr 9.92e-04 gnorm 0.35 116 seq/s GPU 75°C 336.18W
+passo 4600/43200 loss 3.1596 lr 9.92e-04 gnorm 0.36 116 seq/s GPU 75°C 336.52W
+passo 4650/43200 loss 3.2155 lr 9.92e-04 gnorm 0.36 115 seq/s GPU 75°C 335.17W
+passo 4700/43200 loss 3.1660 lr 9.92e-04 gnorm 0.36 116 seq/s GPU 75°C 337.12W
+passo 4750/43200 loss 3.0833 lr 9.91e-04 gnorm 0.35 116 seq/s GPU 75°C 336.6W
+[checkpoint] passo 4754 salvato (periodico, 1.2s)
+passo 4800/43200 loss 3.1938 lr 9.91e-04 gnorm 0.33 113 seq/s GPU 75°C 331.55W
+passo 4850/43200 loss 3.1383 lr 9.91e-04 gnorm 0.35 115 seq/s GPU 75°C 336.36W
+passo 4900/43200 loss 3.1699 lr 9.90e-04 gnorm 0.35 116 seq/s GPU 75°C 334.19W
+passo 4950/43200 loss 3.1542 lr 9.90e-04 gnorm 0.35 115 seq/s GPU 75°C 336.27W
+passo 5000/43200 loss 3.1399 lr 9.89e-04 gnorm 0.34 115 seq/s GPU 75°C 332.28W
+[checkpoint] passo 5025 salvato (periodico, 1.2s)
+passo 5050/43200 loss 3.0824 lr 9.89e-04 gnorm 0.34 112 seq/s GPU 75°C 331.67W
+passo 5100/43200 loss 3.1131 lr 9.89e-04 gnorm 0.39 116 seq/s GPU 75°C 331.48W
+passo 5150/43200 loss 3.1159 lr 9.88e-04 gnorm 0.34 116 seq/s GPU 75°C 337.13W
+passo 5200/43200 loss 3.1384 lr 9.88e-04 gnorm 0.32 116 seq/s GPU 75°C 335.07W
+passo 5250/43200 loss 3.1304 lr 9.87e-04 gnorm 0.33 116 seq/s GPU 75°C 336.81W
+[checkpoint] passo 5297 salvato (periodico, 1.2s)
+passo 5300/43200 loss 3.0859 lr 9.87e-04 gnorm 0.32 113 seq/s GPU 74°C 336.82W
+passo 5350/43200 loss 3.1412 lr 9.87e-04 gnorm 0.34 116 seq/s GPU 75°C 337.2W
+passo 5400/43200 loss 3.0933 lr 9.86e-04 gnorm 0.33 116 seq/s GPU 75°C 333.59W
+passo 5450/43200 loss 3.1564 lr 9.86e-04 gnorm 0.35 116 seq/s GPU 75°C 337.38W
+passo 5500/43200 loss 3.1414 lr 9.85e-04 gnorm 0.34 115 seq/s GPU 75°C 333.94W
+passo 5550/43200 loss 3.0446 lr 9.85e-04 gnorm 0.33 115 seq/s GPU 75°C 334.93W
+[checkpoint] passo 5568 salvato (periodico, 1.3s)
+passo 5600/43200 loss 3.1520 lr 9.84e-04 gnorm 0.34 113 seq/s GPU 75°C 335.88W
+passo 5650/43200 loss 3.1241 lr 9.84e-04 gnorm 0.33 116 seq/s GPU 75°C 337.23W
+passo 5700/43200 loss 3.1001 lr 9.84e-04 gnorm 0.34 115 seq/s GPU 75°C 333.65W
+passo 5750/43200 loss 3.0809 lr 9.83e-04 gnorm 0.31 115 seq/s GPU 75°C 336.46W
+passo 5800/43200 loss 3.1182 lr 9.83e-04 gnorm 0.33 116 seq/s GPU 75°C 335.38W
+[checkpoint] passo 5839 salvato (periodico, 1.3s)
+passo 5850/43200 loss 2.9628 lr 9.82e-04 gnorm 0.33 112 seq/s GPU 73°C 317.96W
+passo 5900/43200 loss 3.1146 lr 9.82e-04 gnorm 0.33 115 seq/s GPU 75°C 335.11W
+passo 5950/43200 loss 3.0165 lr 9.81e-04 gnorm 0.33 115 seq/s GPU 75°C 336.91W
+passo 6000/43200 loss 3.0197 lr 9.81e-04 gnorm 0.33 115 seq/s GPU 75°C 337.12W
+passo 6050/43200 loss 3.0424 lr 9.80e-04 gnorm 0.32 115 seq/s GPU 75°C 332.64W
+passo 6100/43200 loss 2.9947 lr 9.80e-04 gnorm 0.33 115 seq/s GPU 75°C 336.86W
+[checkpoint] passo 6109 salvato (periodico, 1.2s)
+passo 6150/43200 loss 3.0473 lr 9.79e-04 gnorm 0.33 113 seq/s GPU 75°C 336.7W
+passo 6200/43200 loss 3.0107 lr 9.79e-04 gnorm 0.32 115 seq/s GPU 75°C 332.19W
+passo 6250/43200 loss 2.9713 lr 9.78e-04 gnorm 0.32 115 seq/s GPU 75°C 336.52W
+passo 6300/43200 loss 2.9593 lr 9.78e-04 gnorm 0.31 115 seq/s GPU 74°C 332.9W
+passo 6350/43200 loss 3.0576 lr 9.77e-04 gnorm 0.34 116 seq/s GPU 75°C 333.84W
+[checkpoint] passo 6380 salvato (periodico, 1.2s)
+passo 6400/43200 loss 2.9773 lr 9.77e-04 gnorm 0.31 114 seq/s GPU 75°C 333.6W
+passo 6450/43200 loss 3.0289 lr 9.76e-04 gnorm 0.32 117 seq/s GPU 75°C 335.85W
+[eval] passo 6480: val_loss=1.862 val_L1=6.529 val_acc_L1=0.05179 val_L6=2.094 val_acc_L6=0.4978 val_L11=0.3736 val_acc_L11=0.8807 val_per_livello=[6.529, 5.365, 4.1274, 3.3204, 2.6416, 2.0941, 0.8298, 1.6328, 2.0144, 2.066, 0.3736]
+passo 6500/43200 loss 3.0421 lr 9.75e-04 gnorm 0.31 54 seq/s GPU 75°C 336.48W
+passo 6550/43200 loss 3.1061 lr 9.75e-04 gnorm 0.32 115 seq/s GPU 75°C 333.14W
+[checkpoint] passo 6596 salvato (periodico, 1.2s)
+passo 6600/43200 loss 3.0344 lr 9.74e-04 gnorm 0.33 113 seq/s GPU 75°C 336.85W
+passo 6650/43200 loss 3.0323 lr 9.74e-04 gnorm 0.31 116 seq/s GPU 75°C 333.36W
+passo 6700/43200 loss 3.0026 lr 9.73e-04 gnorm 0.32 116 seq/s GPU 75°C 333.69W
+passo 6750/43200 loss 2.9862 lr 9.73e-04 gnorm 0.31 116 seq/s GPU 75°C 336.45W
+passo 6800/43200 loss 3.0337 lr 9.72e-04 gnorm 0.32 116 seq/s GPU 75°C 336.48W
+passo 6850/43200 loss 3.0521 lr 9.71e-04 gnorm 0.32 117 seq/s GPU 75°C 333.52W
+[checkpoint] passo 6869 salvato (periodico, 1.2s)
+passo 6900/43200 loss 2.9962 lr 9.71e-04 gnorm 0.33 114 seq/s GPU 75°C 333.25W
+passo 6950/43200 loss 2.9681 lr 9.70e-04 gnorm 0.31 117 seq/s GPU 75°C 333.47W
+passo 7000/43200 loss 2.9690 lr 9.69e-04 gnorm 0.31 117 seq/s GPU 75°C 332.47W
+passo 7050/43200 loss 2.9686 lr 9.69e-04 gnorm 0.30 117 seq/s GPU 75°C 332.34W
+passo 7100/43200 loss 2.9854 lr 9.68e-04 gnorm 0.31 117 seq/s GPU 75°C 333.01W
+[checkpoint] passo 7144 salvato (periodico, 1.2s)
+passo 7150/43200 loss 2.9154 lr 9.68e-04 gnorm 0.32 114 seq/s GPU 75°C 336.11W
+passo 7200/43200 loss 2.9700 lr 9.67e-04 gnorm 0.32 117 seq/s GPU 75°C 336.57W
+passo 7250/43200 loss 2.9547 lr 9.66e-04 gnorm 0.30 117 seq/s GPU 75°C 331.34W
+passo 7300/43200 loss 2.9664 lr 9.66e-04 gnorm 0.30 117 seq/s GPU 75°C 336.89W
+passo 7350/43200 loss 2.9283 lr 9.65e-04 gnorm 0.30 117 seq/s GPU 75°C 332.77W
+passo 7400/43200 loss 2.9698 lr 9.64e-04 gnorm 0.32 117 seq/s GPU 75°C 335.85W
+[checkpoint] passo 7419 salvato (periodico, 1.2s)
+passo 7450/43200 loss 2.9406 lr 9.64e-04 gnorm 0.30 114 seq/s GPU 75°C 337.24W
+passo 7500/43200 loss 2.8837 lr 9.63e-04 gnorm 0.29 117 seq/s GPU 75°C 332.71W
+passo 7550/43200 loss 3.0127 lr 9.62e-04 gnorm 0.30 117 seq/s GPU 75°C 335.74W
+passo 7600/43200 loss 2.9077 lr 9.62e-04 gnorm 0.31 117 seq/s GPU 75°C 333.67W
+passo 7650/43200 loss 3.0137 lr 9.61e-04 gnorm 0.31 117 seq/s GPU 75°C 335.51W
+[checkpoint] passo 7694 salvato (periodico, 1.2s)
+passo 7700/43200 loss 2.9672 lr 9.60e-04 gnorm 0.31 114 seq/s GPU 74°C 322.47W
+passo 7750/43200 loss 2.9144 lr 9.59e-04 gnorm 0.31 117 seq/s GPU 75°C 336.38W
+passo 7800/43200 loss 3.0047 lr 9.59e-04 gnorm 0.30 117 seq/s GPU 75°C 336.63W
+passo 7850/43200 loss 2.9098 lr 9.58e-04 gnorm 0.31 117 seq/s GPU 75°C 333.73W
+passo 7900/43200 loss 2.9775 lr 9.57e-04 gnorm 0.31 117 seq/s GPU 75°C 336.76W
+passo 7950/43200 loss 2.9839 lr 9.57e-04 gnorm 0.31 117 seq/s GPU 75°C 336.31W
+[checkpoint] passo 7969 salvato (periodico, 1.2s)
+passo 8000/43200 loss 2.9938 lr 9.56e-04 gnorm 0.31 114 seq/s GPU 75°C 336.88W
+passo 8050/43200 loss 2.9603 lr 9.55e-04 gnorm 0.31 117 seq/s GPU 75°C 335.13W
+passo 8100/43200 loss 3.0055 lr 9.54e-04 gnorm 0.30 117 seq/s GPU 75°C 335.23W
+passo 8150/43200 loss 2.9589 lr 9.54e-04 gnorm 0.30 117 seq/s GPU 75°C 331.97W
+passo 8200/43200 loss 2.9600 lr 9.53e-04 gnorm 0.29 117 seq/s GPU 75°C 334.96W
+[checkpoint] passo 8244 salvato (periodico, 1.2s)
+passo 8250/43200 loss 2.9535 lr 9.52e-04 gnorm 0.30 114 seq/s GPU 74°C 335.08W
+passo 8300/43200 loss 2.9807 lr 9.51e-04 gnorm 0.28 117 seq/s GPU 75°C 335.01W
+passo 8350/43200 loss 2.9872 lr 9.50e-04 gnorm 0.30 117 seq/s GPU 75°C 337.25W
+passo 8400/43200 loss 2.8693 lr 9.50e-04 gnorm 0.30 117 seq/s GPU 75°C 332.66W
+passo 8450/43200 loss 2.9279 lr 9.49e-04 gnorm 0.33 117 seq/s GPU 75°C 332.46W
+passo 8500/43200 loss 2.9123 lr 9.48e-04 gnorm 0.30 117 seq/s GPU 75°C 337.58W
+[checkpoint] passo 8519 salvato (periodico, 1.2s)
+passo 8550/43200 loss 2.9175 lr 9.47e-04 gnorm 0.29 114 seq/s GPU 75°C 336.46W
+passo 8600/43200 loss 2.9220 lr 9.46e-04 gnorm 0.29 117 seq/s GPU 75°C 332.24W
+[eval] passo 8640: val_loss=1.778 val_L1=6.52 val_acc_L1=0.05344 val_L6=1.929 val_acc_L6=0.5236 val_L11=0.355 val_acc_L11=0.8848 val_per_livello=[6.5198, 5.2951, 4.0228, 3.1943, 2.4836, 1.9293, 0.7597, 1.5421, 1.9264, 1.9799, 0.355]
+passo 8650/43200 loss 2.9617 lr 9.46e-04 gnorm 0.30 55 seq/s GPU 74°C 331.59W
+passo 8700/43200 loss 2.9310 lr 9.45e-04 gnorm 0.31 117 seq/s GPU 75°C 336.29W
+[checkpoint] passo 8738 salvato (periodico, 1.2s)
+passo 8750/43200 loss 2.8757 lr 9.44e-04 gnorm 0.29 114 seq/s GPU 76°C 337.02W
+passo 8800/43200 loss 2.9128 lr 9.43e-04 gnorm 0.31 117 seq/s GPU 75°C 331.08W
+passo 8850/43200 loss 2.9292 lr 9.42e-04 gnorm 0.32 117 seq/s GPU 75°C 336.97W
+passo 8900/43200 loss 2.9340 lr 9.41e-04 gnorm 0.31 117 seq/s GPU 75°C 337.36W
+passo 8950/43200 loss 2.9382 lr 9.41e-04 gnorm 0.31 117 seq/s GPU 75°C 336.51W
+passo 9000/43200 loss 2.9132 lr 9.40e-04 gnorm 0.30 117 seq/s GPU 75°C 336.18W
+[checkpoint] passo 9013 salvato (periodico, 1.2s)
+passo 9050/43200 loss 2.9136 lr 9.39e-04 gnorm 0.31 114 seq/s GPU 75°C 335.74W
+passo 9100/43200 loss 2.8954 lr 9.38e-04 gnorm 0.30 117 seq/s GPU 75°C 336.13W
+passo 9150/43200 loss 2.9310 lr 9.37e-04 gnorm 0.31 117 seq/s GPU 75°C 333.5W
+passo 9200/43200 loss 2.9357 lr 9.36e-04 gnorm 0.30 117 seq/s GPU 75°C 333.78W
+passo 9250/43200 loss 2.9002 lr 9.35e-04 gnorm 0.31 117 seq/s GPU 75°C 332.92W
+[checkpoint] passo 9288 salvato (periodico, 1.2s)
+passo 9300/43200 loss 2.9353 lr 9.34e-04 gnorm 0.29 114 seq/s GPU 74°C 334.62W
+passo 9350/43200 loss 2.8531 lr 9.34e-04 gnorm 0.30 117 seq/s GPU 75°C 336.98W
+passo 9400/43200 loss 2.9643 lr 9.33e-04 gnorm 0.30 117 seq/s GPU 75°C 335.33W
+passo 9450/43200 loss 2.9398 lr 9.32e-04 gnorm 0.29 117 seq/s GPU 75°C 337.19W
+passo 9500/43200 loss 2.8616 lr 9.31e-04 gnorm 0.29 117 seq/s GPU 75°C 333.24W
+passo 9550/43200 loss 2.8324 lr 9.30e-04 gnorm 0.29 117 seq/s GPU 74°C 332.87W
+[checkpoint] passo 9563 salvato (periodico, 1.2s)
+passo 9600/43200 loss 2.8920 lr 9.29e-04 gnorm 0.29 114 seq/s GPU 74°C 332.8W
+passo 9650/43200 loss 2.8914 lr 9.28e-04 gnorm 0.29 117 seq/s GPU 75°C 332.33W
+passo 9700/43200 loss 2.8595 lr 9.27e-04 gnorm 0.30 117 seq/s GPU 75°C 336.79W
+passo 9750/43200 loss 2.9329 lr 9.26e-04 gnorm 0.31 117 seq/s GPU 75°C 333.44W
+passo 9800/43200 loss 2.7779 lr 9.25e-04 gnorm 0.28 117 seq/s GPU 75°C 334.9W
+[checkpoint] passo 9838 salvato (periodico, 1.3s)
+passo 9850/43200 loss 2.8607 lr 9.24e-04 gnorm 0.29 114 seq/s GPU 75°C 336.8W
+passo 9900/43200 loss 2.9035 lr 9.23e-04 gnorm 0.30 117 seq/s GPU 75°C 335.67W
+passo 9950/43200 loss 2.8766 lr 9.22e-04 gnorm 0.29 117 seq/s GPU 75°C 337.32W
+passo 10000/43200 loss 2.8679 lr 9.21e-04 gnorm 0.28 117 seq/s GPU 75°C 332.79W
+passo 10050/43200 loss 2.8073 lr 9.20e-04 gnorm 0.29 117 seq/s GPU 75°C 336.74W
+passo 10100/43200 loss 2.8723 lr 9.19e-04 gnorm 0.30 117 seq/s GPU 75°C 336.19W
+[checkpoint] passo 10113 salvato (periodico, 1.2s)
+passo 10150/43200 loss 2.8704 lr 9.18e-04 gnorm 0.29 114 seq/s GPU 75°C 332.73W
+passo 10200/43200 loss 2.8144 lr 9.17e-04 gnorm 0.29 117 seq/s GPU 75°C 333.15W
+passo 10250/43200 loss 2.9715 lr 9.16e-04 gnorm 0.31 117 seq/s GPU 75°C 333.03W
+passo 10300/43200 loss 2.8510 lr 9.15e-04 gnorm 0.31 117 seq/s GPU 75°C 336.05W
+passo 10350/43200 loss 2.7821 lr 9.14e-04 gnorm 0.30 117 seq/s GPU 75°C 332.77W
+[checkpoint] passo 10388 salvato (periodico, 1.2s)
+passo 10400/43200 loss 2.8526 lr 9.13e-04 gnorm 0.29 114 seq/s GPU 74°C 334.42W
+passo 10450/43200 loss 2.8937 lr 9.12e-04 gnorm 0.30 117 seq/s GPU 75°C 336.49W
+passo 10500/43200 loss 2.7823 lr 9.11e-04 gnorm 0.30 117 seq/s GPU 75°C 336.28W
+passo 10550/43200 loss 2.8536 lr 9.10e-04 gnorm 0.29 117 seq/s GPU 75°C 334.09W
+passo 10600/43200 loss 2.8463 lr 9.09e-04 gnorm 0.30 117 seq/s GPU 75°C 334.62W
+passo 10650/43200 loss 2.7632 lr 9.08e-04 gnorm 0.29 117 seq/s GPU 75°C 333.31W
+[checkpoint] passo 10663 salvato (periodico, 1.4s)
+passo 10700/43200 loss 2.8463 lr 9.07e-04 gnorm 0.28 114 seq/s GPU 75°C 334.55W
+passo 10750/43200 loss 2.8158 lr 9.06e-04 gnorm 0.29 117 seq/s GPU 75°C 335.95W
+passo 10800/43200 loss 2.8483 lr 9.05e-04 gnorm 0.30 117 seq/s GPU 75°C 334.69W
+[eval] passo 10800: val_loss=1.727 val_L1=6.515 val_acc_L1=0.05365 val_L6=1.845 val_acc_L6=0.5384 val_L11=0.3475 val_acc_L11=0.8862 val_per_livello=[6.5154, 5.2559, 3.9744, 3.1074, 2.3842, 1.8447, 0.7197, 1.4835, 1.8637, 1.9271, 0.3475]
+passo 10850/43200 loss 2.8649 lr 9.04e-04 gnorm 0.29 55 seq/s GPU 75°C 337.09W
+[checkpoint] passo 10882 salvato (periodico, 1.2s)
+passo 10900/43200 loss 2.7375 lr 9.03e-04 gnorm 0.28 114 seq/s GPU 75°C 336.76W
+passo 10950/43200 loss 2.8527 lr 9.02e-04 gnorm 0.30 117 seq/s GPU 75°C 331.7W
+passo 11000/43200 loss 2.8212 lr 9.01e-04 gnorm 0.29 117 seq/s GPU 75°C 331.96W
+passo 11050/43200 loss 2.8608 lr 9.00e-04 gnorm 0.29 117 seq/s GPU 75°C 332.95W
+passo 11100/43200 loss 2.8384 lr 8.99e-04 gnorm 0.30 117 seq/s GPU 75°C 333.05W
+passo 11150/43200 loss 2.8619 lr 8.98e-04 gnorm 0.31 117 seq/s GPU 75°C 331.35W
+[checkpoint] passo 11157 salvato (periodico, 1.2s)
+passo 11200/43200 loss 2.8404 lr 8.97e-04 gnorm 0.30 114 seq/s GPU 75°C 332.92W
+passo 11250/43200 loss 2.9009 lr 8.95e-04 gnorm 0.31 117 seq/s GPU 75°C 336.7W
+passo 11300/43200 loss 2.9043 lr 8.94e-04 gnorm 0.28 117 seq/s GPU 75°C 332.82W
+passo 11350/43200 loss 2.7999 lr 8.93e-04 gnorm 0.29 117 seq/s GPU 75°C 332.11W
+passo 11400/43200 loss 2.7982 lr 8.92e-04 gnorm 0.30 117 seq/s GPU 75°C 334.92W
+[checkpoint] passo 11432 salvato (periodico, 1.2s)
+passo 11450/43200 loss 2.9675 lr 8.91e-04 gnorm 0.31 114 seq/s GPU 75°C 335.8W
+passo 11500/43200 loss 2.8140 lr 8.90e-04 gnorm 0.28 117 seq/s GPU 75°C 330.39W
+passo 11550/43200 loss 2.7619 lr 8.89e-04 gnorm 0.30 117 seq/s GPU 75°C 334.94W
+passo 11600/43200 loss 2.8105 lr 8.88e-04 gnorm 0.29 117 seq/s GPU 75°C 336.58W
+passo 11650/43200 loss 2.7821 lr 8.86e-04 gnorm 0.30 117 seq/s GPU 75°C 335.91W
+passo 11700/43200 loss 2.7971 lr 8.85e-04 gnorm 0.28 117 seq/s GPU 75°C 336.76W
+[checkpoint] passo 11707 salvato (periodico, 1.2s)
+passo 11750/43200 loss 2.7683 lr 8.84e-04 gnorm 0.29 114 seq/s GPU 75°C 331.68W
+passo 11800/43200 loss 2.7977 lr 8.83e-04 gnorm 0.28 117 seq/s GPU 75°C 334.11W
+passo 11850/43200 loss 2.8264 lr 8.82e-04 gnorm 0.28 117 seq/s GPU 75°C 335.94W
+passo 11900/43200 loss 2.8078 lr 8.81e-04 gnorm 0.30 117 seq/s GPU 75°C 332.31W
+passo 11950/43200 loss 2.8250 lr 8.79e-04 gnorm 0.29 117 seq/s GPU 75°C 337.71W
+[checkpoint] passo 11982 salvato (periodico, 1.3s)
+passo 12000/43200 loss 2.8664 lr 8.78e-04 gnorm 0.31 114 seq/s GPU 75°C 336.05W
+passo 12050/43200 loss 2.8251 lr 8.77e-04 gnorm 0.29 117 seq/s GPU 75°C 333.4W
+passo 12100/43200 loss 2.8794 lr 8.76e-04 gnorm 0.30 117 seq/s GPU 75°C 335.53W
+passo 12150/43200 loss 2.8236 lr 8.75e-04 gnorm 0.30 117 seq/s GPU 75°C 337.21W
+passo 12200/43200 loss 2.7711 lr 8.74e-04 gnorm 0.30 117 seq/s GPU 75°C 336.56W
+passo 12250/43200 loss 2.7463 lr 8.72e-04 gnorm 0.29 117 seq/s GPU 75°C 333.59W
+[checkpoint] passo 12257 salvato (periodico, 1.2s)
+passo 12300/43200 loss 2.7891 lr 8.71e-04 gnorm 0.27 114 seq/s GPU 75°C 333.83W
+passo 12350/43200 loss 2.7977 lr 8.70e-04 gnorm 0.30 117 seq/s GPU 75°C 336.93W
+passo 12400/43200 loss 2.8014 lr 8.69e-04 gnorm 0.29 117 seq/s GPU 75°C 335.27W
+passo 12450/43200 loss 2.8184 lr 8.67e-04 gnorm 0.31 117 seq/s GPU 75°C 330.52W
+passo 12500/43200 loss 2.8383 lr 8.66e-04 gnorm 0.30 117 seq/s GPU 75°C 334.6W
+[checkpoint] passo 12532 salvato (periodico, 1.2s)
+passo 12550/43200 loss 2.7125 lr 8.65e-04 gnorm 0.28 114 seq/s GPU 75°C 334.53W
+passo 12600/43200 loss 2.8761 lr 8.64e-04 gnorm 0.31 117 seq/s GPU 75°C 332.42W
+passo 12650/43200 loss 2.8132 lr 8.63e-04 gnorm 0.29 117 seq/s GPU 75°C 336.38W
+passo 12700/43200 loss 2.8320 lr 8.61e-04 gnorm 0.30 117 seq/s GPU 75°C 336.35W
+passo 12750/43200 loss 2.7413 lr 8.60e-04 gnorm 0.30 117 seq/s GPU 75°C 334.45W
+passo 12800/43200 loss 2.8796 lr 8.59e-04 gnorm 0.30 117 seq/s GPU 75°C 332.83W
+[checkpoint] passo 12807 salvato (periodico, 1.2s)
+passo 12850/43200 loss 2.7810 lr 8.58e-04 gnorm 0.29 114 seq/s GPU 75°C 333.18W
+passo 12900/43200 loss 2.7710 lr 8.56e-04 gnorm 0.28 117 seq/s GPU 75°C 335.37W
+passo 12950/43200 loss 2.7700 lr 8.55e-04 gnorm 0.30 117 seq/s GPU 75°C 332.88W
+[eval] passo 12960: val_loss=1.693 val_L1=6.513 val_acc_L1=0.0531 val_L6=1.777 val_acc_L6=0.5506 val_L11=0.3397 val_acc_L11=0.8881 val_per_livello=[6.5129, 5.2244, 3.9358, 3.0497, 2.3055, 1.7773, 0.692, 1.4466, 1.8347, 1.8929, 0.3397]
+passo 13000/43200 loss 2.8020 lr 8.54e-04 gnorm 0.30 55 seq/s GPU 75°C 332.49W
+[checkpoint] passo 13026 salvato (periodico, 1.2s)
+passo 13050/43200 loss 2.8198 lr 8.53e-04 gnorm 0.31 114 seq/s GPU 75°C 330.99W
+passo 13100/43200 loss 2.8170 lr 8.51e-04 gnorm 0.30 117 seq/s GPU 75°C 332.91W
+passo 13150/43200 loss 2.7729 lr 8.50e-04 gnorm 0.29 117 seq/s GPU 75°C 332.37W
+passo 13200/43200 loss 2.8962 lr 8.49e-04 gnorm 0.30 117 seq/s GPU 75°C 331.94W
+passo 13250/43200 loss 2.7718 lr 8.47e-04 gnorm 0.29 117 seq/s GPU 75°C 331.54W
+passo 13300/43200 loss 2.7326 lr 8.46e-04 gnorm 0.30 117 seq/s GPU 75°C 333.43W
+[checkpoint] passo 13301 salvato (periodico, 1.2s)
+passo 13350/43200 loss 2.8249 lr 8.45e-04 gnorm 0.30 114 seq/s GPU 75°C 333.21W
+passo 13400/43200 loss 2.8098 lr 8.43e-04 gnorm 0.30 117 seq/s GPU 75°C 336.92W
+passo 13450/43200 loss 2.7907 lr 8.42e-04 gnorm 0.31 117 seq/s GPU 75°C 335.4W
+passo 13500/43200 loss 2.7619 lr 8.41e-04 gnorm 0.31 117 seq/s GPU 75°C 334.58W
+passo 13550/43200 loss 2.8443 lr 8.40e-04 gnorm 0.31 117 seq/s GPU 75°C 332.73W
+[checkpoint] passo 13576 salvato (periodico, 1.2s)
+passo 13600/43200 loss 2.7915 lr 8.38e-04 gnorm 0.30 114 seq/s GPU 75°C 335.71W
+passo 13650/43200 loss 2.7518 lr 8.37e-04 gnorm 0.28 117 seq/s GPU 75°C 332.51W
+passo 13700/43200 loss 2.8164 lr 8.36e-04 gnorm 0.30 117 seq/s GPU 75°C 333.49W
+passo 13750/43200 loss 2.7812 lr 8.34e-04 gnorm 0.29 117 seq/s GPU 75°C 336.46W
+passo 13800/43200 loss 2.7058 lr 8.33e-04 gnorm 0.31 117 seq/s GPU 75°C 336.64W
+passo 13850/43200 loss 2.7414 lr 8.32e-04 gnorm 0.30 117 seq/s GPU 75°C 336.67W
+[checkpoint] passo 13851 salvato (periodico, 1.2s)
+passo 13900/43200 loss 2.8160 lr 8.30e-04 gnorm 0.30 114 seq/s GPU 75°C 334.95W
+passo 13950/43200 loss 2.7551 lr 8.29e-04 gnorm 0.29 117 seq/s GPU 75°C 337.08W
+passo 14000/43200 loss 2.7744 lr 8.28e-04 gnorm 0.30 117 seq/s GPU 75°C 332.6W
+passo 14050/43200 loss 2.8199 lr 8.26e-04 gnorm 0.30 117 seq/s GPU 75°C 336.2W
+passo 14100/43200 loss 2.7619 lr 8.25e-04 gnorm 0.29 117 seq/s GPU 75°C 331.07W
+[checkpoint] passo 14126 salvato (periodico, 1.3s)
+passo 14150/43200 loss 2.7375 lr 8.23e-04 gnorm 0.29 114 seq/s GPU 75°C 334.03W
+passo 14200/43200 loss 2.7023 lr 8.22e-04 gnorm 0.32 116 seq/s GPU 75°C 334.98W
+passo 14250/43200 loss 2.7033 lr 8.21e-04 gnorm 0.29 116 seq/s GPU 75°C 335.95W
+passo 14300/43200 loss 2.7493 lr 8.19e-04 gnorm 0.30 116 seq/s GPU 75°C 332.82W
+passo 14350/43200 loss 2.7971 lr 8.18e-04 gnorm 0.31 117 seq/s GPU 75°C 336.86W
+[checkpoint] passo 14399 salvato (periodico, 1.3s)
+passo 14400/43200 loss 2.8082 lr 8.17e-04 gnorm 0.30 112 seq/s GPU 73°C 274.55W
+passo 14450/43200 loss 2.7494 lr 8.15e-04 gnorm 0.30 115 seq/s GPU 75°C 338.37W
+passo 14500/43200 loss 2.7770 lr 8.14e-04 gnorm 0.29 115 seq/s GPU 75°C 337.22W
+passo 14550/43200 loss 2.7018 lr 8.12e-04 gnorm 0.30 115 seq/s GPU 75°C 332.3W
+passo 14600/43200 loss 2.7366 lr 8.11e-04 gnorm 0.30 115 seq/s GPU 75°C 332.29W
+passo 14650/43200 loss 2.6609 lr 8.10e-04 gnorm 0.28 115 seq/s GPU 75°C 333.43W
+[checkpoint] passo 14669 salvato (periodico, 1.3s)
+passo 14700/43200 loss 2.8481 lr 8.08e-04 gnorm 0.32 112 seq/s GPU 74°C 335.35W
+passo 14750/43200 loss 2.7139 lr 8.07e-04 gnorm 0.31 115 seq/s GPU 75°C 337.27W
+passo 14800/43200 loss 2.7654 lr 8.05e-04 gnorm 0.29 115 seq/s GPU 75°C 332.5W
+passo 14850/43200 loss 2.7658 lr 8.04e-04 gnorm 0.33 116 seq/s GPU 75°C 335.11W
+passo 14900/43200 loss 2.7377 lr 8.02e-04 gnorm 0.29 115 seq/s GPU 75°C 336.71W
+[checkpoint] passo 14939 salvato (periodico, 1.3s)
+passo 14950/43200 loss 2.7939 lr 8.01e-04 gnorm 0.30 113 seq/s GPU 75°C 335.25W
+passo 15000/43200 loss 2.6909 lr 8.00e-04 gnorm 0.28 116 seq/s GPU 75°C 336.3W
+passo 15050/43200 loss 2.7401 lr 7.98e-04 gnorm 0.31 116 seq/s GPU 75°C 333.94W
+passo 15100/43200 loss 2.7033 lr 7.97e-04 gnorm 0.29 116 seq/s GPU 75°C 336.68W
+[eval] passo 15120: val_loss=1.659 val_L1=6.511 val_acc_L1=0.05441 val_L6=1.707 val_acc_L6=0.561 val_L11=0.3366 val_acc_L11=0.8886 val_per_livello=[6.5107, 5.2261, 3.9029, 2.9954, 2.2411, 1.7067, 0.6622, 1.413, 1.7887, 1.8573, 0.3366]
+passo 15150/43200 loss 2.7847 lr 7.95e-04 gnorm 0.31 55 seq/s GPU 75°C 337.18W
+[checkpoint] passo 15155 salvato (periodico, 1.2s)
+passo 15200/43200 loss 2.7598 lr 7.94e-04 gnorm 0.30 113 seq/s GPU 76°C 334.44W
+passo 15250/43200 loss 2.7082 lr 7.92e-04 gnorm 0.31 116 seq/s GPU 75°C 333.42W
+passo 15300/43200 loss 2.7192 lr 7.91e-04 gnorm 0.30 116 seq/s GPU 75°C 336.24W
+passo 15350/43200 loss 2.6876 lr 7.89e-04 gnorm 0.29 116 seq/s GPU 75°C 336.58W
+passo 15400/43200 loss 2.7419 lr 7.88e-04 gnorm 0.29 116 seq/s GPU 75°C 336.51W
+[checkpoint] passo 15427 salvato (periodico, 1.3s)
+passo 15450/43200 loss 2.7542 lr 7.87e-04 gnorm 0.30 113 seq/s GPU 75°C 333.04W
+passo 15500/43200 loss 2.7519 lr 7.85e-04 gnorm 0.32 116 seq/s GPU 75°C 333.85W
+passo 15550/43200 loss 2.7643 lr 7.84e-04 gnorm 0.31 116 seq/s GPU 75°C 333.55W
+passo 15600/43200 loss 2.7731 lr 7.82e-04 gnorm 0.31 116 seq/s GPU 75°C 333.32W
+passo 15650/43200 loss 2.6525 lr 7.81e-04 gnorm 0.28 116 seq/s GPU 75°C 335.56W
+[checkpoint] passo 15699 salvato (periodico, 1.2s)
+passo 15700/43200 loss 2.7823 lr 7.79e-04 gnorm 0.32 113 seq/s GPU 73°C 307.95W
+passo 15750/43200 loss 2.7029 lr 7.78e-04 gnorm 0.32 114 seq/s GPU 75°C 333.86W
+passo 15800/43200 loss 2.7054 lr 7.76e-04 gnorm 0.30 116 seq/s GPU 75°C 337.05W
+passo 15850/43200 loss 2.8222 lr 7.75e-04 gnorm 0.30 116 seq/s GPU 75°C 336.38W
+passo 15900/43200 loss 2.7477 lr 7.73e-04 gnorm 0.31 116 seq/s GPU 75°C 336.05W
+passo 15950/43200 loss 2.7428 lr 7.72e-04 gnorm 0.30 115 seq/s GPU 75°C 332.65W
+[checkpoint] passo 15964 salvato (pausa (file STOP), 1.3s)
+[pausa] fermato al passo 15964. Per riprendere rilancia lo stesso comando.
+paused
+[config] run esistente: le modifiche da riga di comando sono ignorate, si usa ./runs/gen-tokuff_5529600_43200x128_c50_lr1e-3_flex_s42/config.yaml
+VQVAE, Total parameter count: 36.43M
+VQVAE, Non embedding parameter count: 33.24M
+NCP Transformer, Total parameter count: 88.61M
+NCP Transformer, Non embedding parameter count: 88.30M
+[corruzione] lineare, tasso per livello: [0.0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.0]
+[ripresa] dal passo 15964 (./runs/gen-tokuff_5529600_43200x128_c50_lr1e-3_flex_s42/checkpoints/step_00015964.pt)
+passo 16000/43200 loss 2.7711 lr 7.70e-04 gnorm 0.31 35 seq/s GPU 65°C 328.1W
+passo 16050/43200 loss 2.7480 lr 7.69e-04 gnorm 0.30 115 seq/s GPU 72°C 333.08W
+passo 16100/43200 loss 2.6717 lr 7.67e-04 gnorm 0.29 114 seq/s GPU 74°C 336.33W
+passo 16150/43200 loss 2.7462 lr 7.66e-04 gnorm 0.31 114 seq/s GPU 74°C 334.49W
+[checkpoint] passo 16150 salvato (periodico, 1.2s)
+passo 16200/43200 loss 2.7046 lr 7.64e-04 gnorm 0.29 111 seq/s GPU 74°C 334.58W
+passo 16250/43200 loss 2.7937 lr 7.63e-04 gnorm 0.32 112 seq/s GPU 74°C 333.04W
+passo 16300/43200 loss 2.7135 lr 7.61e-04 gnorm 0.30 109 seq/s GPU 74°C 334.37W
+passo 16350/43200 loss 2.6672 lr 7.60e-04 gnorm 0.28 110 seq/s GPU 74°C 332.87W
+passo 16400/43200 loss 2.7388 lr 7.58e-04 gnorm 0.31 110 seq/s GPU 74°C 336.54W
+[checkpoint] passo 16410 salvato (periodico, 1.2s)
+passo 16450/43200 loss 2.7470 lr 7.57e-04 gnorm 0.33 111 seq/s GPU 74°C 338.27W
+passo 16500/43200 loss 2.6589 lr 7.55e-04 gnorm 0.30 113 seq/s GPU 75°C 336.75W
+passo 16550/43200 loss 2.6920 lr 7.54e-04 gnorm 0.32 116 seq/s GPU 75°C 333.55W
+passo 16600/43200 loss 2.7119 lr 7.52e-04 gnorm 0.31 115 seq/s GPU 74°C 334.5W
+passo 16650/43200 loss 2.7380 lr 7.50e-04 gnorm 0.31 115 seq/s GPU 74°C 332.27W
+[checkpoint] passo 16678 salvato (periodico, 1.3s)
+passo 16700/43200 loss 2.7412 lr 7.49e-04 gnorm 0.30 112 seq/s GPU 74°C 336.96W
+passo 16750/43200 loss 2.6691 lr 7.47e-04 gnorm 0.30 115 seq/s GPU 75°C 335.79W
+passo 16800/43200 loss 2.7738 lr 7.46e-04 gnorm 0.31 115 seq/s GPU 75°C 336.2W
+passo 16850/43200 loss 2.6728 lr 7.44e-04 gnorm 0.29 115 seq/s GPU 75°C 334.97W
+passo 16900/43200 loss 2.7616 lr 7.43e-04 gnorm 0.30 115 seq/s GPU 74°C 334.69W
+[checkpoint] passo 16948 salvato (periodico, 1.2s)
+passo 16950/43200 loss 2.6060 lr 7.41e-04 gnorm 0.29 113 seq/s GPU 73°C 321.62W
+passo 17000/43200 loss 2.6738 lr 7.40e-04 gnorm 0.29 115 seq/s GPU 75°C 335.55W
+passo 17050/43200 loss 2.6994 lr 7.38e-04 gnorm 0.30 115 seq/s GPU 75°C 334.85W
+passo 17100/43200 loss 2.6724 lr 7.36e-04 gnorm 0.30 115 seq/s GPU 75°C 337.06W
+passo 17150/43200 loss 2.6786 lr 7.35e-04 gnorm 0.30 115 seq/s GPU 75°C 336.55W
+passo 17200/43200 loss 2.6551 lr 7.33e-04 gnorm 0.31 115 seq/s GPU 75°C 336.21W
+[checkpoint] passo 17218 salvato (periodico, 1.2s)
+passo 17250/43200 loss 2.7041 lr 7.32e-04 gnorm 0.29 113 seq/s GPU 74°C 336.24W
+~/venv/ncm/lib/python3.10/site-packages/torch/nn/attention/flex_attention.py:2596: UserWarning: flex_attention called without torch.compile() - this will use an unfused implementation that materializes the full scores matrix instead of generating a fused kernel.
+
+SOLUTION: Use torch.compile(flex_attention)(...)
+
+If you want to debug your score_mod/mask_mod, you can set:
+torch.nn.attention.flex_attention._FLEX_ATTENTION_DISABLE_COMPILE_DEBUG = True
+
+This will allow you to use print statements or breakpoints. Note: This doesn't work with the backwards pass and may produce incorrect results.
+  _warn_once(
+[W1130 09:16:41.503980859 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1262485504 bytes (free: 76611584, total: 12486836224).
+[eval] passo 17280: val_loss=1.624 val_L1=6.516 val_acc_L1=0.05377 val_L6=1.651 val_acc_L6=0.5715 val_L11=0.3261 val_acc_L11=0.8917 val_per_livello=[6.5156, 5.2058, 3.8678, 2.9399, 2.1818, 1.6511, 0.6348, 1.3721, 1.744, 1.8234, 0.3261]
+passo 17300/43200 loss 2.7095 lr 7.30e-04 gnorm 0.30 54 seq/s GPU 74°C 334.09W
+passo 17350/43200 loss 2.6955 lr 7.29e-04 gnorm 0.30 114 seq/s GPU 75°C 331.92W
+passo 17400/43200 loss 2.6266 lr 7.27e-04 gnorm 0.29 114 seq/s GPU 75°C 336.61W
+[checkpoint] passo 17430 salvato (periodico, 1.2s)
+passo 17450/43200 loss 2.7172 lr 7.25e-04 gnorm 0.31 112 seq/s GPU 75°C 335.71W
+passo 17500/43200 loss 2.7027 lr 7.24e-04 gnorm 0.30 114 seq/s GPU 75°C 333.94W
+passo 17550/43200 loss 2.6716 lr 7.22e-04 gnorm 0.30 113 seq/s GPU 75°C 335.18W
+passo 17600/43200 loss 2.6867 lr 7.21e-04 gnorm 0.30 112 seq/s GPU 75°C 336.68W
+passo 17650/43200 loss 2.7263 lr 7.19e-04 gnorm 0.31 111 seq/s GPU 75°C 334.52W
+[checkpoint] passo 17694 salvato (periodico, 1.2s)
+passo 17700/43200 loss 2.6329 lr 7.17e-04 gnorm 0.30 109 seq/s GPU 73°C 320.86W
+passo 17750/43200 loss 2.7068 lr 7.16e-04 gnorm 0.31 111 seq/s GPU 74°C 338.41W
+passo 17800/43200 loss 2.7413 lr 7.14e-04 gnorm 0.32 112 seq/s GPU 75°C 336.84W
+passo 17850/43200 loss 2.7481 lr 7.13e-04 gnorm 0.30 111 seq/s GPU 74°C 326.44W
+passo 17900/43200 loss 2.6631 lr 7.11e-04 gnorm 0.33 111 seq/s GPU 74°C 333.1W
+passo 17950/43200 loss 2.6463 lr 7.09e-04 gnorm 0.31 112 seq/s GPU 74°C 332.14W
+[checkpoint] passo 17956 salvato (periodico, 1.1s)
+passo 18000/43200 loss 2.6910 lr 7.08e-04 gnorm 0.30 107 seq/s GPU 73°C 320.64W
+passo 18050/43200 loss 2.7463 lr 7.06e-04 gnorm 0.31 109 seq/s GPU 73°C 322.43W
+passo 18100/43200 loss 2.7136 lr 7.05e-04 gnorm 0.31 113 seq/s GPU 75°C 337.71W
+passo 18150/43200 loss 2.6492 lr 7.03e-04 gnorm 0.29 111 seq/s GPU 75°C 331.34W
+passo 18200/43200 loss 2.6905 lr 7.01e-04 gnorm 0.30 109 seq/s GPU 75°C 332.12W
+[checkpoint] passo 18214 salvato (periodico, 1.1s)
+passo 18250/43200 loss 2.6546 lr 7.00e-04 gnorm 0.30 107 seq/s GPU 74°C 319.69W
+passo 18300/43200 loss 2.7643 lr 6.98e-04 gnorm 0.33 109 seq/s GPU 73°C 320.58W
+passo 18350/43200 loss 2.7386 lr 6.96e-04 gnorm 0.32 112 seq/s GPU 74°C 326.82W
+passo 18400/43200 loss 2.7463 lr 6.95e-04 gnorm 0.31 112 seq/s GPU 75°C 334.18W
+passo 18450/43200 loss 2.5870 lr 6.93e-04 gnorm 0.29 112 seq/s GPU 75°C 335.42W
+[checkpoint] passo 18475 salvato (periodico, 1.1s)
+passo 18500/43200 loss 2.7701 lr 6.92e-04 gnorm 0.31 110 seq/s GPU 75°C 335.7W
+passo 18550/43200 loss 2.6468 lr 6.90e-04 gnorm 0.30 112 seq/s GPU 75°C 336.18W
+passo 18600/43200 loss 2.6958 lr 6.88e-04 gnorm 0.31 112 seq/s GPU 75°C 334.08W
+passo 18650/43200 loss 2.6091 lr 6.87e-04 gnorm 0.31 112 seq/s GPU 75°C 336.82W
+passo 18700/43200 loss 2.7002 lr 6.85e-04 gnorm 0.30 112 seq/s GPU 75°C 332.34W
+[checkpoint] passo 18739 salvato (periodico, 1.1s)
+passo 18750/43200 loss 2.5823 lr 6.83e-04 gnorm 0.30 110 seq/s GPU 74°C 336.34W
+passo 18800/43200 loss 2.7237 lr 6.82e-04 gnorm 0.33 112 seq/s GPU 74°C 326.09W
+passo 18850/43200 loss 2.6669 lr 6.80e-04 gnorm 0.31 112 seq/s GPU 74°C 328.42W
+passo 18900/43200 loss 2.7333 lr 6.78e-04 gnorm 0.32 113 seq/s GPU 75°C 335.55W
+passo 18950/43200 loss 2.7233 lr 6.77e-04 gnorm 0.32 112 seq/s GPU 75°C 334.42W
+passo 19000/43200 loss 2.7464 lr 6.75e-04 gnorm 0.33 112 seq/s GPU 74°C 333.26W
+[checkpoint] passo 19003 salvato (periodico, 1.2s)
+passo 19050/43200 loss 2.6966 lr 6.73e-04 gnorm 0.30 110 seq/s GPU 75°C 336.22W
+passo 19100/43200 loss 2.6373 lr 6.72e-04 gnorm 0.29 112 seq/s GPU 74°C 331.33W
+passo 19150/43200 loss 2.6144 lr 6.70e-04 gnorm 0.30 114 seq/s GPU 75°C 335.24W
+passo 19200/43200 loss 2.5999 lr 6.68e-04 gnorm 0.31 117 seq/s GPU 74°C 323.69W
+passo 19250/43200 loss 2.6264 lr 6.67e-04 gnorm 0.31 117 seq/s GPU 74°C 332.5W
+[checkpoint] passo 19272 salvato (periodico, 1.2s)
+passo 19300/43200 loss 2.7135 lr 6.65e-04 gnorm 0.32 115 seq/s GPU 75°C 334.82W
+passo 19350/43200 loss 2.6761 lr 6.64e-04 gnorm 0.32 117 seq/s GPU 75°C 336.17W
+passo 19400/43200 loss 2.6826 lr 6.62e-04 gnorm 0.30 117 seq/s GPU 75°C 335.58W
+[eval] passo 19440: val_loss=1.599 val_L1=6.506 val_acc_L1=0.05502 val_L6=1.608 val_acc_L6=0.579 val_L11=0.322 val_acc_L11=0.8927 val_per_livello=[6.5063, 5.1911, 3.8251, 2.8961, 2.1333, 1.608, 0.6187, 1.3479, 1.7152, 1.7925, 0.322]
+passo 19450/43200 loss 2.6862 lr 6.60e-04 gnorm 0.32 55 seq/s GPU 74°C 334.92W
+[checkpoint] passo 19491 salvato (periodico, 1.2s)
+passo 19500/43200 loss 2.7005 lr 6.58e-04 gnorm 0.32 115 seq/s GPU 74°C 330.26W
+passo 19550/43200 loss 2.5743 lr 6.57e-04 gnorm 0.30 117 seq/s GPU 75°C 331.36W
+passo 19600/43200 loss 2.5935 lr 6.55e-04 gnorm 0.30 117 seq/s GPU 75°C 333.91W
+passo 19650/43200 loss 2.6677 lr 6.53e-04 gnorm 0.35 117 seq/s GPU 75°C 334.17W
+passo 19700/43200 loss 2.6207 lr 6.52e-04 gnorm 0.30 117 seq/s GPU 75°C 334.23W
+passo 19750/43200 loss 2.7335 lr 6.50e-04 gnorm 0.31 117 seq/s GPU 75°C 334.11W
+[checkpoint] passo 19766 salvato (periodico, 1.3s)
+passo 19800/43200 loss 2.7153 lr 6.48e-04 gnorm 0.31 115 seq/s GPU 75°C 332.94W
+passo 19850/43200 loss 2.6497 lr 6.47e-04 gnorm 0.31 117 seq/s GPU 74°C 334.42W
+passo 19900/43200 loss 2.6645 lr 6.45e-04 gnorm 0.31 117 seq/s GPU 75°C 335.6W
+passo 19950/43200 loss 2.7022 lr 6.43e-04 gnorm 0.33 117 seq/s GPU 75°C 334.93W
+passo 20000/43200 loss 2.6977 lr 6.42e-04 gnorm 0.32 117 seq/s GPU 75°C 333.07W
+[checkpoint] passo 20041 salvato (periodico, 1.2s)
+passo 20050/43200 loss 2.6399 lr 6.40e-04 gnorm 0.31 115 seq/s GPU 75°C 335.43W
+passo 20100/43200 loss 2.6329 lr 6.38e-04 gnorm 0.32 117 seq/s GPU 75°C 336.88W
+passo 20150/43200 loss 2.6405 lr 6.37e-04 gnorm 0.31 117 seq/s GPU 74°C 336.95W
+passo 20200/43200 loss 2.7152 lr 6.35e-04 gnorm 0.33 117 seq/s GPU 75°C 336.42W
+passo 20250/43200 loss 2.6372 lr 6.33e-04 gnorm 0.30 117 seq/s GPU 74°C 329.17W
+passo 20300/43200 loss 2.6709 lr 6.32e-04 gnorm 0.31 117 seq/s GPU 74°C 329.96W
+[checkpoint] passo 20317 salvato (periodico, 1.2s)
+passo 20350/43200 loss 2.6483 lr 6.30e-04 gnorm 0.32 114 seq/s GPU 74°C 335.43W
+passo 20400/43200 loss 2.5532 lr 6.28e-04 gnorm 0.31 117 seq/s GPU 74°C 332.67W
+passo 20450/43200 loss 2.6630 lr 6.26e-04 gnorm 0.33 117 seq/s GPU 75°C 334.07W
+passo 20500/43200 loss 2.7021 lr 6.25e-04 gnorm 0.32 117 seq/s GPU 75°C 332.43W
+passo 20550/43200 loss 2.5519 lr 6.23e-04 gnorm 0.30 117 seq/s GPU 75°C 332.92W
+[checkpoint] passo 20592 salvato (periodico, 1.2s)
+passo 20600/43200 loss 2.6067 lr 6.21e-04 gnorm 0.32 115 seq/s GPU 73°C 317.43W
+passo 20650/43200 loss 2.6473 lr 6.20e-04 gnorm 0.31 117 seq/s GPU 74°C 333.44W
+passo 20700/43200 loss 2.6472 lr 6.18e-04 gnorm 0.32 117 seq/s GPU 75°C 333.82W
+passo 20750/43200 loss 2.5888 lr 6.16e-04 gnorm 0.31 117 seq/s GPU 74°C 332.42W
+passo 20800/43200 loss 2.6831 lr 6.15e-04 gnorm 0.31 117 seq/s GPU 74°C 332.0W
+passo 20850/43200 loss 2.6065 lr 6.13e-04 gnorm 0.32 117 seq/s GPU 74°C 331.79W
+[checkpoint] passo 20867 salvato (periodico, 1.2s)
+passo 20900/43200 loss 2.6817 lr 6.11e-04 gnorm 0.34 115 seq/s GPU 74°C 332.22W
+passo 20950/43200 loss 2.6562 lr 6.09e-04 gnorm 0.34 117 seq/s GPU 75°C 333.06W
+passo 21000/43200 loss 2.6342 lr 6.08e-04 gnorm 0.34 117 seq/s GPU 75°C 332.81W
+passo 21050/43200 loss 2.6015 lr 6.06e-04 gnorm 0.33 117 seq/s GPU 75°C 333.26W
+passo 21100/43200 loss 2.6564 lr 6.04e-04 gnorm 0.32 117 seq/s GPU 75°C 332.23W
+[checkpoint] passo 21142 salvato (periodico, 1.2s)
+passo 21150/43200 loss 2.6710 lr 6.03e-04 gnorm 0.32 115 seq/s GPU 73°C 318.83W
+passo 21200/43200 loss 2.6330 lr 6.01e-04 gnorm 0.33 117 seq/s GPU 74°C 332.7W
+passo 21250/43200 loss 2.6358 lr 5.99e-04 gnorm 0.32 117 seq/s GPU 74°C 332.22W
+passo 21300/43200 loss 2.6259 lr 5.97e-04 gnorm 0.31 117 seq/s GPU 75°C 331.91W
+passo 21350/43200 loss 2.6526 lr 5.96e-04 gnorm 0.32 117 seq/s GPU 75°C 332.8W
+passo 21400/43200 loss 2.6008 lr 5.94e-04 gnorm 0.33 117 seq/s GPU 74°C 332.42W
+[checkpoint] passo 21417 salvato (periodico, 1.2s)
+passo 21450/43200 loss 2.6319 lr 5.92e-04 gnorm 0.32 115 seq/s GPU 74°C 332.53W
+passo 21500/43200 loss 2.6956 lr 5.91e-04 gnorm 0.33 117 seq/s GPU 74°C 332.38W
+passo 21550/43200 loss 2.5928 lr 5.89e-04 gnorm 0.33 117 seq/s GPU 75°C 332.74W
+passo 21600/43200 loss 2.6730 lr 5.87e-04 gnorm 0.31 117 seq/s GPU 75°C 332.57W
+[eval] passo 21600: val_loss=1.57 val_L1=6.499 val_acc_L1=0.0564 val_L6=1.556 val_acc_L6=0.5903 val_L11=0.3169 val_acc_L11=0.894 val_per_livello=[6.4987, 5.1497, 3.8096, 2.8553, 2.0783, 1.5559, 0.5945, 1.3139, 1.6843, 1.7589, 0.3169]
+[checkpoint] passo 21636 salvato (periodico, 1.3s)
+passo 21650/43200 loss 2.6721 lr 5.85e-04 gnorm 0.32 55 seq/s GPU 74°C 333.74W
+passo 21700/43200 loss 2.6280 lr 5.84e-04 gnorm 0.31 117 seq/s GPU 74°C 328.79W
+passo 21750/43200 loss 2.5530 lr 5.82e-04 gnorm 0.32 117 seq/s GPU 75°C 331.69W
+passo 21800/43200 loss 2.6727 lr 5.80e-04 gnorm 0.32 117 seq/s GPU 75°C 332.92W
+passo 21850/43200 loss 2.6465 lr 5.79e-04 gnorm 0.32 117 seq/s GPU 75°C 332.93W
+passo 21900/43200 loss 2.6722 lr 5.77e-04 gnorm 0.35 117 seq/s GPU 75°C 332.19W
+[checkpoint] passo 21911 salvato (periodico, 1.2s)
+passo 21950/43200 loss 2.6019 lr 5.75e-04 gnorm 0.33 115 seq/s GPU 75°C 332.15W
+passo 22000/43200 loss 2.7002 lr 5.73e-04 gnorm 0.34 117 seq/s GPU 74°C 331.22W
+passo 22050/43200 loss 2.6293 lr 5.72e-04 gnorm 0.32 117 seq/s GPU 74°C 330.52W
+passo 22100/43200 loss 2.6641 lr 5.70e-04 gnorm 0.32 117 seq/s GPU 74°C 332.01W
+passo 22150/43200 loss 2.6802 lr 5.68e-04 gnorm 0.34 117 seq/s GPU 74°C 328.65W
+[checkpoint] passo 22186 salvato (periodico, 1.4s)
+passo 22200/43200 loss 2.5757 lr 5.67e-04 gnorm 0.32 114 seq/s GPU 74°C 335.0W
+passo 22250/43200 loss 2.6574 lr 5.65e-04 gnorm 0.34 117 seq/s GPU 74°C 327.0W
+passo 22300/43200 loss 2.6015 lr 5.63e-04 gnorm 0.31 117 seq/s GPU 74°C 327.5W
+passo 22350/43200 loss 2.6119 lr 5.61e-04 gnorm 0.33 115 seq/s GPU 74°C 332.52W
+passo 22400/43200 loss 2.5506 lr 5.60e-04 gnorm 0.33 112 seq/s GPU 75°C 332.5W
+passo 22450/43200 loss 2.6597 lr 5.58e-04 gnorm 0.34 112 seq/s GPU 75°C 332.03W
+[checkpoint] passo 22456 salvato (periodico, 1.2s)
+passo 22500/43200 loss 2.6436 lr 5.56e-04 gnorm 0.33 111 seq/s GPU 74°C 330.02W
+passo 22550/43200 loss 2.6429 lr 5.55e-04 gnorm 0.34 113 seq/s GPU 75°C 332.43W
+passo 22600/43200 loss 2.5754 lr 5.53e-04 gnorm 0.31 110 seq/s GPU 75°C 328.35W
+passo 22650/43200 loss 2.6657 lr 5.51e-04 gnorm 0.33 112 seq/s GPU 75°C 332.79W
+passo 22700/43200 loss 2.5207 lr 5.49e-04 gnorm 0.31 114 seq/s GPU 75°C 334.51W
+[checkpoint] passo 22720 salvato (periodico, 1.2s)
+passo 22750/43200 loss 2.5747 lr 5.48e-04 gnorm 0.32 112 seq/s GPU 75°C 334.27W
+passo 22800/43200 loss 2.6436 lr 5.46e-04 gnorm 0.32 114 seq/s GPU 75°C 330.41W
+passo 22850/43200 loss 2.6606 lr 5.44e-04 gnorm 0.36 114 seq/s GPU 75°C 334.3W
+passo 22900/43200 loss 2.6042 lr 5.42e-04 gnorm 0.33 114 seq/s GPU 75°C 333.96W
+passo 22950/43200 loss 2.7138 lr 5.41e-04 gnorm 0.35 114 seq/s GPU 75°C 332.83W
+[checkpoint] passo 22988 salvato (periodico, 1.2s)
+passo 23000/43200 loss 2.6649 lr 5.39e-04 gnorm 0.32 112 seq/s GPU 74°C 335.04W
+passo 23050/43200 loss 2.5385 lr 5.37e-04 gnorm 0.32 114 seq/s GPU 74°C 331.67W
+passo 23100/43200 loss 2.6257 lr 5.36e-04 gnorm 0.32 114 seq/s GPU 75°C 333.75W
+passo 23150/43200 loss 2.6103 lr 5.34e-04 gnorm 0.33 114 seq/s GPU 75°C 333.89W
+passo 23200/43200 loss 2.5427 lr 5.32e-04 gnorm 0.32 114 seq/s GPU 75°C 335.51W
+passo 23250/43200 loss 2.5897 lr 5.30e-04 gnorm 0.33 114 seq/s GPU 75°C 334.8W
+[checkpoint] passo 23256 salvato (periodico, 1.2s)
+passo 23300/43200 loss 2.5663 lr 5.29e-04 gnorm 0.35 111 seq/s GPU 75°C 334.39W
+passo 23350/43200 loss 2.5373 lr 5.27e-04 gnorm 0.33 114 seq/s GPU 75°C 336.29W
+passo 23400/43200 loss 2.6860 lr 5.25e-04 gnorm 0.34 114 seq/s GPU 75°C 331.75W
+passo 23450/43200 loss 2.5969 lr 5.24e-04 gnorm 0.33 114 seq/s GPU 75°C 333.15W
+passo 23500/43200 loss 2.5730 lr 5.22e-04 gnorm 0.34 114 seq/s GPU 75°C 333.71W
+[checkpoint] passo 23524 salvato (periodico, 1.2s)
+passo 23550/43200 loss 2.5974 lr 5.20e-04 gnorm 0.33 112 seq/s GPU 75°C 333.16W
+passo 23600/43200 loss 2.6351 lr 5.18e-04 gnorm 0.33 114 seq/s GPU 75°C 332.17W
+passo 23650/43200 loss 2.6163 lr 5.17e-04 gnorm 0.34 114 seq/s GPU 74°C 332.92W
+passo 23700/43200 loss 2.5913 lr 5.15e-04 gnorm 0.34 114 seq/s GPU 75°C 333.49W
+passo 23750/43200 loss 2.5297 lr 5.13e-04 gnorm 0.32 114 seq/s GPU 75°C 332.33W
+[eval] passo 23760: val_loss=1.548 val_L1=6.499 val_acc_L1=0.05576 val_L6=1.523 val_acc_L6=0.5954 val_L11=0.3072 val_acc_L11=0.8968 val_per_livello=[6.4991, 5.1262, 3.7772, 2.8109, 2.0318, 1.5225, 0.5847, 1.2902, 1.6615, 1.7425, 0.3072]
+[checkpoint] passo 23760 salvato (periodico, 1.2s)
+passo 23800/43200 loss 2.6608 lr 5.12e-04 gnorm 0.35 53 seq/s GPU 75°C 337.1W
+passo 23850/43200 loss 2.5502 lr 5.10e-04 gnorm 0.33 114 seq/s GPU 76°C 336.39W
+passo 23900/43200 loss 2.5643 lr 5.08e-04 gnorm 0.32 114 seq/s GPU 76°C 335.24W
+passo 23950/43200 loss 2.5556 lr 5.06e-04 gnorm 0.35 114 seq/s GPU 75°C 335.65W
+passo 24000/43200 loss 2.6228 lr 5.05e-04 gnorm 0.34 114 seq/s GPU 75°C 330.45W
+[checkpoint] passo 24027 salvato (periodico, 1.3s)
+passo 24050/43200 loss 2.6261 lr 5.03e-04 gnorm 0.35 110 seq/s GPU 75°C 334.08W
+passo 24100/43200 loss 2.6024 lr 5.01e-04 gnorm 0.33 114 seq/s GPU 74°C 335.16W
+passo 24150/43200 loss 2.6004 lr 5.00e-04 gnorm 0.34 114 seq/s GPU 75°C 334.84W
+passo 24200/43200 loss 2.4897 lr 4.98e-04 gnorm 0.34 113 seq/s GPU 75°C 335.32W
+passo 24250/43200 loss 2.6480 lr 4.96e-04 gnorm 0.32 114 seq/s GPU 75°C 337.94W
+[checkpoint] passo 24294 salvato (periodico, 1.3s)
+passo 24300/43200 loss 2.5687 lr 4.94e-04 gnorm 0.34 111 seq/s GPU 74°C 332.18W
+passo 24350/43200 loss 2.6185 lr 4.93e-04 gnorm 0.35 114 seq/s GPU 75°C 335.64W
+passo 24400/43200 loss 2.6302 lr 4.91e-04 gnorm 0.34 114 seq/s GPU 74°C 330.49W
+passo 24450/43200 loss 2.5331 lr 4.89e-04 gnorm 0.33 114 seq/s GPU 75°C 331.67W
+passo 24500/43200 loss 2.6123 lr 4.88e-04 gnorm 0.32 114 seq/s GPU 74°C 331.18W
+passo 24550/43200 loss 2.6013 lr 4.86e-04 gnorm 0.32 114 seq/s GPU 74°C 331.14W
+[checkpoint] passo 24561 salvato (periodico, 1.2s)
+passo 24600/43200 loss 2.5743 lr 4.84e-04 gnorm 0.33 111 seq/s GPU 75°C 335.43W
+passo 24650/43200 loss 2.5891 lr 4.82e-04 gnorm 0.35 114 seq/s GPU 75°C 334.14W
+passo 24700/43200 loss 2.6325 lr 4.81e-04 gnorm 0.34 114 seq/s GPU 75°C 332.95W
+passo 24750/43200 loss 2.5177 lr 4.79e-04 gnorm 0.33 114 seq/s GPU 75°C 331.93W
+passo 24800/43200 loss 2.5935 lr 4.77e-04 gnorm 0.33 114 seq/s GPU 75°C 330.32W
+[checkpoint] passo 24828 salvato (periodico, 1.2s)
+passo 24850/43200 loss 2.5523 lr 4.76e-04 gnorm 0.33 111 seq/s GPU 74°C 332.7W
+passo 24900/43200 loss 2.5520 lr 4.74e-04 gnorm 0.35 112 seq/s GPU 74°C 332.39W
+passo 24950/43200 loss 2.6060 lr 4.72e-04 gnorm 0.35 112 seq/s GPU 75°C 332.6W
+passo 25000/43200 loss 2.5529 lr 4.71e-04 gnorm 0.33 112 seq/s GPU 75°C 333.7W
+passo 25050/43200 loss 2.4899 lr 4.69e-04 gnorm 0.31 112 seq/s GPU 75°C 336.07W
+[checkpoint] passo 25091 salvato (periodico, 1.3s)
+passo 25100/43200 loss 2.5389 lr 4.67e-04 gnorm 0.32 110 seq/s GPU 74°C 331.81W
+passo 25150/43200 loss 2.5855 lr 4.65e-04 gnorm 0.36 112 seq/s GPU 75°C 334.35W
+passo 25200/43200 loss 2.5454 lr 4.64e-04 gnorm 0.34 113 seq/s GPU 75°C 335.51W
+passo 25250/43200 loss 2.4954 lr 4.62e-04 gnorm 0.32 114 seq/s GPU 75°C 334.29W
+passo 25300/43200 loss 2.5987 lr 4.60e-04 gnorm 0.35 114 seq/s GPU 75°C 333.56W
+passo 25350/43200 loss 2.5260 lr 4.59e-04 gnorm 0.33 114 seq/s GPU 74°C 331.19W
+[checkpoint] passo 25357 salvato (periodico, 1.2s)
+passo 25400/43200 loss 2.6379 lr 4.57e-04 gnorm 0.34 111 seq/s GPU 74°C 331.07W
+passo 25450/43200 loss 2.5855 lr 4.55e-04 gnorm 0.34 114 seq/s GPU 75°C 333.53W
+passo 25500/43200 loss 2.5555 lr 4.54e-04 gnorm 0.42 114 seq/s GPU 75°C 337.21W
+passo 25550/43200 loss 2.5463 lr 4.52e-04 gnorm 0.33 114 seq/s GPU 75°C 336.13W
+passo 25600/43200 loss 2.6821 lr 4.50e-04 gnorm 0.34 114 seq/s GPU 75°C 336.37W
+[checkpoint] passo 25625 salvato (periodico, 1.2s)
+passo 25650/43200 loss 2.5905 lr 4.49e-04 gnorm 0.33 111 seq/s GPU 75°C 334.65W
+passo 25700/43200 loss 2.5403 lr 4.47e-04 gnorm 0.33 114 seq/s GPU 74°C 332.99W
+passo 25750/43200 loss 2.6220 lr 4.45e-04 gnorm 0.34 114 seq/s GPU 74°C 331.52W
+passo 25800/43200 loss 2.5503 lr 4.44e-04 gnorm 0.34 114 seq/s GPU 75°C 333.59W
+passo 25850/43200 loss 2.6213 lr 4.42e-04 gnorm 0.35 114 seq/s GPU 75°C 336.63W
+[checkpoint] passo 25892 salvato (periodico, 1.3s)
+passo 25900/43200 loss 2.5214 lr 4.40e-04 gnorm 0.34 111 seq/s GPU 75°C 334.29W
+[eval] passo 25920: val_loss=1.529 val_L1=6.497 val_acc_L1=0.0556 val_L6=1.489 val_acc_L6=0.6014 val_L11=0.3083 val_acc_L11=0.896 val_per_livello=[6.497, 5.1102, 3.7609, 2.7807, 1.9863, 1.4892, 0.5713, 1.2704, 1.6359, 1.7173, 0.3083]
+passo 25950/43200 loss 2.5104 lr 4.39e-04 gnorm 0.34 54 seq/s GPU 75°C 333.92W
+passo 26000/43200 loss 2.5130 lr 4.37e-04 gnorm 0.33 114 seq/s GPU 75°C 331.23W
+passo 26050/43200 loss 2.4981 lr 4.35e-04 gnorm 0.34 114 seq/s GPU 75°C 333.73W
+passo 26100/43200 loss 2.5606 lr 4.34e-04 gnorm 0.34 114 seq/s GPU 75°C 331.96W
+[checkpoint] passo 26103 salvato (periodico, 1.2s)
+passo 26150/43200 loss 2.4928 lr 4.32e-04 gnorm 0.32 111 seq/s GPU 75°C 333.75W
+passo 26200/43200 loss 2.5699 lr 4.30e-04 gnorm 0.34 114 seq/s GPU 75°C 334.25W
+passo 26250/43200 loss 2.6360 lr 4.29e-04 gnorm 0.34 114 seq/s GPU 75°C 332.64W
+passo 26300/43200 loss 2.5426 lr 4.27e-04 gnorm 0.35 114 seq/s GPU 75°C 331.96W
+passo 26350/43200 loss 2.6114 lr 4.25e-04 gnorm 0.34 114 seq/s GPU 74°C 329.08W
+[checkpoint] passo 26370 salvato (periodico, 1.2s)
+passo 26400/43200 loss 2.5726 lr 4.24e-04 gnorm 0.35 111 seq/s GPU 74°C 333.41W
+passo 26450/43200 loss 2.5425 lr 4.22e-04 gnorm 0.35 114 seq/s GPU 74°C 329.24W
+passo 26500/43200 loss 2.5994 lr 4.20e-04 gnorm 0.34 114 seq/s GPU 75°C 332.28W
+passo 26550/43200 loss 2.6021 lr 4.19e-04 gnorm 0.34 114 seq/s GPU 75°C 334.71W
+passo 26600/43200 loss 2.5765 lr 4.17e-04 gnorm 0.34 114 seq/s GPU 75°C 336.28W
+[checkpoint] passo 26637 salvato (periodico, 1.2s)
+passo 26650/43200 loss 2.4934 lr 4.15e-04 gnorm 0.34 111 seq/s GPU 74°C 334.62W
+passo 26700/43200 loss 2.5034 lr 4.14e-04 gnorm 0.33 114 seq/s GPU 75°C 336.03W
+passo 26750/43200 loss 2.5402 lr 4.12e-04 gnorm 0.35 114 seq/s GPU 75°C 335.88W
+passo 26800/43200 loss 2.5671 lr 4.10e-04 gnorm 0.39 114 seq/s GPU 75°C 336.04W
+passo 26850/43200 loss 2.5338 lr 4.09e-04 gnorm 0.34 114 seq/s GPU 75°C 337.01W
+passo 26900/43200 loss 2.5572 lr 4.07e-04 gnorm 0.35 114 seq/s GPU 75°C 336.04W
+[checkpoint] passo 26905 salvato (periodico, 1.2s)
+passo 26950/43200 loss 2.6246 lr 4.06e-04 gnorm 0.36 112 seq/s GPU 75°C 334.21W
+passo 27000/43200 loss 2.5149 lr 4.04e-04 gnorm 0.35 114 seq/s GPU 75°C 337.94W
+passo 27050/43200 loss 2.5631 lr 4.02e-04 gnorm 0.37 114 seq/s GPU 74°C 332.98W
+passo 27100/43200 loss 2.5779 lr 4.01e-04 gnorm 0.36 114 seq/s GPU 75°C 335.19W
+passo 27150/43200 loss 2.5861 lr 3.99e-04 gnorm 0.34 114 seq/s GPU 74°C 329.3W
+[checkpoint] passo 27173 salvato (periodico, 1.2s)
+passo 27200/43200 loss 2.5400 lr 3.97e-04 gnorm 0.34 111 seq/s GPU 74°C 333.51W
+passo 27250/43200 loss 2.5331 lr 3.96e-04 gnorm 0.35 114 seq/s GPU 75°C 336.06W
+passo 27300/43200 loss 2.5156 lr 3.94e-04 gnorm 0.35 114 seq/s GPU 75°C 333.74W
+passo 27350/43200 loss 2.4800 lr 3.93e-04 gnorm 0.34 114 seq/s GPU 74°C 331.7W
+passo 27400/43200 loss 2.5473 lr 3.91e-04 gnorm 0.36 114 seq/s GPU 75°C 332.56W
+[checkpoint] passo 27440 salvato (periodico, 1.2s)
+passo 27450/43200 loss 2.5234 lr 3.89e-04 gnorm 0.36 111 seq/s GPU 74°C 332.43W
+passo 27500/43200 loss 2.5882 lr 3.88e-04 gnorm 0.35 114 seq/s GPU 74°C 333.21W
+passo 27550/43200 loss 2.5734 lr 3.86e-04 gnorm 0.38 114 seq/s GPU 75°C 331.96W
+passo 27600/43200 loss 2.5198 lr 3.85e-04 gnorm 0.35 114 seq/s GPU 75°C 336.63W
+passo 27650/43200 loss 2.5574 lr 3.83e-04 gnorm 0.36 114 seq/s GPU 75°C 334.5W
+passo 27700/43200 loss 2.5476 lr 3.81e-04 gnorm 0.35 114 seq/s GPU 74°C 324.06W
+[checkpoint] passo 27707 salvato (periodico, 1.2s)
+passo 27750/43200 loss 2.5539 lr 3.80e-04 gnorm 0.34 111 seq/s GPU 75°C 336.59W
+passo 27800/43200 loss 2.5424 lr 3.78e-04 gnorm 0.36 112 seq/s GPU 75°C 333.14W
+passo 27850/43200 loss 2.4811 lr 3.77e-04 gnorm 0.35 112 seq/s GPU 74°C 334.25W
+passo 27900/43200 loss 2.4972 lr 3.75e-04 gnorm 0.36 112 seq/s GPU 74°C 331.89W
+passo 27950/43200 loss 2.5027 lr 3.73e-04 gnorm 0.34 112 seq/s GPU 75°C 332.52W
+[checkpoint] passo 27970 salvato (periodico, 1.2s)
+passo 28000/43200 loss 2.4931 lr 3.72e-04 gnorm 0.35 109 seq/s GPU 74°C 330.97W
+passo 28050/43200 loss 2.5894 lr 3.70e-04 gnorm 0.37 113 seq/s GPU 74°C 334.26W
+[eval] passo 28080: val_loss=1.5 val_L1=6.493 val_acc_L1=0.05545 val_L6=1.44 val_acc_L6=0.6112 val_L11=0.3024 val_acc_L11=0.8981 val_per_livello=[6.4935, 5.1191, 3.7218, 2.7319, 1.9311, 1.4396, 0.5491, 1.2413, 1.5998, 1.6834, 0.3024]
+passo 28100/43200 loss 2.4694 lr 3.69e-04 gnorm 0.36 53 seq/s GPU 75°C 336.02W
+passo 28150/43200 loss 2.5825 lr 3.67e-04 gnorm 0.36 112 seq/s GPU 75°C 335.46W
+[checkpoint] passo 28178 salvato (periodico, 1.1s)
+passo 28200/43200 loss 2.5063 lr 3.65e-04 gnorm 0.37 111 seq/s GPU 75°C 334.68W
+passo 28250/43200 loss 2.5626 lr 3.64e-04 gnorm 0.40 112 seq/s GPU 75°C 337.11W
+passo 28300/43200 loss 2.5304 lr 3.62e-04 gnorm 0.35 112 seq/s GPU 75°C 335.54W
+passo 28350/43200 loss 2.4924 lr 3.61e-04 gnorm 0.34 112 seq/s GPU 75°C 337.36W
+passo 28400/43200 loss 2.4855 lr 3.59e-04 gnorm 0.35 113 seq/s GPU 74°C 329.57W
+[checkpoint] passo 28442 salvato (periodico, 1.3s)
+passo 28450/43200 loss 2.4787 lr 3.58e-04 gnorm 0.37 110 seq/s GPU 74°C 333.1W
+passo 28500/43200 loss 2.5611 lr 3.56e-04 gnorm 0.37 112 seq/s GPU 74°C 331.54W
+passo 28550/43200 loss 2.5250 lr 3.55e-04 gnorm 0.35 113 seq/s GPU 75°C 331.95W
+passo 28600/43200 loss 2.5608 lr 3.53e-04 gnorm 0.36 112 seq/s GPU 75°C 333.96W
+passo 28650/43200 loss 2.4944 lr 3.51e-04 gnorm 0.35 113 seq/s GPU 75°C 336.84W
+passo 28700/43200 loss 2.5281 lr 3.50e-04 gnorm 0.36 114 seq/s GPU 75°C 337.24W
+[checkpoint] passo 28707 salvato (periodico, 1.1s)
+passo 28750/43200 loss 2.4933 lr 3.48e-04 gnorm 0.35 111 seq/s GPU 74°C 331.05W
+passo 28800/43200 loss 2.5366 lr 3.47e-04 gnorm 0.35 113 seq/s GPU 75°C 335.11W
+passo 28850/43200 loss 2.5264 lr 3.45e-04 gnorm 0.37 114 seq/s GPU 75°C 335.55W
+passo 28900/43200 loss 2.5145 lr 3.44e-04 gnorm 0.36 114 seq/s GPU 75°C 335.83W
+passo 28950/43200 loss 2.5015 lr 3.42e-04 gnorm 0.37 114 seq/s GPU 75°C 332.68W
+[checkpoint] passo 28973 salvato (periodico, 1.1s)
+passo 29000/43200 loss 2.4803 lr 3.41e-04 gnorm 0.34 112 seq/s GPU 75°C 335.09W
+passo 29050/43200 loss 2.4919 lr 3.39e-04 gnorm 0.35 114 seq/s GPU 75°C 331.88W
+passo 29100/43200 loss 2.5299 lr 3.38e-04 gnorm 0.36 114 seq/s GPU 75°C 331.91W
+passo 29150/43200 loss 2.5062 lr 3.36e-04 gnorm 0.37 114 seq/s GPU 74°C 332.14W
+passo 29200/43200 loss 2.5567 lr 3.35e-04 gnorm 0.36 114 seq/s GPU 74°C 330.05W
+[checkpoint] passo 29240 salvato (periodico, 1.2s)
+passo 29250/43200 loss 2.5623 lr 3.33e-04 gnorm 0.36 111 seq/s GPU 74°C 332.87W
+passo 29300/43200 loss 2.5307 lr 3.32e-04 gnorm 0.36 114 seq/s GPU 75°C 333.36W
+passo 29350/43200 loss 2.4505 lr 3.30e-04 gnorm 0.35 114 seq/s GPU 75°C 332.63W
+passo 29400/43200 loss 2.5378 lr 3.29e-04 gnorm 0.36 114 seq/s GPU 75°C 333.65W
+passo 29450/43200 loss 2.5436 lr 3.27e-04 gnorm 0.35 114 seq/s GPU 75°C 335.56W
+passo 29500/43200 loss 2.4444 lr 3.26e-04 gnorm 0.35 114 seq/s GPU 75°C 332.87W
+[checkpoint] passo 29507 salvato (periodico, 1.2s)
+passo 29550/43200 loss 2.4879 lr 3.24e-04 gnorm 0.36 111 seq/s GPU 74°C 332.3W
+passo 29600/43200 loss 2.5755 lr 3.23e-04 gnorm 0.37 114 seq/s GPU 74°C 332.63W
+passo 29650/43200 loss 2.5657 lr 3.21e-04 gnorm 0.37 114 seq/s GPU 75°C 333.3W
+passo 29700/43200 loss 2.4492 lr 3.20e-04 gnorm 0.36 114 seq/s GPU 75°C 337.31W
+passo 29750/43200 loss 2.4821 lr 3.18e-04 gnorm 0.36 114 seq/s GPU 75°C 333.94W
+[checkpoint] passo 29774 salvato (periodico, 1.2s)
+passo 29800/43200 loss 2.5456 lr 3.17e-04 gnorm 0.37 111 seq/s GPU 75°C 334.47W
+passo 29850/43200 loss 2.4595 lr 3.15e-04 gnorm 0.36 114 seq/s GPU 75°C 335.44W
+passo 29900/43200 loss 2.4602 lr 3.14e-04 gnorm 0.36 114 seq/s GPU 75°C 333.74W
+passo 29950/43200 loss 2.4388 lr 3.12e-04 gnorm 0.36 114 seq/s GPU 75°C 336.44W
+passo 30000/43200 loss 2.5531 lr 3.11e-04 gnorm 0.36 114 seq/s GPU 75°C 333.94W
+[checkpoint] passo 30041 salvato (periodico, 1.2s)
+passo 30050/43200 loss 2.4628 lr 3.09e-04 gnorm 0.35 111 seq/s GPU 74°C 335.89W
+passo 30100/43200 loss 2.4396 lr 3.08e-04 gnorm 0.35 114 seq/s GPU 75°C 337.76W
+passo 30150/43200 loss 2.4597 lr 3.07e-04 gnorm 0.34 114 seq/s GPU 75°C 335.91W
+passo 30200/43200 loss 2.4820 lr 3.05e-04 gnorm 0.35 114 seq/s GPU 75°C 334.86W
+[eval] passo 30240: val_loss=1.478 val_L1=6.485 val_acc_L1=0.05576 val_L6=1.405 val_acc_L6=0.6182 val_L11=0.2961 val_acc_L11=0.8994 val_per_livello=[6.4847, 5.0755, 3.6903, 2.6906, 1.8915, 1.4046, 0.5353, 1.2209, 1.5784, 1.6621, 0.2961]
+passo 30250/43200 loss 2.4970 lr 3.04e-04 gnorm 0.37 53 seq/s GPU 74°C 326.43W
+[checkpoint] passo 30252 salvato (periodico, 1.2s)
+passo 30300/43200 loss 2.4649 lr 3.02e-04 gnorm 0.37 111 seq/s GPU 75°C 332.8W
+passo 30350/43200 loss 2.4979 lr 3.01e-04 gnorm 0.38 114 seq/s GPU 75°C 335.71W
+passo 30400/43200 loss 2.4951 lr 2.99e-04 gnorm 0.37 114 seq/s GPU 75°C 334.79W
+passo 30450/43200 loss 2.4876 lr 2.98e-04 gnorm 0.35 114 seq/s GPU 75°C 333.43W
+passo 30500/43200 loss 2.4934 lr 2.96e-04 gnorm 0.36 114 seq/s GPU 75°C 337.24W
+[checkpoint] passo 30519 salvato (periodico, 1.2s)
+passo 30550/43200 loss 2.4705 lr 2.95e-04 gnorm 0.35 111 seq/s GPU 74°C 333.04W
+passo 30600/43200 loss 2.5010 lr 2.94e-04 gnorm 0.37 114 seq/s GPU 74°C 336.24W
+passo 30650/43200 loss 2.4771 lr 2.92e-04 gnorm 0.37 114 seq/s GPU 75°C 335.11W
+passo 30700/43200 loss 2.5670 lr 2.91e-04 gnorm 0.37 113 seq/s GPU 75°C 333.51W
+passo 30750/43200 loss 2.4834 lr 2.89e-04 gnorm 0.37 112 seq/s GPU 74°C 332.66W
+[checkpoint] passo 30785 salvato (periodico, 1.2s)
+passo 30800/43200 loss 2.4505 lr 2.88e-04 gnorm 0.36 110 seq/s GPU 74°C 333.05W
+passo 30850/43200 loss 2.4927 lr 2.87e-04 gnorm 0.39 112 seq/s GPU 74°C 332.46W
+passo 30900/43200 loss 2.5113 lr 2.85e-04 gnorm 0.39 112 seq/s GPU 74°C 332.08W
+passo 30950/43200 loss 2.4461 lr 2.84e-04 gnorm 0.36 112 seq/s GPU 74°C 333.03W
+passo 31000/43200 loss 2.4609 lr 2.82e-04 gnorm 0.37 112 seq/s GPU 73°C 333.93W
+[checkpoint] passo 31049 salvato (periodico, 1.2s)
+passo 31050/43200 loss 2.4530 lr 2.81e-04 gnorm 0.37 110 seq/s GPU 72°C 297.8W
+passo 31100/43200 loss 2.5302 lr 2.80e-04 gnorm 0.38 113 seq/s GPU 73°C 333.86W
+passo 31150/43200 loss 2.5046 lr 2.78e-04 gnorm 0.39 113 seq/s GPU 73°C 334.74W
+passo 31200/43200 loss 2.4776 lr 2.77e-04 gnorm 0.38 113 seq/s GPU 74°C 334.51W
+passo 31250/43200 loss 2.5187 lr 2.76e-04 gnorm 0.38 113 seq/s GPU 74°C 335.6W
+passo 31300/43200 loss 2.4427 lr 2.74e-04 gnorm 0.36 112 seq/s GPU 74°C 335.32W
+[checkpoint] passo 31313 salvato (periodico, 1.3s)
+passo 31350/43200 loss 2.5379 lr 2.73e-04 gnorm 0.37 110 seq/s GPU 74°C 336.56W
+passo 31400/43200 loss 2.6074 lr 2.71e-04 gnorm 0.40 112 seq/s GPU 74°C 335.66W
+passo 31450/43200 loss 2.5041 lr 2.70e-04 gnorm 0.37 112 seq/s GPU 74°C 334.27W
+passo 31500/43200 loss 2.3740 lr 2.69e-04 gnorm 0.35 113 seq/s GPU 74°C 332.8W
+passo 31550/43200 loss 2.4436 lr 2.67e-04 gnorm 0.36 112 seq/s GPU 74°C 335.05W
+[checkpoint] passo 31576 salvato (periodico, 1.2s)
+passo 31600/43200 loss 2.4472 lr 2.66e-04 gnorm 0.36 110 seq/s GPU 74°C 336.77W
+passo 31650/43200 loss 2.4310 lr 2.65e-04 gnorm 0.35 111 seq/s GPU 74°C 329.94W
+passo 31700/43200 loss 2.4744 lr 2.63e-04 gnorm 0.37 110 seq/s GPU 74°C 333.46W
+passo 31750/43200 loss 2.4239 lr 2.62e-04 gnorm 0.37 110 seq/s GPU 75°C 333.14W
+passo 31800/43200 loss 2.5391 lr 2.61e-04 gnorm 0.38 111 seq/s GPU 75°C 336.48W
+[checkpoint] passo 31836 salvato (periodico, 2.2s)
+passo 31850/43200 loss 2.4611 lr 2.59e-04 gnorm 0.36 106 seq/s GPU 74°C 330.38W
+passo 31900/43200 loss 2.4641 lr 2.58e-04 gnorm 0.38 111 seq/s GPU 74°C 332.47W
+passo 31950/43200 loss 2.4584 lr 2.57e-04 gnorm 0.38 111 seq/s GPU 74°C 331.81W
+passo 32000/43200 loss 2.4813 lr 2.56e-04 gnorm 0.39 111 seq/s GPU 74°C 332.28W
+passo 32050/43200 loss 2.3529 lr 2.54e-04 gnorm 0.37 110 seq/s GPU 74°C 330.46W
+[checkpoint] passo 32096 salvato (periodico, 1.2s)
+passo 32100/43200 loss 2.5077 lr 2.53e-04 gnorm 0.39 108 seq/s GPU 74°C 331.84W
+passo 32150/43200 loss 2.4431 lr 2.52e-04 gnorm 0.36 112 seq/s GPU 75°C 336.11W
+passo 32200/43200 loss 2.4767 lr 2.50e-04 gnorm 0.37 112 seq/s GPU 75°C 335.93W
+passo 32250/43200 loss 2.5018 lr 2.49e-04 gnorm 0.38 112 seq/s GPU 75°C 330.67W
+passo 32300/43200 loss 2.5438 lr 2.48e-04 gnorm 0.38 111 seq/s GPU 74°C 332.73W
+passo 32350/43200 loss 2.4258 lr 2.47e-04 gnorm 0.38 111 seq/s GPU 74°C 333.76W
+[checkpoint] passo 32358 salvato (periodico, 1.3s)
+passo 32400/43200 loss 2.4553 lr 2.45e-04 gnorm 0.36 109 seq/s GPU 75°C 337.58W
+[eval] passo 32400: val_loss=1.449 val_L1=6.483 val_acc_L1=0.0553 val_L6=1.358 val_acc_L6=0.6294 val_L11=0.2912 val_acc_L11=0.9016 val_per_livello=[6.4828, 5.0571, 3.66, 2.6481, 1.8372, 1.3581, 0.5144, 1.1865, 1.5422, 1.6273, 0.2912]
+passo 32450/43200 loss 2.4566 lr 2.44e-04 gnorm 0.37 52 seq/s GPU 75°C 334.91W
+passo 32500/43200 loss 2.4273 lr 2.43e-04 gnorm 0.37 111 seq/s GPU 75°C 332.25W
+passo 32550/43200 loss 2.4353 lr 2.41e-04 gnorm 0.37 111 seq/s GPU 75°C 331.66W
+[checkpoint] passo 32562 salvato (periodico, 1.2s)
+passo 32600/43200 loss 2.4466 lr 2.40e-04 gnorm 0.37 109 seq/s GPU 75°C 335.94W
+passo 32650/43200 loss 2.4430 lr 2.39e-04 gnorm 0.40 111 seq/s GPU 75°C 333.97W
+passo 32700/43200 loss 2.3710 lr 2.38e-04 gnorm 0.37 111 seq/s GPU 75°C 332.51W
+passo 32750/43200 loss 2.4759 lr 2.36e-04 gnorm 0.40 111 seq/s GPU 75°C 334.82W
+passo 32800/43200 loss 2.4432 lr 2.35e-04 gnorm 0.38 111 seq/s GPU 75°C 336.1W
+[checkpoint] passo 32823 salvato (periodico, 1.2s)
+passo 32850/43200 loss 2.5317 lr 2.34e-04 gnorm 0.39 110 seq/s GPU 75°C 336.52W
+passo 32900/43200 loss 2.4339 lr 2.33e-04 gnorm 0.36 112 seq/s GPU 75°C 329.6W
+passo 32950/43200 loss 2.3921 lr 2.32e-04 gnorm 0.38 113 seq/s GPU 75°C 335.59W
+passo 33000/43200 loss 2.3856 lr 2.30e-04 gnorm 0.37 111 seq/s GPU 74°C 331.15W
+passo 33050/43200 loss 2.4708 lr 2.29e-04 gnorm 0.38 114 seq/s GPU 74°C 336.98W
+[checkpoint] passo 33088 salvato (periodico, 1.2s)
+passo 33100/43200 loss 2.3910 lr 2.28e-04 gnorm 0.37 112 seq/s GPU 74°C 333.54W
+passo 33150/43200 loss 2.5235 lr 2.27e-04 gnorm 0.39 115 seq/s GPU 74°C 332.36W
+passo 33200/43200 loss 2.4665 lr 2.26e-04 gnorm 0.37 114 seq/s GPU 74°C 331.69W
+passo 33250/43200 loss 2.4472 lr 2.24e-04 gnorm 0.38 113 seq/s GPU 74°C 333.58W
+passo 33300/43200 loss 2.4083 lr 2.23e-04 gnorm 0.38 113 seq/s GPU 75°C 334.79W
+passo 33350/43200 loss 2.5198 lr 2.22e-04 gnorm 0.40 112 seq/s GPU 75°C 332.92W
+[checkpoint] passo 33354 salvato (periodico, 1.2s)
+passo 33400/43200 loss 2.4529 lr 2.21e-04 gnorm 0.40 110 seq/s GPU 75°C 334.63W
+passo 33450/43200 loss 2.4593 lr 2.20e-04 gnorm 0.37 113 seq/s GPU 75°C 335.02W
+passo 33500/43200 loss 2.4130 lr 2.18e-04 gnorm 0.38 112 seq/s GPU 75°C 333.83W
+passo 33550/43200 loss 2.4051 lr 2.17e-04 gnorm 0.37 111 seq/s GPU 75°C 334.05W
+passo 33600/43200 loss 2.4273 lr 2.16e-04 gnorm 0.36 112 seq/s GPU 75°C 336.23W
+[checkpoint] passo 33617 salvato (periodico, 1.2s)
+passo 33650/43200 loss 2.4305 lr 2.15e-04 gnorm 0.39 111 seq/s GPU 74°C 331.25W
+passo 33700/43200 loss 2.4407 lr 2.14e-04 gnorm 0.38 113 seq/s GPU 75°C 334.1W
+passo 33750/43200 loss 2.4346 lr 2.13e-04 gnorm 0.38 113 seq/s GPU 75°C 335.94W
+passo 33800/43200 loss 2.4372 lr 2.12e-04 gnorm 0.37 111 seq/s GPU 74°C 333.4W
+passo 33850/43200 loss 2.5004 lr 2.10e-04 gnorm 0.40 113 seq/s GPU 75°C 334.22W
+[checkpoint] passo 33882 salvato (periodico, 1.2s)
+passo 33900/43200 loss 2.4918 lr 2.09e-04 gnorm 0.39 111 seq/s GPU 74°C 336.76W
+passo 33950/43200 loss 2.4630 lr 2.08e-04 gnorm 0.40 113 seq/s GPU 75°C 336.72W
+passo 34000/43200 loss 2.4344 lr 2.07e-04 gnorm 0.39 113 seq/s GPU 74°C 333.57W
+passo 34050/43200 loss 2.4018 lr 2.06e-04 gnorm 0.37 112 seq/s GPU 75°C 336.25W
+passo 34100/43200 loss 2.4430 lr 2.05e-04 gnorm 0.37 113 seq/s GPU 75°C 335.48W
+[checkpoint] passo 34146 salvato (periodico, 1.2s)
+passo 34150/43200 loss 2.4511 lr 2.04e-04 gnorm 0.39 109 seq/s GPU 74°C 323.33W
+passo 34200/43200 loss 2.3868 lr 2.03e-04 gnorm 0.37 112 seq/s GPU 75°C 334.73W
+passo 34250/43200 loss 2.4219 lr 2.02e-04 gnorm 0.38 114 seq/s GPU 75°C 337.2W
+passo 34300/43200 loss 2.4021 lr 2.00e-04 gnorm 0.36 113 seq/s GPU 74°C 331.81W
+passo 34350/43200 loss 2.3696 lr 1.99e-04 gnorm 0.39 113 seq/s GPU 75°C 335.83W
+passo 34400/43200 loss 2.4794 lr 1.98e-04 gnorm 0.40 111 seq/s GPU 75°C 336.62W
+[checkpoint] passo 34410 salvato (periodico, 1.3s)
+passo 34450/43200 loss 2.4356 lr 1.97e-04 gnorm 0.38 111 seq/s GPU 75°C 334.95W
+passo 34500/43200 loss 2.4827 lr 1.96e-04 gnorm 0.41 114 seq/s GPU 75°C 335.88W
+passo 34550/43200 loss 2.4621 lr 1.95e-04 gnorm 0.40 113 seq/s GPU 75°C 332.8W
+[eval] passo 34560: val_loss=1.43 val_L1=6.48 val_acc_L1=0.05756 val_L6=1.326 val_acc_L6=0.6353 val_L11=0.287 val_acc_L11=0.9025 val_per_livello=[6.4799, 5.0368, 3.6325, 2.6053, 1.7982, 1.3257, 0.5024, 1.1654, 1.5199, 1.6117, 0.287]
+passo 34600/43200 loss 2.3989 lr 1.94e-04 gnorm 0.40 53 seq/s GPU 75°C 335.38W
+[checkpoint] passo 34619 salvato (periodico, 1.2s)
+passo 34650/43200 loss 2.3963 lr 1.93e-04 gnorm 0.38 109 seq/s GPU 75°C 333.23W
+passo 34700/43200 loss 2.4036 lr 1.92e-04 gnorm 0.39 113 seq/s GPU 75°C 334.89W
+passo 34750/43200 loss 2.3907 lr 1.91e-04 gnorm 0.37 113 seq/s GPU 75°C 335.38W
+passo 34800/43200 loss 2.4743 lr 1.90e-04 gnorm 0.39 113 seq/s GPU 75°C 333.8W
+passo 34850/43200 loss 2.4368 lr 1.89e-04 gnorm 0.39 112 seq/s GPU 75°C 337.11W
+[checkpoint] passo 34884 salvato (periodico, 1.2s)
+passo 34900/43200 loss 2.4395 lr 1.88e-04 gnorm 0.38 111 seq/s GPU 75°C 330.89W
+passo 34950/43200 loss 2.4025 lr 1.87e-04 gnorm 0.37 114 seq/s GPU 74°C 329.15W
+passo 35000/43200 loss 2.4550 lr 1.86e-04 gnorm 0.39 114 seq/s GPU 74°C 330.63W
+passo 35050/43200 loss 2.4777 lr 1.85e-04 gnorm 0.40 111 seq/s GPU 75°C 332.36W
+passo 35100/43200 loss 2.4029 lr 1.84e-04 gnorm 0.39 111 seq/s GPU 75°C 335.42W
+[checkpoint] passo 35148 salvato (periodico, 1.2s)
+passo 35150/43200 loss 2.4240 lr 1.83e-04 gnorm 0.40 110 seq/s GPU 74°C 321.65W
+passo 35200/43200 loss 2.4575 lr 1.82e-04 gnorm 0.40 113 seq/s GPU 75°C 336.2W
+passo 35250/43200 loss 2.4775 lr 1.81e-04 gnorm 0.39 115 seq/s GPU 75°C 335.58W
+passo 35300/43200 loss 2.4222 lr 1.80e-04 gnorm 0.40 113 seq/s GPU 75°C 333.73W
+passo 35350/43200 loss 2.4513 lr 1.79e-04 gnorm 0.39 112 seq/s GPU 75°C 334.19W
+passo 35400/43200 loss 2.4019 lr 1.78e-04 gnorm 0.40 113 seq/s GPU 75°C 334.07W
+[checkpoint] passo 35414 salvato (periodico, 2.4s)
+passo 35450/43200 loss 2.4054 lr 1.77e-04 gnorm 0.41 108 seq/s GPU 75°C 334.37W
+passo 35500/43200 loss 2.4177 lr 1.76e-04 gnorm 0.42 114 seq/s GPU 75°C 334.52W
+passo 35550/43200 loss 2.4120 lr 1.75e-04 gnorm 0.38 114 seq/s GPU 74°C 330.93W
+passo 35600/43200 loss 2.4593 lr 1.74e-04 gnorm 0.41 114 seq/s GPU 75°C 334.32W
+passo 35650/43200 loss 2.4368 lr 1.73e-04 gnorm 0.41 114 seq/s GPU 75°C 333.33W
+[checkpoint] passo 35680 salvato (periodico, 1.2s)
+passo 35700/43200 loss 2.4148 lr 1.72e-04 gnorm 0.40 110 seq/s GPU 74°C 334.61W
+passo 35750/43200 loss 2.4482 lr 1.71e-04 gnorm 0.39 113 seq/s GPU 75°C 333.96W
+passo 35800/43200 loss 2.4698 lr 1.70e-04 gnorm 0.42 113 seq/s GPU 75°C 332.32W
+passo 35850/43200 loss 2.4695 lr 1.69e-04 gnorm 0.41 114 seq/s GPU 75°C 331.66W
+passo 35900/43200 loss 2.3748 lr 1.68e-04 gnorm 0.39 114 seq/s GPU 75°C 332.11W
+[checkpoint] passo 35946 salvato (periodico, 1.1s)
+passo 35950/43200 loss 2.4755 lr 1.68e-04 gnorm 0.41 112 seq/s GPU 74°C 329.2W
+passo 36000/43200 loss 2.4195 lr 1.67e-04 gnorm 0.37 114 seq/s GPU 75°C 336.63W
+passo 36050/43200 loss 2.3564 lr 1.66e-04 gnorm 0.39 114 seq/s GPU 75°C 333.48W
+passo 36100/43200 loss 2.4496 lr 1.65e-04 gnorm 0.41 114 seq/s GPU 75°C 336.12W
+passo 36150/43200 loss 2.4068 lr 1.64e-04 gnorm 0.39 114 seq/s GPU 75°C 329.7W
+passo 36200/43200 loss 2.4137 lr 1.63e-04 gnorm 0.42 113 seq/s GPU 75°C 331.48W
+[checkpoint] passo 36213 salvato (periodico, 1.3s)
+passo 36250/43200 loss 2.4652 lr 1.62e-04 gnorm 0.40 111 seq/s GPU 75°C 331.7W
+passo 36300/43200 loss 2.3988 lr 1.61e-04 gnorm 0.40 114 seq/s GPU 75°C 333.57W
+passo 36350/43200 loss 2.4613 lr 1.60e-04 gnorm 0.41 114 seq/s GPU 75°C 332.14W
+passo 36400/43200 loss 2.3889 lr 1.60e-04 gnorm 0.41 114 seq/s GPU 75°C 332.66W
+passo 36450/43200 loss 2.4565 lr 1.59e-04 gnorm 0.42 114 seq/s GPU 74°C 329.63W
+[checkpoint] passo 36480 salvato (periodico, 1.3s)
+passo 36500/43200 loss 2.3563 lr 1.58e-04 gnorm 0.41 111 seq/s GPU 75°C 335.41W
+passo 36550/43200 loss 2.3856 lr 1.57e-04 gnorm 0.41 114 seq/s GPU 75°C 334.99W
+passo 36600/43200 loss 2.3919 lr 1.56e-04 gnorm 0.39 114 seq/s GPU 75°C 333.1W
+passo 36650/43200 loss 2.4301 lr 1.55e-04 gnorm 0.43 114 seq/s GPU 75°C 334.77W
+passo 36700/43200 loss 2.4733 lr 1.55e-04 gnorm 0.41 114 seq/s GPU 75°C 334.63W
+[eval] passo 36720: val_loss=1.413 val_L1=6.481 val_acc_L1=0.05542 val_L6=1.297 val_acc_L6=0.6414 val_L11=0.284 val_acc_L11=0.9028 val_per_livello=[6.4809, 5.0228, 3.6077, 2.5759, 1.7665, 1.2972, 0.4931, 1.1496, 1.5004, 1.5912, 0.284]
+[checkpoint] passo 36720 salvato (periodico, 1.3s)
+passo 36750/43200 loss 2.3543 lr 1.54e-04 gnorm 0.39 53 seq/s GPU 74°C 334.68W
+passo 36800/43200 loss 2.3918 lr 1.53e-04 gnorm 0.40 114 seq/s GPU 75°C 330.59W
+passo 36850/43200 loss 2.4655 lr 1.52e-04 gnorm 0.40 114 seq/s GPU 75°C 331.23W
+passo 36900/43200 loss 2.3615 lr 1.51e-04 gnorm 0.40 114 seq/s GPU 75°C 332.91W
+passo 36950/43200 loss 2.3347 lr 1.51e-04 gnorm 0.39 114 seq/s GPU 75°C 332.53W
+[checkpoint] passo 36987 salvato (periodico, 1.2s)
+passo 37000/43200 loss 2.3835 lr 1.50e-04 gnorm 0.40 111 seq/s GPU 74°C 334.69W
+passo 37050/43200 loss 2.4444 lr 1.49e-04 gnorm 0.41 114 seq/s GPU 75°C 335.16W
+passo 37100/43200 loss 2.3189 lr 1.48e-04 gnorm 0.39 114 seq/s GPU 75°C 337.73W
+passo 37150/43200 loss 2.3921 lr 1.47e-04 gnorm 0.40 114 seq/s GPU 75°C 331.7W
+passo 37200/43200 loss 2.3887 lr 1.47e-04 gnorm 0.38 114 seq/s GPU 75°C 330.29W
+passo 37250/43200 loss 2.4151 lr 1.46e-04 gnorm 0.40 114 seq/s GPU 75°C 333.15W
+[checkpoint] passo 37254 salvato (periodico, 1.3s)
+passo 37300/43200 loss 2.4042 lr 1.45e-04 gnorm 0.40 111 seq/s GPU 74°C 331.92W
+passo 37350/43200 loss 2.3637 lr 1.44e-04 gnorm 0.39 114 seq/s GPU 75°C 336.28W
+passo 37400/43200 loss 2.4502 lr 1.44e-04 gnorm 0.42 114 seq/s GPU 75°C 335.42W
+passo 37450/43200 loss 2.4877 lr 1.43e-04 gnorm 0.42 114 seq/s GPU 75°C 336.59W
+passo 37500/43200 loss 2.4372 lr 1.42e-04 gnorm 0.41 114 seq/s GPU 75°C 334.82W
+[checkpoint] passo 37522 salvato (periodico, 1.3s)
+passo 37550/43200 loss 2.3851 lr 1.41e-04 gnorm 0.40 111 seq/s GPU 75°C 336.83W
+passo 37600/43200 loss 2.3637 lr 1.41e-04 gnorm 0.39 114 seq/s GPU 75°C 334.52W
+passo 37650/43200 loss 2.4155 lr 1.40e-04 gnorm 0.42 114 seq/s GPU 75°C 333.52W
+passo 37700/43200 loss 2.3648 lr 1.39e-04 gnorm 0.40 114 seq/s GPU 75°C 331.93W
+passo 37750/43200 loss 2.4387 lr 1.39e-04 gnorm 0.42 114 seq/s GPU 75°C 332.72W
+[checkpoint] passo 37789 salvato (periodico, 1.3s)
+passo 37800/43200 loss 2.3906 lr 1.38e-04 gnorm 0.41 111 seq/s GPU 74°C 333.6W
+passo 37850/43200 loss 2.3875 lr 1.37e-04 gnorm 0.46 114 seq/s GPU 74°C 330.85W
+passo 37900/43200 loss 2.4033 lr 1.37e-04 gnorm 0.41 114 seq/s GPU 75°C 332.62W
+passo 37950/43200 loss 2.4154 lr 1.36e-04 gnorm 0.41 114 seq/s GPU 75°C 331.53W
+passo 38000/43200 loss 2.3755 lr 1.35e-04 gnorm 0.39 114 seq/s GPU 75°C 331.56W
+passo 38050/43200 loss 2.3473 lr 1.35e-04 gnorm 0.38 114 seq/s GPU 75°C 335.68W
+[checkpoint] passo 38056 salvato (periodico, 1.3s)
+passo 38100/43200 loss 2.3239 lr 1.34e-04 gnorm 0.37 111 seq/s GPU 75°C 333.31W
+passo 38150/43200 loss 2.4098 lr 1.33e-04 gnorm 0.41 114 seq/s GPU 75°C 333.56W
+passo 38200/43200 loss 2.3745 lr 1.33e-04 gnorm 0.41 114 seq/s GPU 75°C 334.17W
+passo 38250/43200 loss 2.3992 lr 1.32e-04 gnorm 0.42 114 seq/s GPU 75°C 333.91W
+passo 38300/43200 loss 2.3417 lr 1.31e-04 gnorm 0.40 114 seq/s GPU 75°C 330.12W
+[checkpoint] passo 38323 salvato (periodico, 1.3s)
+passo 38350/43200 loss 2.4391 lr 1.31e-04 gnorm 0.41 111 seq/s GPU 75°C 337.41W
+passo 38400/43200 loss 2.4187 lr 1.30e-04 gnorm 0.41 114 seq/s GPU 75°C 337.9W
+passo 38450/43200 loss 2.3587 lr 1.29e-04 gnorm 0.41 114 seq/s GPU 75°C 334.41W
+passo 38500/43200 loss 2.4559 lr 1.29e-04 gnorm 0.43 114 seq/s GPU 75°C 334.11W
+passo 38550/43200 loss 2.4104 lr 1.28e-04 gnorm 0.42 114 seq/s GPU 75°C 336.32W
+[checkpoint] passo 38591 salvato (periodico, 1.3s)
+passo 38600/43200 loss 2.4241 lr 1.28e-04 gnorm 0.41 111 seq/s GPU 75°C 336.29W
+passo 38650/43200 loss 2.4704 lr 1.27e-04 gnorm 0.41 114 seq/s GPU 75°C 334.57W
+passo 38700/43200 loss 2.3305 lr 1.26e-04 gnorm 0.39 114 seq/s GPU 75°C 330.19W
+passo 38750/43200 loss 2.3837 lr 1.26e-04 gnorm 0.42 114 seq/s GPU 74°C 333.21W
+passo 38800/43200 loss 2.3606 lr 1.25e-04 gnorm 0.41 114 seq/s GPU 75°C 334.0W
+passo 38850/43200 loss 2.3338 lr 1.25e-04 gnorm 0.42 114 seq/s GPU 75°C 335.23W
+[checkpoint] passo 38858 salvato (periodico, 1.3s)
+[eval] passo 38880: val_loss=1.398 val_L1=6.475 val_acc_L1=0.0567 val_L6=1.276 val_acc_L6=0.6453 val_L11=0.2797 val_acc_L11=0.9044 val_per_livello=[6.4755, 5.0243, 3.5978, 2.5527, 1.7424, 1.276, 0.4828, 1.1308, 1.4804, 1.5708, 0.2797]
+passo 38900/43200 loss 2.4263 lr 1.24e-04 gnorm 0.43 53 seq/s GPU 74°C 332.74W
+passo 38950/43200 loss 2.3218 lr 1.24e-04 gnorm 0.40 114 seq/s GPU 75°C 334.41W
+passo 39000/43200 loss 2.4297 lr 1.23e-04 gnorm 0.43 114 seq/s GPU 75°C 331.24W
+passo 39050/43200 loss 2.4126 lr 1.23e-04 gnorm 0.44 114 seq/s GPU 75°C 331.43W
+[checkpoint] passo 39069 salvato (periodico, 1.2s)
+passo 39100/43200 loss 2.4011 lr 1.22e-04 gnorm 0.41 111 seq/s GPU 75°C 334.9W
+passo 39150/43200 loss 2.3885 lr 1.21e-04 gnorm 0.40 114 seq/s GPU 75°C 337.93W
+[config] run esistente: le modifiche da riga di comando sono ignorate, si usa ./runs/gen-tokuff_5529600_43200x128_c50_lr1e-3_flex_s42/config.yaml
+VQVAE, Total parameter count: 36.43M
+VQVAE, Non embedding parameter count: 33.24M
+NCP Transformer, Total parameter count: 88.61M
+NCP Transformer, Non embedding parameter count: 88.30M
+[corruzione] lineare, tasso per livello: [0.0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.0]
+[ripresa] dal passo 39069 (./runs/gen-tokuff_5529600_43200x128_c50_lr1e-3_flex_s42/checkpoints/step_00039069.pt)
+passo 39100/43200 loss 2.4012 lr 1.22e-04 gnorm 0.42 27 seq/s GPU 70°C 330.3W
+passo 39150/43200 loss 2.3886 lr 1.21e-04 gnorm 0.40 112 seq/s GPU 73°C 333.25W
+passo 39200/43200 loss 2.3853 lr 1.21e-04 gnorm 0.42 111 seq/s GPU 74°C 330.52W
+[checkpoint] passo 39232 salvato (periodico, 1.2s)
+passo 39250/43200 loss 2.3981 lr 1.20e-04 gnorm 0.43 111 seq/s GPU 74°C 332.43W
+passo 39300/43200 loss 2.3449 lr 1.20e-04 gnorm 0.40 113 seq/s GPU 74°C 330.68W
+passo 39350/43200 loss 2.3089 lr 1.19e-04 gnorm 0.40 112 seq/s GPU 75°C 329.85W
+passo 39400/43200 loss 2.3375 lr 1.19e-04 gnorm 0.42 112 seq/s GPU 75°C 333.43W
+passo 39450/43200 loss 2.4189 lr 1.18e-04 gnorm 0.43 112 seq/s GPU 74°C 331.68W
+[checkpoint] passo 39496 salvato (periodico, 1.3s)
+passo 39500/43200 loss 2.3800 lr 1.18e-04 gnorm 0.42 110 seq/s GPU 74°C 335.64W
+passo 39550/43200 loss 2.3554 lr 1.17e-04 gnorm 0.41 112 seq/s GPU 74°C 332.29W
+passo 39600/43200 loss 2.3837 lr 1.17e-04 gnorm 0.44 112 seq/s GPU 75°C 335.23W
+passo 39650/43200 loss 2.3671 lr 1.17e-04 gnorm 0.45 112 seq/s GPU 74°C 333.52W
+passo 39700/43200 loss 2.3752 lr 1.16e-04 gnorm 0.41 112 seq/s GPU 75°C 333.43W
+passo 39750/43200 loss 2.3274 lr 1.16e-04 gnorm 0.41 113 seq/s GPU 75°C 333.58W
+[checkpoint] passo 39759 salvato (periodico, 1.2s)
+passo 39800/43200 loss 2.3385 lr 1.15e-04 gnorm 0.41 111 seq/s GPU 74°C 331.98W
+passo 39850/43200 loss 2.3332 lr 1.15e-04 gnorm 0.40 114 seq/s GPU 75°C 331.2W
+passo 39900/43200 loss 2.4596 lr 1.14e-04 gnorm 0.44 114 seq/s GPU 74°C 332.87W
+passo 39950/43200 loss 2.4035 lr 1.14e-04 gnorm 0.42 114 seq/s GPU 75°C 337.1W
+passo 40000/43200 loss 2.4095 lr 1.13e-04 gnorm 0.45 114 seq/s GPU 75°C 333.35W
+[checkpoint] passo 40026 salvato (periodico, 1.1s)
+passo 40050/43200 loss 2.5017 lr 1.13e-04 gnorm 0.45 111 seq/s GPU 74°C 335.65W
+passo 40100/43200 loss 2.4176 lr 1.13e-04 gnorm 0.45 113 seq/s GPU 74°C 336.74W
+passo 40150/43200 loss 2.4315 lr 1.12e-04 gnorm 0.42 113 seq/s GPU 75°C 331.51W
+passo 40200/43200 loss 2.3418 lr 1.12e-04 gnorm 0.42 113 seq/s GPU 75°C 332.01W
+passo 40250/43200 loss 2.3769 lr 1.11e-04 gnorm 0.42 113 seq/s GPU 75°C 332.69W
+[checkpoint] passo 40291 salvato (periodico, 1.2s)
+passo 40300/43200 loss 2.3218 lr 1.11e-04 gnorm 0.40 111 seq/s GPU 74°C 333.75W
+passo 40350/43200 loss 2.3651 lr 1.11e-04 gnorm 0.42 113 seq/s GPU 74°C 332.1W
+passo 40400/43200 loss 2.3945 lr 1.10e-04 gnorm 0.42 113 seq/s GPU 75°C 331.86W
+passo 40450/43200 loss 2.4414 lr 1.10e-04 gnorm 0.45 113 seq/s GPU 75°C 331.59W
+passo 40500/43200 loss 2.3898 lr 1.10e-04 gnorm 0.42 113 seq/s GPU 75°C 334.43W
+passo 40550/43200 loss 2.3823 lr 1.09e-04 gnorm 0.46 113 seq/s GPU 75°C 334.44W
+[checkpoint] passo 40556 salvato (periodico, 1.2s)
+passo 40600/43200 loss 2.3200 lr 1.09e-04 gnorm 0.43 111 seq/s GPU 74°C 333.69W
+passo 40650/43200 loss 2.3374 lr 1.09e-04 gnorm 0.41 113 seq/s GPU 75°C 332.7W
+passo 40700/43200 loss 2.3388 lr 1.08e-04 gnorm 0.42 113 seq/s GPU 75°C 335.62W
+passo 40750/43200 loss 2.3119 lr 1.08e-04 gnorm 0.40 113 seq/s GPU 75°C 333.5W
+passo 40800/43200 loss 2.4648 lr 1.08e-04 gnorm 0.44 113 seq/s GPU 75°C 332.77W
+[checkpoint] passo 40821 salvato (periodico, 1.3s)
+passo 40850/43200 loss 2.4019 lr 1.07e-04 gnorm 0.41 110 seq/s GPU 75°C 336.32W
+passo 40900/43200 loss 2.5038 lr 1.07e-04 gnorm 0.44 113 seq/s GPU 74°C 330.21W
+passo 40950/43200 loss 2.3902 lr 1.07e-04 gnorm 0.45 113 seq/s GPU 75°C 331.82W
+passo 41000/43200 loss 2.3364 lr 1.06e-04 gnorm 0.42 113 seq/s GPU 75°C 333.57W
+~/venv/ncm/lib/python3.10/site-packages/torch/nn/attention/flex_attention.py:2596: UserWarning: flex_attention called without torch.compile() - this will use an unfused implementation that materializes the full scores matrix instead of generating a fused kernel.
+
+SOLUTION: Use torch.compile(flex_attention)(...)
+
+If you want to debug your score_mod/mask_mod, you can set:
+torch.nn.attention.flex_attention._FLEX_ATTENTION_DISABLE_COMPILE_DEBUG = True
+
+This will allow you to use print statements or breakpoints. Note: This doesn't work with the backwards pass and may produce incorrect results.
+  _warn_once(
+[W1130 17:12:34.782476832 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1262485504 bytes (free: 1034944512, total: 12486836224).
+[eval] passo 41040: val_loss=1.387 val_L1=6.476 val_acc_L1=0.05661 val_L6=1.26 val_acc_L6=0.6488 val_L11=0.2782 val_acc_L11=0.9043 val_per_livello=[6.4764, 5.0089, 3.577, 2.5273, 1.7161, 1.2603, 0.4791, 1.1206, 1.4672, 1.5605, 0.2782]
+[checkpoint] passo 41040 salvato (periodico, 1.4s)
+passo 41050/43200 loss 2.3886 lr 1.06e-04 gnorm 0.42 52 seq/s GPU 73°C 331.59W
+passo 41100/43200 loss 2.3550 lr 1.06e-04 gnorm 0.44 113 seq/s GPU 75°C 336.77W
+passo 41150/43200 loss 2.3617 lr 1.06e-04 gnorm 0.42 113 seq/s GPU 76°C 334.85W
+passo 41200/43200 loss 2.3760 lr 1.05e-04 gnorm 0.44 113 seq/s GPU 75°C 332.7W
+passo 41250/43200 loss 2.3789 lr 1.05e-04 gnorm 0.41 113 seq/s GPU 75°C 333.73W
+passo 41300/43200 loss 2.3956 lr 1.05e-04 gnorm 0.43 113 seq/s GPU 75°C 332.61W
+[checkpoint] passo 41305 salvato (periodico, 1.3s)
+passo 41350/43200 loss 2.4103 lr 1.05e-04 gnorm 0.44 110 seq/s GPU 74°C 333.02W
+passo 41400/43200 loss 2.3703 lr 1.04e-04 gnorm 0.44 113 seq/s GPU 75°C 331.8W
+passo 41450/43200 loss 2.3709 lr 1.04e-04 gnorm 0.43 113 seq/s GPU 75°C 332.73W
+passo 41500/43200 loss 2.3463 lr 1.04e-04 gnorm 0.41 113 seq/s GPU 75°C 333.86W
+passo 41550/43200 loss 2.4030 lr 1.04e-04 gnorm 0.43 113 seq/s GPU 75°C 331.95W
+[checkpoint] passo 41570 salvato (periodico, 1.3s)
+passo 41600/43200 loss 2.4353 lr 1.03e-04 gnorm 0.42 110 seq/s GPU 74°C 332.75W
+passo 41650/43200 loss 2.3144 lr 1.03e-04 gnorm 0.41 113 seq/s GPU 75°C 335.21W
+passo 41700/43200 loss 2.4138 lr 1.03e-04 gnorm 0.45 113 seq/s GPU 74°C 332.92W
+passo 41750/43200 loss 2.3454 lr 1.03e-04 gnorm 0.42 113 seq/s GPU 75°C 336.28W
+passo 41800/43200 loss 2.3950 lr 1.03e-04 gnorm 0.43 113 seq/s GPU 75°C 332.83W
+[checkpoint] passo 41835 salvato (periodico, 1.3s)
+passo 41850/43200 loss 2.2793 lr 1.02e-04 gnorm 0.43 110 seq/s GPU 73°C 316.56W
+passo 41900/43200 loss 2.3439 lr 1.02e-04 gnorm 0.45 111 seq/s GPU 74°C 332.85W
+passo 41950/43200 loss 2.3366 lr 1.02e-04 gnorm 0.43 114 seq/s GPU 75°C 336.08W
+passo 42000/43200 loss 2.3275 lr 1.02e-04 gnorm 0.42 114 seq/s GPU 74°C 333.8W
+passo 42050/43200 loss 2.3415 lr 1.02e-04 gnorm 0.41 114 seq/s GPU 75°C 331.96W
+passo 42100/43200 loss 2.3682 lr 1.02e-04 gnorm 0.43 114 seq/s GPU 75°C 336.74W
+[checkpoint] passo 42101 salvato (periodico, 1.3s)
+passo 42150/43200 loss 2.4152 lr 1.01e-04 gnorm 0.44 111 seq/s GPU 75°C 331.04W
+passo 42200/43200 loss 2.4035 lr 1.01e-04 gnorm 0.44 114 seq/s GPU 75°C 336.79W
+passo 42250/43200 loss 2.4398 lr 1.01e-04 gnorm 0.43 114 seq/s GPU 75°C 333.27W
+passo 42300/43200 loss 2.3889 lr 1.01e-04 gnorm 0.44 114 seq/s GPU 75°C 333.14W
+passo 42350/43200 loss 2.3772 lr 1.01e-04 gnorm 0.44 114 seq/s GPU 75°C 335.86W
+[checkpoint] passo 42368 salvato (periodico, 1.3s)
+passo 42400/43200 loss 2.4239 lr 1.01e-04 gnorm 0.43 111 seq/s GPU 75°C 334.42W
+passo 42450/43200 loss 2.3338 lr 1.01e-04 gnorm 0.42 114 seq/s GPU 75°C 334.48W
+passo 42500/43200 loss 2.3597 lr 1.01e-04 gnorm 0.44 114 seq/s GPU 75°C 335.47W
+passo 42550/43200 loss 2.4033 lr 1.01e-04 gnorm 0.42 114 seq/s GPU 75°C 332.82W
+passo 42600/43200 loss 2.3673 lr 1.00e-04 gnorm 0.42 114 seq/s GPU 75°C 335.68W
+[checkpoint] passo 42635 salvato (periodico, 1.3s)
+passo 42650/43200 loss 2.3065 lr 1.00e-04 gnorm 0.44 111 seq/s GPU 75°C 333.41W
+passo 42700/43200 loss 2.3391 lr 1.00e-04 gnorm 0.43 114 seq/s GPU 75°C 332.15W
+passo 42750/43200 loss 2.4306 lr 1.00e-04 gnorm 0.45 114 seq/s GPU 75°C 331.42W
+passo 42800/43200 loss 2.3169 lr 1.00e-04 gnorm 0.42 114 seq/s GPU 75°C 334.29W
+passo 42850/43200 loss 2.4208 lr 1.00e-04 gnorm 0.44 114 seq/s GPU 75°C 337.98W
+passo 42900/43200 loss 2.3567 lr 1.00e-04 gnorm 0.42 114 seq/s GPU 75°C 332.7W
+[checkpoint] passo 42902 salvato (periodico, 1.3s)
+passo 42950/43200 loss 2.3698 lr 1.00e-04 gnorm 0.44 111 seq/s GPU 74°C 330.83W
+passo 43000/43200 loss 2.3770 lr 1.00e-04 gnorm 0.43 114 seq/s GPU 75°C 336.66W
+passo 43050/43200 loss 2.3522 lr 1.00e-04 gnorm 0.43 114 seq/s GPU 75°C 331.78W
+passo 43100/43200 loss 2.3552 lr 1.00e-04 gnorm 0.44 114 seq/s GPU 75°C 331.51W
+passo 43150/43200 loss 2.3943 lr 1.00e-04 gnorm 0.43 114 seq/s GPU 75°C 336.12W
+[checkpoint] passo 43169 salvato (periodico, 1.2s)
+passo 43200/43200 loss 2.3694 lr 1.00e-04 gnorm 0.44 111 seq/s GPU 74°C 330.24W
+[eval] passo 43200: val_loss=1.376 val_L1=6.475 val_acc_L1=0.05637 val_L6=1.247 val_acc_L6=0.6514 val_L11=0.2763 val_acc_L11=0.9053 val_per_livello=[6.475, 4.9988, 3.5601, 2.5093, 1.6977, 1.2466, 0.4703, 1.1111, 1.4518, 1.5455, 0.2763]
+[checkpoint] passo 43200 salvato (fine, 1.3s)
+[export] ./runs/gen-tokuff_5529600_43200x128_c50_lr1e-3_flex_s42/export: generator.pt, storie_di_prova.txt
+done

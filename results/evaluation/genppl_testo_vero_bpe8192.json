@@ -1,0 +1,112 @@
+{
+  "dati": "data/mix/bpe8192",
+  "bpe": "data/mix/bpe",
+  "ref_model": "./evaluation/ref_models/gpt2-large",
+  "risultati": {
+    "tutto, pezzi a caso": {
+      "genppl": 18.73,
+      "std": 0.67,
+      "entropia": 4.2249,
+      "per_gruppo": [
+        19.23,
+        18.45,
+        18.54,
+        17.86,
+        19.55
+      ],
+      "pezzi": 1280
+    },
+    "tutto, inizi di storia": {
+      "genppl": 12.62,
+      "std": 0.22,
+      "entropia": 4.2586,
+      "per_gruppo": [
+        12.39,
+        12.93,
+        12.55,
+        12.46,
+        12.76
+      ],
+      "pezzi": 1280
+    },
+    "tinystories, inizi di storia": {
+      "genppl": 8.4,
+      "std": 0.12,
+      "entropia": 3.9767,
+      "per_gruppo": [
+        8.5,
+        8.5,
+        8.23,
+        8.33,
+        8.46
+      ],
+      "pezzi": 1280
+    },
+    "tinystories, pezzi a caso": {
+      "genppl": 10.5,
+      "std": 0.27,
+      "entropia": 3.7628,
+      "per_gruppo": [
+        10.64,
+        10.78,
+        10.11,
+        10.33,
+        10.64
+      ],
+      "pezzi": 1280
+    },
+    "simplestories, inizi di storia": {
+      "genppl": 14.68,
+      "std": 0.27,
+      "entropia": 4.1997,
+      "per_gruppo": [
+        14.87,
+        14.4,
+        14.5,
+        15.04,
+        14.56
+      ],
+      "pezzi": 1280
+    },
+    "simplestories, pezzi a caso": {
+      "genppl": 16.11,
+      "std": 0.15,
+      "entropia": 4.012,
+      "per_gruppo": [
+        16.05,
+        16.16,
+        15.89,
+        16.28,
+        16.15
+      ],
+      "pezzi": 1280
+    },
+    "cosmopedia, inizi di storia": {
+      "genppl": 15.13,
+      "std": 0.31,
+      "entropia": 4.4497,
+      "per_gruppo": [
+        14.99,
+        14.79,
+        15.4,
+        14.94,
+        15.52
+      ],
+      "pezzi": 1280
+    },
+    "cosmopedia, pezzi a caso": {
+      "genppl": 22.51,
+      "std": 0.39,
+      "entropia": 4.3508,
+      "per_gruppo": [
+        23.1,
+        22.05,
+        22.28,
+        22.6,
+        22.52
+      ],
+      "pezzi": 1280
+    }
+  },
+  "data": "2026-11-24 21:43:40"
+}

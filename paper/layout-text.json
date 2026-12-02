@@ -15,13 +15,13 @@
     "page": 1,
     "x": 48,
     "y": 29,
-    "text": "Gianluca Meola  ·  Research note v0.2  ·  November 2026"
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
   },
   {
     "page": 1,
     "x": 547.28,
     "y": 29,
-    "text": "01 / 11"
+    "text": "01 / 17"
   },
   {
     "page": 1,
@@ -57,37 +57,37 @@
     "page": 1,
     "x": 547.28,
     "y": 631.89,
-    "text": "23 November 2026  ·  v0.2  ·  Work in progress"
+    "text": "2 December 2026  ·  v0.3  ·  Work in progress"
   },
   {
     "page": 1,
     "x": 61,
     "y": 599.89,
-    "text": "WHAT’S NEW IN v0.2 · 23 NOVEMBER 2026"
+    "text": "WHAT’S NEW IN v0.3 · 1 DECEMBER 2026"
   },
   {
     "page": 1,
     "x": 61,
     "y": 580.89,
-    "text": "Growing a looped generator in depth during training shows no measurable loss of quality at equal or lower"
+    "text": "A tokenizer trained here with the paper’s exposure on a mixed dataset, and generators of 5.53M texts: 20.59"
   },
   {
     "page": 1,
     "x": 61,
     "y": 567.39,
-    "text": "compute (applied layers): 24.52 (12 → 16) and 24.17 (12 → 16 → 20) vs 25.10 for 16 layers from scratch; ties, not an"
+    "text": "against 18.66 on the official tokenizer, a ratio of 1.10× where v0.1 measured 1.39–1.62×. Reduced, not shown"
   },
   {
     "page": 1,
     "x": 61,
     "y": 553.89,
-    "text": "improvement (section 5). Two tokenizer tests failed; the 1.39× gap and all v0.1 conclusions stand. “Official” = the"
+    "text": "closed: one seed per run, and more than the tokenizer changes (section 6). The generator trained on the mix itself"
   },
   {
     "page": 1,
     "x": 61,
     "y": 540.39,
-    "text": "authors’ October 2026 release. History: page 11."
+    "text": "is weak, and short tests did not predict the long result. All earlier results stand. History: page 16."
   },
   {
     "page": 1,
@@ -123,103 +123,133 @@
     "page": 1,
     "x": 48,
     "y": 424.29,
-    "text": "Longer tokenizer training helps, but a 1.39× gap to the official tokenizer remains. The study reports reproducible"
+    "text": "Longer tokenizer training helps, but a 1.39× gap to the official tokenizer remains at short budgets. With a"
   },
   {
     "page": 1,
     "x": 48,
     "y": 409.89,
-    "text": "runs, unsuccessful interventions and limits on causal interpretation."
+    "text": "tokenizer trained at the paper’s exposure on mixed data and 13.5 times longer generators, the ratio is 1.10× (one"
+  },
+  {
+    "page": 1,
+    "x": 48,
+    "y": 395.49,
+    "text": "seed per run). The study reports reproducible runs, unsuccessful interventions and limits on causal"
+  },
+  {
+    "page": 1,
+    "x": 48,
+    "y": 381.09,
+    "text": "interpretation."
   },
   {
     "page": 1,
     "x": 59.0,
-    "y": 370.49,
+    "y": 344.69,
     "text": "−48%"
   },
   {
     "page": 1,
     "x": 59.0,
-    "y": 343.49,
+    "y": 317.69,
     "text": "Data-based codebook init"
   },
   {
     "page": 1,
     "x": 59.0,
-    "y": 331.49,
+    "y": 305.69,
     "text": "222.78 → 115.38"
   },
   {
     "page": 1,
-    "x": 228.09,
-    "y": 370.49,
+    "x": 185.82,
+    "y": 344.69,
     "text": "−56%"
   },
   {
     "page": 1,
-    "x": 228.09,
-    "y": 343.49,
+    "x": 185.82,
+    "y": 317.69,
     "text": "Short-budget recipe"
   },
   {
     "page": 1,
-    "x": 228.09,
-    "y": 331.49,
+    "x": 185.82,
+    "y": 305.69,
     "text": "150.67 → 66.26"
   },
   {
     "page": 1,
-    "x": 397.19,
-    "y": 370.49,
+    "x": 312.64,
+    "y": 344.69,
     "text": "1.39×"
   },
   {
     "page": 1,
-    "x": 397.19,
-    "y": 343.49,
-    "text": "Remaining tokenizer gap"
+    "x": 312.64,
+    "y": 317.69,
+    "text": "Tokenizer gap, short runs"
   },
   {
     "page": 1,
-    "x": 397.19,
-    "y": 331.49,
+    "x": 312.64,
+    "y": 305.69,
     "text": "92.35 / 66.26"
   },
   {
     "page": 1,
+    "x": 439.46,
+    "y": 344.69,
+    "text": "1.10×"
+  },
+  {
+    "page": 1,
+    "x": 439.46,
+    "y": 317.69,
+    "text": "Gap at 5.53M texts (v0.3)"
+  },
+  {
+    "page": 1,
+    "x": 439.46,
+    "y": 305.69,
+    "text": "20.59 / 18.66"
+  },
+  {
+    "page": 1,
     "x": 48,
-    "y": 308.49,
+    "y": 284.69,
     "text": "A large gain, with an unfinished gap"
   },
   {
     "page": 1,
     "x": 48,
-    "y": 122.49,
+    "y": 121.69,
     "text": "Figure 1. Same generator recipe and 51,200-story budget, different tokenizers. Bars show means; white markers are individual"
   },
   {
     "page": 1,
     "x": 48,
-    "y": 110.79,
+    "y": 109.99,
     "text": "training runs. The 38.4k row varies tokenizer seed with generator seed fixed; other paired rows vary generator seed. Gen. PPL is"
   },
   {
     "page": 1,
     "x": 48,
-    "y": 99.09,
+    "y": 98.29,
     "text": "lower-is-better, not a percentage measure of general text quality."
   },
   {
     "page": 1,
     "x": 48,
-    "y": 77.39,
-    "text": "This is a study of constrained training, not a full reproduction: the longest tokenizer sees 9.83M stories versus 122.88M in the"
+    "y": 76.59,
+    "text": "A study of constrained training, not a full reproduction: the longest generator sees 5.53M texts (0.41M up to v0.2) against 102.4M in"
   },
   {
     "page": 1,
     "x": 48,
-    "y": 64.59,
-    "text": "paper; the longest generator sees 0.41M versus 102.4M."
+    "y": 65.19,
+    "text": "the paper; the longest tokenizer 122.88M pieces of mixed data (9.83M TinyStories stories up to v0.2)."
   },
   {
     "page": 2,
@@ -237,13 +267,13 @@
     "page": 2,
     "x": 48,
     "y": 29,
-    "text": "Gianluca Meola  ·  Research note v0.2  ·  November 2026"
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
   },
   {
     "page": 2,
     "x": 547.28,
     "y": 29,
-    "text": "02 / 11"
+    "text": "02 / 17"
   },
   {
     "page": 2,
@@ -411,7 +441,13 @@
     "page": 2,
     "x": 219,
     "y": 459.79,
-    "text": "9,830,400 stories"
+    "text": "9,830,400 stories; v0.3: 122,880,000"
+  },
+  {
+    "page": 2,
+    "x": 219,
+    "y": 447.79,
+    "text": "pieces of mixed data"
   },
   {
     "page": 2,
@@ -422,242 +458,248 @@
   {
     "page": 2,
     "x": 55,
-    "y": 429.79,
+    "y": 417.79,
     "text": "Longest generator exposure"
   },
   {
     "page": 2,
     "x": 219,
-    "y": 429.79,
-    "text": "409,600 stories"
+    "y": 417.79,
+    "text": "409,600 stories; v0.3: 5,529,600 texts"
   },
   {
     "page": 2,
     "x": 387,
-    "y": 429.79,
+    "y": 417.79,
     "text": "102,400,000 stories"
   },
   {
     "page": 2,
     "x": 55,
-    "y": 399.79,
+    "y": 387.79,
     "text": "Main generator comparison"
   },
   {
     "page": 2,
     "x": 219,
-    "y": 399.79,
+    "y": 387.79,
     "text": "400 updates × 128 stories"
   },
   {
     "page": 2,
     "x": 387,
-    "y": 399.79,
+    "y": 387.79,
     "text": "Not budget-matched"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 364.79,
+    "y": 352.79,
     "text": "Evaluation protocol"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 339.79,
+    "y": 327.79,
     "text": "Each trained generator produces 1,280 unconditional"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 325.19,
+    "y": 313.19,
     "text": "stories: 256 samples for each sampling seed 42, 0, 1,"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 310.59,
+    "y": 298.59,
     "text": "2 and 3. Temperature is 1, with no top-k or top-p"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 295.99,
+    "y": 283.99,
     "text": "truncation. The authors’ evaluation scripts score the"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 281.39,
+    "y": 269.39,
     "text": "samples with GPT-2 large."
   },
   {
     "page": 2,
     "x": 48,
-    "y": 256.79,
+    "y": 244.79,
     "text": "Generative perplexity (Gen. PPL) is the primary"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 242.19,
+    "y": 230.19,
     "text": "metric. Generated-text entropy must not fall more"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 227.59,
+    "y": 215.59,
     "text": "than 0.1 below the comparison reference; this guards"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 212.99,
+    "y": 200.99,
     "text": "against some repetitive outputs. Validation uses the"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 198.39,
+    "y": 186.39,
     "text": "first 4,096 held-out stories."
   },
   {
     "page": 2,
     "x": 48,
-    "y": 173.79,
+    "y": 161.79,
     "text": "Two different kinds of seeds"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 148.79,
+    "y": 136.79,
     "text": "Training seeds vary initialisation while data order is"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 134.79,
+    "y": 122.79,
     "text": "fixed. Sampling seeds vary the outputs of one trained"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 120.79,
+    "y": 108.79,
     "text": "model. Standard deviations across sampling seeds in"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 106.79,
+    "y": 94.79,
     "text": "the run report are not confidence intervals across"
   },
   {
     "page": 2,
     "x": 48,
-    "y": 92.79,
+    "y": 80.79,
     "text": "training runs."
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 364.79,
+    "y": 352.79,
     "text": "Decision rules and scope"
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 339.79,
+    "y": 327.79,
     "text": "Decision rules were written before the corresponding"
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 325.19,
+    "y": 313.19,
     "text": "experiments. Later cycles used 6.7% between single"
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 310.59,
+    "y": 298.59,
     "text": "runs and 4.7% between two-seed means, based on"
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 295.99,
+    "y": 283.99,
     "text": "2.4% training-seed noise measured over five pairs at"
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 281.39,
+    "y": 269.39,
     "text": "51,200 stories. Early cycles used a fixed"
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 266.79,
+    "y": 254.79,
     "text": "five-PPL-point threshold."
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 242.19,
+    "y": 230.19,
     "text": "These are operational thresholds, not formal"
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 227.59,
+    "y": 215.59,
     "text": "confidence intervals or corrections for a search over"
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 212.99,
+    "y": 200.99,
     "text": "many recipes. Most tokenizers were trained once;"
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 198.39,
+    "y": 186.39,
     "text": "only the longest setting has two tokenizer seeds."
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 173.79,
+    "y": 161.79,
     "text": "Compute and data exposure"
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 148.79,
+    "y": 136.79,
     "text": "Stories seen count examples processed, including"
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 134.79,
+    "y": 122.79,
     "text": "repeats. Equal exposure does not mean equal optimiser"
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 120.79,
-    "text": "updates or FLOPs. All results concern TinyStories,"
+    "y": 108.79,
+    "text": "updates or FLOPs. Results concern TinyStories (section"
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 106.79,
-    "text": "128-token sequences and the tested model sizes; no"
+    "y": 94.79,
+    "text": "6 adds a mixed dataset), 128-token sequences and the"
   },
   {
     "page": 2,
     "x": 309.64,
-    "y": 92.79,
-    "text": "larger-language-model distillation is used in this study."
+    "y": 80.79,
+    "text": "tested model sizes; no larger-language-model"
+  },
+  {
+    "page": 2,
+    "x": 309.64,
+    "y": 66.79,
+    "text": "distillation is used in this study."
   },
   {
     "page": 3,
@@ -675,13 +717,13 @@
     "page": 3,
     "x": 48,
     "y": 29,
-    "text": "Gianluca Meola  ·  Research note v0.2  ·  November 2026"
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
   },
   {
     "page": 3,
     "x": 547.28,
     "y": 29,
-    "text": "03 / 11"
+    "text": "03 / 17"
   },
   {
     "page": 3,
@@ -879,7 +921,7 @@
     "page": 3,
     "x": 309.64,
     "y": 204.89,
-    "text": "(upstream issue #10, open on 23 Nov 2026), and the"
+    "text": "(upstream issue #10, open on 30 Nov 2026), and the"
   },
   {
     "page": 3,
@@ -933,13 +975,13 @@
     "page": 4,
     "x": 48,
     "y": 29,
-    "text": "Gianluca Meola  ·  Research note v0.2  ·  November 2026"
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
   },
   {
     "page": 4,
     "x": 547.28,
     "y": 29,
-    "text": "04 / 11"
+    "text": "04 / 17"
   },
   {
     "page": 4,
@@ -1131,7 +1173,13 @@
     "page": 4,
     "x": 48,
     "y": 127.59,
-    "text": "12.5× more stories for its tokenizer."
+    "text": "12.5× more stories for its tokenizer; section 6 (v0.3)"
+  },
+  {
+    "page": 4,
+    "x": 48,
+    "y": 114.09,
+    "text": "trains one at that exposure on mixed data."
   },
   {
     "page": 4,
@@ -1191,13 +1239,13 @@
     "page": 5,
     "x": 48,
     "y": 29,
-    "text": "Gianluca Meola  ·  Research note v0.2  ·  November 2026"
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
   },
   {
     "page": 5,
     "x": 547.28,
     "y": 29,
-    "text": "05 / 11"
+    "text": "05 / 17"
   },
   {
     "page": 5,
@@ -1233,13 +1281,13 @@
     "page": 5,
     "x": 48,
     "y": 406.49,
-    "text": "not explained here); the authors replaced it on 23 Nov 2026 and report 15.40 for the new release (not remeasured). Not"
+    "text": "not explained here); the authors replaced it on 23 Nov 2026 (15.40 reported for a first replacement, no score for the current one; not"
   },
   {
     "page": 5,
     "x": 48,
     "y": 394.79,
-    "text": "matched-budget results."
+    "text": "remeasured). Not matched-budget results."
   },
   {
     "page": 5,
@@ -1395,13 +1443,13 @@
     "page": 6,
     "x": 48,
     "y": 29,
-    "text": "Gianluca Meola  ·  Research note v0.2  ·  November 2026"
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
   },
   {
     "page": 6,
     "x": 547.28,
     "y": 29,
-    "text": "06 / 11"
+    "text": "06 / 17"
   },
   {
     "page": 6,
@@ -1719,13 +1767,13 @@
     "page": 7,
     "x": 48,
     "y": 29,
-    "text": "Gianluca Meola  ·  Research note v0.2  ·  November 2026"
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
   },
   {
     "page": 7,
     "x": 547.28,
     "y": 29,
-    "text": "07 / 11"
+    "text": "07 / 17"
   },
   {
     "page": 7,
@@ -2037,1380 +2085,3636 @@
     "page": 8,
     "x": 547.28,
     "y": 815.89,
-    "text": "DIAGNOSTICS"
+    "text": "MIXED DATASET"
   },
   {
     "page": 8,
     "x": 48,
     "y": 29,
-    "text": "Gianluca Meola  ·  Research note v0.2  ·  November 2026"
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
   },
   {
     "page": 8,
     "x": 547.28,
     "y": 29,
-    "text": "08 / 11"
+    "text": "08 / 17"
   },
   {
     "page": 8,
     "x": 48,
     "y": 767.89,
-    "text": "6 Level 0: an observation, not a cause"
+    "text": "6 A mixed dataset and three long"
   },
   {
     "page": 8,
+    "x": 48,
+    "y": 738.89,
+    "text": "generators"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 697.89,
+    "text": "New in v0.3. A tokenizer trained here with the paper’s exposure on mixed data, and generators trained 13.5 times"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 683.89,
+    "text": "longer. The gap to the official tokenizer falls to 1.10×: reduced, not shown closed."
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "y": 639.89,
+    "text": "Source"
+  },
+  {
+    "page": 8,
+    "x": 225,
+    "y": 639.89,
+    "text": "Stories"
+  },
+  {
+    "page": 8,
+    "x": 301,
+    "y": 639.89,
+    "text": "Tokens per story"
+  },
+  {
+    "page": 8,
+    "x": 385,
+    "y": 639.89,
+    "text": "Pieces of ≤ 128 tokens"
+  },
+  {
+    "page": 8,
+    "x": 489,
+    "y": 639.89,
+    "text": "Share of"
+  },
+  {
+    "page": 8,
+    "x": 489,
+    "y": 628.89,
+    "text": "pieces"
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "y": 599.89,
+    "text": "TinyStories [5]"
+  },
+  {
+    "page": 8,
+    "x": 225,
+    "y": 599.89,
+    "text": "2,717,494"
+  },
+  {
+    "page": 8,
+    "x": 301,
+    "y": 599.89,
+    "text": "205.2"
+  },
+  {
+    "page": 8,
+    "x": 385,
+    "y": 599.89,
+    "text": "5,599,532"
+  },
+  {
+    "page": 8,
+    "x": 489,
+    "y": 599.89,
+    "text": "15.3%"
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "y": 570.29,
+    "text": "SimpleStories [13]"
+  },
+  {
+    "page": 8,
+    "x": 225,
+    "y": 570.29,
+    "text": "2,115,671"
+  },
+  {
+    "page": 8,
+    "x": 301,
+    "y": 570.29,
+    "text": "293.1"
+  },
+  {
+    "page": 8,
+    "x": 385,
+    "y": 570.29,
+    "text": "5,705,214"
+  },
+  {
+    "page": 8,
+    "x": 489,
+    "y": 570.29,
+    "text": "15.6%"
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "y": 540.69,
+    "text": "Cosmopedia, subset “stories” [14]"
+  },
+  {
+    "page": 8,
+    "x": 225,
+    "y": 540.69,
+    "text": "4,954,049"
+  },
+  {
+    "page": 8,
+    "x": 301,
+    "y": 540.69,
+    "text": "606.8"
+  },
+  {
+    "page": 8,
+    "x": 385,
+    "y": 540.69,
+    "text": "25,366,898"
+  },
+  {
+    "page": 8,
+    "x": 489,
+    "y": 540.69,
+    "text": "69.2%"
+  },
+  {
+    "page": 8,
+    "x": 55,
+    "y": 511.09,
+    "text": "Mixed dataset"
+  },
+  {
+    "page": 8,
+    "x": 225,
+    "y": 511.09,
+    "text": "9,787,214"
+  },
+  {
+    "page": 8,
+    "x": 301,
+    "y": 511.09,
+    "text": ""
+  },
+  {
+    "page": 8,
+    "x": 385,
+    "y": 511.09,
+    "text": "36,671,644"
+  },
+  {
+    "page": 8,
+    "x": 489,
+    "y": 511.09,
+    "text": "100%"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 476.49,
+    "text": "Training stories (validation set aside); empty texts and exact duplicates removed. A new byte-level BPE of 8,192 tokens in the authors’"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 464.79,
+    "text": "format encodes 666 held-out stories per source exactly as the upstream encoder does. Stories are cut into pieces of at most 128"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 453.09,
+    "text": "tokens (one training row each); 26.7% open a story, the others start mid-story. Cosmopedia stories are longer and mostly for a"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 441.39,
+    "text": "general audience."
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 419.69,
+    "text": "The tokenizer uses the recipe of section 3 (data initialisation, early restart; no code corruption) for 480,000 steps ×"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 406.49,
+    "text": "256 = 122.88M pieces, 3.35 passes over the mix and the number of training examples the paper reports for its"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 393.29,
+    "text": "tokenizer. On 4,096 held-out story openings it reconstructs 99.97% of tokens and 96.3% of stories perfectly (95.8%"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 380.09,
+    "text": "already at step 120,000); it uses 9% / 16% / 43% of its codes at levels 0 / 1 / 2. Training took 39.3 hours. Three"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 366.89,
+    "text": "standard 12-layer generators then use the recipe of section 2 for 43,200 steps × 128 = 5,529,600 texts, seed 42."
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 187.69,
+    "text": "Figure 6. Gen. PPL on TinyStories-style text. Rows at 5.53M texts: one training seed each; “bridge run” is the generator on our"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 175.99,
+    "text": "mixed-data tokenizer trained on TinyStories openings; rows at 409,600: means of two seeds (markers). Brackets give the ratio"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 164.29,
+    "text": "between a tokenizer trained here and the official one at the same generator budget. Real text: 1,280 story openings scored with the"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 152.59,
+    "text": "script of this study (8.57; the paper reports 9.67). The generator trained on the mix is not shown: it is scored on other text."
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 130.89,
+    "text": "Reading the result"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 105.89,
+    "text": "Bridge against official: 20.59 / 18.66 = 1.10×. Rule fixed"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 93.69,
+    "text": "before the runs: closed at 1.05 or below, reduced below"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 81.49,
+    "text": "1.39. The gap is reduced, not shown closed; v0.1 measured"
+  },
+  {
+    "page": 8,
+    "x": 48,
+    "y": 69.29,
+    "text": "1.39× and 1.62× at shorter budgets (limits: page 11)."
+  },
+  {
+    "page": 8,
+    "x": 309.64,
+    "y": 130.89,
+    "text": "Official tokenizer, long run"
+  },
+  {
+    "page": 8,
+    "x": 309.64,
+    "y": 105.89,
+    "text": "18.66 is 27.9% below the same recipe at 409,600 stories"
+  },
+  {
+    "page": 8,
+    "x": 309.64,
+    "y": 93.69,
+    "text": "and 12.5% above the authors’ full model here (16.58;"
+  },
+  {
+    "page": 8,
+    "x": 309.64,
+    "y": 81.49,
+    "text": "“close” by the rule needed 10%: not met). In all three runs"
+  },
+  {
+    "page": 8,
+    "x": 309.64,
+    "y": 69.29,
+    "text": "the validation loss fell at every evaluation: lr 1e-3 held."
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 815.89,
+    "text": "NCM  /  COMPUTE-CONSTRAINED TRAINING"
+  },
+  {
+    "page": 9,
+    "x": 547.28,
+    "y": 815.89,
+    "text": "MIXED DATASET"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 29,
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
+  },
+  {
+    "page": 9,
+    "x": 547.28,
+    "y": 29,
+    "text": "09 / 17"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 767.89,
+    "text": "6 Three long generators: results"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 726.89,
+    "text": "Same generator, same recipe, 5,529,600 texts, one training seed each. Only the first two rows are comparable"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 712.89,
+    "text": "with each other; the generator trained on the mix is the weak point. Limits: page 11."
+  },
+  {
+    "page": 9,
+    "x": 55,
+    "y": 668.89,
+    "text": "Run"
+  },
+  {
+    "page": 9,
+    "x": 105,
+    "y": 668.89,
+    "text": "Tokenizer"
+  },
+  {
+    "page": 9,
+    "x": 197,
+    "y": 668.89,
+    "text": "Generator training data"
+  },
+  {
+    "page": 9,
+    "x": 347,
+    "y": 668.89,
+    "text": "Gen. PPL"
+  },
+  {
+    "page": 9,
+    "x": 423,
+    "y": 668.89,
+    "text": "Entropy"
+  },
+  {
+    "page": 9,
+    "x": 469,
+    "y": 668.89,
+    "text": "Real text"
+  },
+  {
+    "page": 9,
+    "x": 519,
+    "y": 668.89,
+    "text": "Ratio"
+  },
+  {
+    "page": 9,
+    "x": 55,
+    "y": 639.89,
+    "text": "Official"
+  },
+  {
+    "page": 9,
+    "x": 105,
+    "y": 639.89,
+    "text": "Official, Oct 2026"
+  },
+  {
+    "page": 9,
+    "x": 197,
+    "y": 639.89,
+    "text": "TinyStories, about 2 passes"
+  },
+  {
+    "page": 9,
+    "x": 347,
+    "y": 639.89,
+    "text": "18.66 ± 0.15"
+  },
+  {
+    "page": 9,
+    "x": 423,
+    "y": 639.89,
+    "text": "3.953"
+  },
+  {
+    "page": 9,
+    "x": 469,
+    "y": 639.89,
+    "text": "8.57"
+  },
+  {
+    "page": 9,
+    "x": 519,
+    "y": 639.89,
+    "text": "2.18"
+  },
+  {
+    "page": 9,
+    "x": 55,
+    "y": 610.69,
+    "text": "Bridge"
+  },
+  {
+    "page": 9,
+    "x": 105,
+    "y": 610.69,
+    "text": "Ours, mixed data"
+  },
+  {
+    "page": 9,
+    "x": 197,
+    "y": 610.69,
+    "text": "TinyStories story openings of the"
+  },
+  {
+    "page": 9,
+    "x": 197,
+    "y": 599.49,
+    "text": "mix, about 2 passes"
+  },
+  {
+    "page": 9,
+    "x": 347,
+    "y": 610.69,
+    "text": "20.59 ± 0.38"
+  },
+  {
+    "page": 9,
+    "x": 423,
+    "y": 610.69,
+    "text": "3.989"
+  },
+  {
+    "page": 9,
+    "x": 469,
+    "y": 610.69,
+    "text": "8.40"
+  },
+  {
+    "page": 9,
+    "x": 519,
+    "y": 610.69,
+    "text": "2.45"
+  },
+  {
+    "page": 9,
+    "x": 55,
+    "y": 570.29,
+    "text": "Mixed"
+  },
+  {
+    "page": 9,
+    "x": 105,
+    "y": 570.29,
+    "text": "Ours, mixed data"
+  },
+  {
+    "page": 9,
+    "x": 197,
+    "y": 570.29,
+    "text": "The whole mix, 15% of one pass"
+  },
+  {
+    "page": 9,
+    "x": 347,
+    "y": 570.29,
+    "text": "184.54 ± 16.17"
+  },
+  {
+    "page": 9,
+    "x": 423,
+    "y": 570.29,
+    "text": "4.037"
+  },
+  {
+    "page": 9,
+    "x": 469,
+    "y": 570.29,
+    "text": "18.73"
+  },
+  {
+    "page": 9,
+    "x": 519,
+    "y": 570.29,
+    "text": "9.85"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 536.09,
+    "text": "± is the spread over five sampling seeds of one model, not over training seeds. Real text: 1,280 real pieces of the matching kind,"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 524.39,
+    "text": "same script; “ratio” is Gen. PPL over real text. The mixed row is scored on mixed-style text."
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 502.69,
+    "text": "Validation loss by source"
+  },
+  {
+    "page": 9,
+    "x": 55,
+    "y": 467.69,
+    "text": "Generator"
+  },
+  {
+    "page": 9,
+    "x": 275,
+    "y": 467.69,
+    "text": "TinyStories openings"
+  },
+  {
+    "page": 9,
+    "x": 371,
+    "y": 467.69,
+    "text": "SimpleStories"
+  },
+  {
+    "page": 9,
+    "x": 371,
+    "y": 456.69,
+    "text": "openings"
+  },
+  {
+    "page": 9,
+    "x": 467,
+    "y": 467.69,
+    "text": "Cosmopedia"
+  },
+  {
+    "page": 9,
+    "x": 467,
+    "y": 456.69,
+    "text": "openings"
+  },
+  {
+    "page": 9,
+    "x": 55,
+    "y": 427.69,
+    "text": "Mixed (trained on the whole mix)"
+  },
+  {
+    "page": 9,
+    "x": 275,
+    "y": 427.69,
+    "text": "1.729"
+  },
+  {
+    "page": 9,
+    "x": 371,
+    "y": 427.69,
+    "text": "1.946"
+  },
+  {
+    "page": 9,
+    "x": 467,
+    "y": 427.69,
+    "text": "2.296"
+  },
+  {
+    "page": 9,
+    "x": 55,
+    "y": 398.09,
+    "text": "Bridge (trained on TinyStories openings)"
+  },
+  {
+    "page": 9,
+    "x": 275,
+    "y": 398.09,
+    "text": "1.387"
+  },
+  {
+    "page": 9,
+    "x": 371,
+    "y": 398.09,
+    "text": "2.531"
+  },
+  {
+    "page": 9,
+    "x": 467,
+    "y": 398.09,
+    "text": "3.931"
+  },
+  {
+    "page": 9,
+    "x": 55,
+    "y": 368.49,
+    "text": "Official (its own code space)"
+  },
+  {
+    "page": 9,
+    "x": 275,
+    "y": 368.49,
+    "text": "1.375"
+  },
+  {
+    "page": 9,
+    "x": 371,
+    "y": 368.49,
+    "text": "—"
+  },
+  {
+    "page": 9,
+    "x": 467,
+    "y": 368.49,
+    "text": "—"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 333.89,
+    "text": "2,048 validation story openings per source; nats per predicted code. Mixed and bridge share one code space; the official run has"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 322.19,
+    "text": "another, so 1.387 and 1.375 do not rank the two tokenizers. Per level, official / bridge: level 1 6.48 / 4.68, level 3 3.54 / 3.67, level 5"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 310.49,
+    "text": "1.69 / 1.82, level 7 0.47 / 0.58, level 11 0.28 / 0.36."
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 288.79,
+    "text": "The generator trained on the mix is the weak point"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 263.79,
+    "text": "184.54 is 9.85 times the Gen. PPL of real mixed text (18.73), and the sample entropy is 0.19 below that of real text: the"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 250.99,
+    "text": "guard of 0.1 is not met. 37% of its samples end before position 128 (3% and 7% in the other two runs), with a mean"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 238.19,
+    "text": "length of 103 tokens; its full-length samples have entropy 4.32 (about 23% of real pieces are also short; real text of"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 225.39,
+    "text": "matching length was not measured). It saw 5.53M of 36.67M pieces once, and its validation loss was still falling. On"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 212.59,
+    "text": "story openings its loss is 1.73 for TinyStories, 1.95 for SimpleStories and 2.30 for Cosmopedia. Doubled words (a word"
+  },
+  {
+    "page": 9,
+    "x": 48,
+    "y": 199.79,
+    "text": "equal to the one before it) are 2.1% of its words, against 1.0% in the other two long runs."
+  },
+  {
+    "page": 9,
+    "x": 55,
+    "y": 166.99,
+    "text": "Samples (1,280 per run)"
+  },
+  {
+    "page": 9,
+    "x": 195,
+    "y": 166.99,
+    "text": "End-of-text or padding"
+  },
+  {
+    "page": 9,
+    "x": 195,
+    "y": 155.99,
+    "text": "before position 128"
+  },
+  {
+    "page": 9,
+    "x": 321,
+    "y": 166.99,
+    "text": "Mean length,"
+  },
+  {
+    "page": 9,
+    "x": 321,
+    "y": 155.99,
+    "text": "tokens"
+  },
+  {
+    "page": 9,
+    "x": 399,
+    "y": 166.99,
+    "text": "Entropy: all /"
+  },
+  {
+    "page": 9,
+    "x": 399,
+    "y": 155.99,
+    "text": "full-length"
+  },
+  {
+    "page": 9,
+    "x": 495,
+    "y": 166.99,
+    "text": "Doubled"
+  },
+  {
+    "page": 9,
+    "x": 495,
+    "y": 155.99,
+    "text": "words"
+  },
+  {
+    "page": 9,
+    "x": 55,
+    "y": 126.99,
+    "text": "Official, 5.53M texts"
+  },
+  {
+    "page": 9,
+    "x": 195,
+    "y": 126.99,
+    "text": "6.7%"
+  },
+  {
+    "page": 9,
+    "x": 321,
+    "y": 126.99,
+    "text": "127.2"
+  },
+  {
+    "page": 9,
+    "x": 399,
+    "y": 126.99,
+    "text": "3.953 / 3.965"
+  },
+  {
+    "page": 9,
+    "x": 495,
+    "y": 126.99,
+    "text": "1.0%"
+  },
+  {
+    "page": 9,
+    "x": 55,
+    "y": 97.39,
+    "text": "Bridge, 5.53M"
+  },
+  {
+    "page": 9,
+    "x": 195,
+    "y": 97.39,
+    "text": "3.0%"
+  },
+  {
+    "page": 9,
+    "x": 321,
+    "y": 97.39,
+    "text": "127.6"
+  },
+  {
+    "page": 9,
+    "x": 399,
+    "y": 97.39,
+    "text": "3.989 / 3.993"
+  },
+  {
+    "page": 9,
+    "x": 495,
+    "y": 97.39,
+    "text": "1.0%"
+  },
+  {
+    "page": 9,
+    "x": 55,
+    "y": 67.79,
+    "text": "Mixed, 5.53M"
+  },
+  {
+    "page": 9,
+    "x": 195,
+    "y": 67.79,
+    "text": "36.8%"
+  },
+  {
+    "page": 9,
+    "x": 321,
+    "y": 67.79,
+    "text": "103.3"
+  },
+  {
+    "page": 9,
+    "x": 399,
+    "y": 67.79,
+    "text": "4.037 / 4.316"
+  },
+  {
+    "page": 9,
+    "x": 495,
+    "y": 67.79,
+    "text": "2.1%"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 815.89,
+    "text": "NCM  /  COMPUTE-CONSTRAINED TRAINING"
+  },
+  {
+    "page": 10,
+    "x": 547.28,
+    "y": 815.89,
+    "text": "MIXED DATASET"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 29,
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
+  },
+  {
+    "page": 10,
+    "x": 547.28,
+    "y": 29,
+    "text": "10 / 17"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 767.89,
+    "text": "6 Long runs: what else was measured"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 726.89,
+    "text": "Reconstruction of real text is not the bottleneck, and short tests did not predict the long result."
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 692.89,
+    "text": "Reconstruction of real text is not the bottleneck"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "y": 657.89,
+    "text": "Real story openings, encoded and decoded (no"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "y": 646.89,
+    "text": "generator)"
+  },
+  {
+    "page": 10,
+    "x": 269,
+    "y": 657.89,
+    "text": "Gen. PPL,"
+  },
+  {
+    "page": 10,
+    "x": 269,
+    "y": 646.89,
+    "text": "decoded"
+  },
+  {
+    "page": 10,
+    "x": 347,
+    "y": 657.89,
+    "text": "Real text*"
+  },
+  {
+    "page": 10,
+    "x": 407,
+    "y": 657.89,
+    "text": "Tokens correct"
+  },
+  {
+    "page": 10,
+    "x": 483,
+    "y": 657.89,
+    "text": "Stories perfect"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "y": 617.89,
+    "text": "Our mixed-data tokenizer · TinyStories"
+  },
+  {
+    "page": 10,
+    "x": 269,
+    "y": 617.89,
+    "text": "8.45"
+  },
+  {
+    "page": 10,
+    "x": 347,
+    "y": 617.89,
+    "text": "8.40"
+  },
+  {
+    "page": 10,
+    "x": 407,
+    "y": 617.89,
+    "text": "99.984%"
+  },
+  {
+    "page": 10,
+    "x": 483,
+    "y": 617.89,
+    "text": "98.0%"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "y": 588.29,
+    "text": "Our mixed-data tokenizer · SimpleStories"
+  },
+  {
+    "page": 10,
+    "x": 269,
+    "y": 588.29,
+    "text": "14.72"
+  },
+  {
+    "page": 10,
+    "x": 347,
+    "y": 588.29,
+    "text": "14.68"
+  },
+  {
+    "page": 10,
+    "x": 407,
+    "y": 588.29,
+    "text": "99.978%"
+  },
+  {
+    "page": 10,
+    "x": 483,
+    "y": 588.29,
+    "text": "97.3%"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "y": 558.69,
+    "text": "Our mixed-data tokenizer · Cosmopedia stories"
+  },
+  {
+    "page": 10,
+    "x": 269,
+    "y": 558.69,
+    "text": "15.23"
+  },
+  {
+    "page": 10,
+    "x": 347,
+    "y": 558.69,
+    "text": "15.13"
+  },
+  {
+    "page": 10,
+    "x": 407,
+    "y": 558.69,
+    "text": "99.946%"
+  },
+  {
+    "page": 10,
+    "x": 483,
+    "y": 558.69,
+    "text": "93.4%"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "y": 529.09,
+    "text": "Official tokenizer · TinyStories"
+  },
+  {
+    "page": 10,
+    "x": 269,
+    "y": 529.09,
+    "text": "8.54"
+  },
+  {
+    "page": 10,
+    "x": 347,
+    "y": 529.09,
+    "text": "8.57"
+  },
+  {
+    "page": 10,
+    "x": 407,
+    "y": 529.09,
+    "text": "99.975%"
+  },
+  {
+    "page": 10,
+    "x": 483,
+    "y": 529.09,
+    "text": "97.3%"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 494.49,
+    "text": "1,280 validation story openings per row; accuracy on non-padding tokens. * Another sample of stories (training openings):"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 482.79,
+    "text": "differences of 0.1 are within sampling spread. The experiment log reports 93.3% perfect stories for the official tokenizer when padded"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 471.09,
+    "text": "positions are counted as well."
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 449.39,
+    "text": "Real text decoded from its own codes scores like real text with both tokenizers. The distance between 18.66 or 20.59"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 436.59,
+    "text": "and real text lies in the codes a generator produces and in how the decoder handles them; how robust each decoder is"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 423.79,
+    "text": "to imperfect codes was not measured. Validation losses do not rank the two tokenizers (1.387 for the bridge run and"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 410.99,
+    "text": "1.375 for the official run on TinyStories openings, in different code spaces)."
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 388.19,
+    "text": "Short tests did not predict the long result"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "y": 353.19,
+    "text": "Tokenizer on the mix (2,400 steps unless stated);"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "y": 342.19,
+    "text": "generator of 51,200 pieces"
+  },
+  {
+    "page": 10,
+    "x": 291,
+    "y": 353.19,
+    "text": "Gen. PPL on the mix"
+  },
+  {
+    "page": 10,
+    "x": 395,
+    "y": 353.19,
+    "text": "vs reference"
+  },
+  {
+    "page": 10,
+    "x": 477,
+    "y": 353.19,
+    "text": "On TinyStories"
+  },
+  {
+    "page": 10,
+    "x": 477,
+    "y": 342.19,
+    "text": "openings"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "y": 313.19,
+    "text": "12 levels: reference (generator seeds 42 / 43)"
+  },
+  {
+    "page": 10,
+    "x": 291,
+    "y": 313.19,
+    "text": "929.12 / 872.75"
+  },
+  {
+    "page": 10,
+    "x": 395,
+    "y": 313.19,
+    "text": "—"
+  },
+  {
+    "page": 10,
+    "x": 477,
+    "y": 313.19,
+    "text": "141.45"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "y": 283.99,
+    "text": "8 levels / 16 levels"
+  },
+  {
+    "page": 10,
+    "x": 291,
+    "y": 283.99,
+    "text": "1,338.79 / 716.41"
+  },
+  {
+    "page": 10,
+    "x": 395,
+    "y": 283.99,
+    "text": "+48.6% / −20.5%"
+  },
+  {
+    "page": 10,
+    "x": 477,
+    "y": 283.99,
+    "text": ""
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "y": 254.79,
+    "text": "Code corruption in tokenizer training [15] / balanced"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "y": 243.59,
+    "text": "sources"
+  },
+  {
+    "page": 10,
+    "x": 291,
+    "y": 254.79,
+    "text": "660.16 / 1,052.17"
+  },
+  {
+    "page": 10,
+    "x": 395,
+    "y": 254.79,
+    "text": "−26.7% / +16.8%"
+  },
+  {
+    "page": 10,
+    "x": 477,
+    "y": 254.79,
+    "text": ""
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "y": 214.39,
+    "text": "12 levels, 38,400 steps (snapshots at 9,600 and 19,200"
+  },
+  {
+    "page": 10,
+    "x": 55,
+    "y": 203.19,
+    "text": "steps)"
+  },
+  {
+    "page": 10,
+    "x": 291,
+    "y": 214.39,
+    "text": "1,069.76 (960.32,"
+  },
+  {
+    "page": 10,
+    "x": 291,
+    "y": 203.19,
+    "text": "1,071.72)"
+  },
+  {
+    "page": 10,
+    "x": 395,
+    "y": 214.39,
+    "text": "+18.7%"
+  },
+  {
+    "page": 10,
+    "x": 477,
+    "y": 214.39,
+    "text": "204.75 (190.67,"
+  },
+  {
+    "page": 10,
+    "x": 477,
+    "y": 203.19,
+    "text": "200.32)"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 168.99,
+    "text": "51,200 pieces are 0.14% of the mix (1.9% of TinyStories): these generators are about 48 times above real mixed text. In"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 156.19,
+    "text": "them the tokenizer trained for longer gave worse text, and on TinyStories openings 2.1–3.1 times the official tokenizer"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 143.39,
+    "text": "(65.89); the rule written before the snapshot test said to drop the longer-trained tokenizer and to understand the"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 130.59,
+    "text": "cause. That rule was not followed, on a rule of thumb worked out after those results: in proportion to the data, the test"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 117.79,
+    "text": "may have compared barely trained tokenizers. Trained for 480,000 steps, the tokenizer is at 1.10× with a long"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 104.99,
+    "text": "generator; no tokenizer was evaluated at both budgets, so a reversal of the short-test ranking was not tested. Only “8"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 92.19,
+    "text": "levels is worst” agrees with v0.1 (experiment 10). Code corruption and 16 levels (better) and balanced sources (worse)"
+  },
+  {
+    "page": 10,
+    "x": 48,
+    "y": 79.39,
+    "text": "were not re-tested at a meaningful budget: unconfirmed either way. Code corruption halves tokenizer training speed."
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 815.89,
+    "text": "NCM  /  COMPUTE-CONSTRAINED TRAINING"
+  },
+  {
+    "page": 11,
+    "x": 547.28,
+    "y": 815.89,
+    "text": "MIXED DATASET"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 29,
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
+  },
+  {
+    "page": 11,
+    "x": 547.28,
+    "y": 29,
+    "text": "11 / 17"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 767.89,
+    "text": "6 Long runs: limits"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 726.89,
+    "text": "What the 1.10× does and does not show, the disclosed deviations, and how the runs were executed."
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 692.89,
+    "text": "• One seed, one tokenizer. Each long run has one training seed and there is one mixed-data tokenizer. The single-run threshold"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 680.89,
+    "text": "of this study (6.7%) comes from seed noise at 51,200 stories; two seeds differed by 1.3% at 409,600 stories and no pair exists at"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 668.89,
+    "text": "5.53M. The rule named 5%, and 1.103 is 5.0% above 1.05: 1.10 is clearly below 1.39 and 1.62, and cannot be told from 1.05."
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 653.89,
+    "text": "• More than the tokenizer changes between the bridge and the official run: the data the tokenizer was trained on (15% of its"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 641.89,
+    "text": "pieces are TinyStories), its BPE vocabulary (2.8% more tokens per TinyStories story, so 128 tokens hold slightly less text), the"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 629.89,
+    "text": "method that trained it, and 206 stories removed in cleaning (so the stories come in another order); codes are pre-computed only"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 617.89,
+    "text": "for the official run. No TinyStories-only tokenizer was paired with a 5.53M-text generator: the effect of the generator budget"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 605.89,
+    "text": "alone is unknown."
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 590.89,
+    "text": "• Thresholds from elsewhere. 1.05 and 1.39 were fixed before the runs, but come from other budgets and from tokenizers"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 578.89,
+    "text": "trained on TinyStories only."
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 563.89,
+    "text": "• Deviation, disclosed. Real TinyStories text scores 8.57 with the script written here, against 9.67 in the paper (−11%,"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 551.89,
+    "text": "unexplained). A check written on 24 November said that in this case the real-text numbers of the mix should not be used. A first"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 539.89,
+    "text": "value of 8.40 (24 November) was kept as “indicative”; 8.57 came in as the first long run started, and about eight minutes into that"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 527.89,
+    "text": "run, before any long-run result, the reading was changed to “the same script on both sides”. The ratios to real text rest on that"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 515.89,
+    "text": "changed reading; the 1.10× does not."
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 500.89,
+    "text": "• Validation of the bridge run. Its logged validation loss (2.622) is computed on the mixed validation set, two thirds outside its"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 488.89,
+    "text": "training data; on TinyStories openings alone it is 1.387."
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 473.89,
+    "text": "• Mid-story text. The mixed generator’s samples can start mid-story, like 73% of its training pieces; the judge model reads them"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 461.89,
+    "text": "without context."
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 446.89,
+    "text": "• Budget and system. 5.53M texts are 18.5 times fewer than the paper’s generator budget. The v0.1 references were trained on"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 434.89,
+    "text": "Windows 10, the v0.3 runs on Ubuntu. “Official” is the authors’ October 2026 release."
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 416.89,
+    "text": "Execution history"
+  },
+  {
+    "page": 11,
+    "x": 55,
+    "y": 381.89,
+    "text": "Run"
+  },
+  {
+    "page": 11,
+    "x": 183,
+    "y": 381.89,
+    "text": "Interruptions"
+  },
+  {
+    "page": 11,
+    "x": 484.28,
+    "y": 381.89,
+    "text": "Training time"
+  },
+  {
+    "page": 11,
+    "x": 55,
+    "y": 352.89,
+    "text": "Tokenizer, 480,000 steps"
+  },
+  {
+    "page": 11,
+    "x": 183,
+    "y": 352.89,
+    "text": "Five pauses; one unplanned interruption after the checkpoint at step 82,281."
+  },
+  {
+    "page": 11,
+    "x": 484.28,
+    "y": 352.89,
+    "text": "39.3 h"
+  },
+  {
+    "page": 11,
+    "x": 55,
+    "y": 323.49,
+    "text": "Mixed generator"
+  },
+  {
+    "page": 11,
+    "x": 183,
+    "y": 323.49,
+    "text": "Unplanned shutdown (step 1,350); two crashes of the training process (near"
+  },
+  {
+    "page": 11,
+    "x": 183,
+    "y": 312.09,
+    "text": "steps 6,240 and 38,800; segmentation faults, the second inside the GPU"
+  },
+  {
+    "page": 11,
+    "x": 183,
+    "y": 300.69,
+    "text": "driver library) while a 7.5 GB cap on GPU memory was active (steps"
+  },
+  {
+    "page": 11,
+    "x": 183,
+    "y": 289.29,
+    "text": "1,257–38,725); one pause; two accidental second starts that took no step."
+  },
+  {
+    "page": 11,
+    "x": 484.28,
+    "y": 323.49,
+    "text": "15.4 h"
+  },
+  {
+    "page": 11,
+    "x": 55,
+    "y": 259.89,
+    "text": "Bridge generator"
+  },
+  {
+    "page": 11,
+    "x": 183,
+    "y": 259.89,
+    "text": "One pause (step 13,763); on resuming, one accidental second start that took"
+  },
+  {
+    "page": 11,
+    "x": 183,
+    "y": 248.49,
+    "text": "no step."
+  },
+  {
+    "page": 11,
+    "x": 484.28,
+    "y": 259.89,
+    "text": "14.9 h"
+  },
+  {
+    "page": 11,
+    "x": 55,
+    "y": 219.09,
+    "text": "Official-tokenizer generator"
+  },
+  {
+    "page": 11,
+    "x": 183,
+    "y": 219.09,
+    "text": "One pause (step 15,964); the computer froze after step 39,150."
+  },
+  {
+    "page": 11,
+    "x": 484.28,
+    "y": 219.09,
+    "text": "13.9 h"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 184.69,
+    "text": "Every restart resumed from the last checkpoint; the steps after it were recomputed. A check of the logs (scripts/controlla_log.py) finds"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 172.99,
+    "text": "no logged step missing in each final trajectory, with the learning rate on the planned curve. The memory cap was removed for the"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 161.29,
+    "text": "last 4,475 steps of the mixed run and for the other two generators, which had no process crash; the cause of the crashes was not"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 149.59,
+    "text": "established. Training is non-deterministic: a resumed run is not bit-identical to an uninterrupted one."
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 127.89,
+    "text": "Prior work and credits"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 102.89,
+    "text": "Corrupting codes while training the tokenizer is an option of the authors’ LM1B tokenizer configurations (not of their"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 90.09,
+    "text": "TinyStories one) and is implemented in ja-ncm [15], from which the loss weight 0.5 is taken; it is not an idea of this"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 77.29,
+    "text": "study. The mixed dataset uses TinyStories [5], SimpleStories [13] and the “stories” subset of Cosmopedia [14]; no"
+  },
+  {
+    "page": 11,
+    "x": 48,
+    "y": 64.49,
+    "text": "dataset is redistributed."
+  },
+  {
+    "page": 12,
+    "x": 48,
+    "y": 815.89,
+    "text": "NCM  /  COMPUTE-CONSTRAINED TRAINING"
+  },
+  {
+    "page": 12,
+    "x": 547.28,
+    "y": 815.89,
+    "text": "DIAGNOSTICS"
+  },
+  {
+    "page": 12,
+    "x": 48,
+    "y": 29,
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
+  },
+  {
+    "page": 12,
+    "x": 547.28,
+    "y": 29,
+    "text": "12 / 17"
+  },
+  {
+    "page": 12,
+    "x": 48,
+    "y": 767.89,
+    "text": "7 Level 0: an observation, not a cause"
+  },
+  {
+    "page": 12,
     "x": 48,
     "y": 726.89,
     "text": "The coarsest code plays different roles in reconstruction and in the generator’s conditioning."
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 55,
     "y": 682.89,
     "text": "Diagnostic"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 281,
     "y": 682.89,
     "text": "Official tokenizer"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 389,
     "y": 682.89,
     "text": "Tokenizer trained here"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 55,
     "y": 653.89,
     "text": "Decoded tokens changed by an L0 swap"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 281,
     "y": 653.89,
     "text": "0.07%"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 389,
     "y": 653.89,
     "text": "4.0–5.5% in R12 batch-256 tokenizers"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 389,
     "y": 641.89,
     "text": "at 4,800+ steps"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 55,
     "y": 611.89,
     "text": "Generator loss rise after an L0 swap"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 281,
     "y": 611.89,
     "text": "+0.34 to +0.53 nats"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 389,
     "y": 611.89,
     "text": "About +0.25 to +0.29 nats in tested"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 389,
     "y": 599.89,
     "text": "models"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 55,
     "y": 569.89,
     "text": "Extra token errors: 10% corruption, levels 1–11"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 281,
     "y": 569.89,
     "text": "1.04%"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 389,
     "y": 569.89,
     "text": "1.14% at 38,400 steps"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 534.89,
     "text": "The official decoder is nearly insensitive to swapping level 0, yet the generator relies on that code: its loss rises"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 520.29,
     "text": "when level 0 comes from a different story. In several tokenizers trained here, the decoder is more sensitive. This"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 505.69,
     "text": "makes the role of level 0 a useful open question, not a demonstrated explanation of the PPL gap."
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 61,
     "y": 466.09,
     "text": "A counterexample matters"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 61,
     "y": 447.09,
     "text": "The tokenizer trained at batch 4,096 also has an almost inert level 0: only 0.05% of decoded tokens change when"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 61,
     "y": 433.59,
     "text": "it is swapped. Its Gen. PPL is still 100.36. An inert level 0 alone is therefore insufficient to reproduce the official"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 61,
     "y": 420.09,
     "text": "tokenizer’s result."
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 378.59,
     "text": "One held-out story, decoded from progressively more levels"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 353.59,
     "text": "Official tokenizer"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 309.64,
     "y": 353.59,
     "text": "R12 · 38,400 steps"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 330.59,
     "text": "LEVEL 0 ONLY  ·  8% tokens correct"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 315.59,
     "text": ".. was. the.. Tim. to...... the said.... the it.... the... . day. the.."
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 303.59,
     "text": "the.... ..... the.... the..... the...…"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 309.64,
     "y": 330.59,
     "text": "LEVEL 0 ONLY  ·  16% tokens correct"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 309.64,
     "y": 315.59,
     "text": "Once upon a time, in a big, big forest, there was a little bird."
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 309.64,
     "y": 303.59,
     "text": "The. loved to to to…"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 277.59,
     "text": "LEVELS 0–5  ·  78% tokens correct"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 262.59,
     "text": "Once upon a time, in a a warm place was there there was a big"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 250.59,
     "text": "pit. A boy named named Tom liked to play near…"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 309.64,
     "y": 277.59,
     "text": "LEVELS 0–5  ·  83% tokens correct"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 309.64,
     "y": 262.59,
     "text": "Once upon a time, in a warm and and place, there was a big"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 309.64,
     "y": 250.59,
     "text": "pit. A little boy named Tom Tom to play near the…"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 224.59,
     "text": "LEVELS 0–11  ·  100% tokens correct"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 209.59,
     "text": "Once upon a time, in a warm and sunny place, there was a big"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 197.59,
     "text": "pit. A little boy named Tom liked to play near…"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 309.64,
     "y": 224.59,
     "text": "LEVELS 0–11  ·  100% tokens correct"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 309.64,
     "y": 209.59,
     "text": "Once upon a time, in a warm and sunny place, there was a big"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 309.64,
     "y": 197.59,
     "text": "pit. A little boy named Tom liked to play near…"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 171.59,
     "text": "Illustration: validation story index 1, from figures/coarse_to_fine.json. Text excerpts are truncated. This is reconstruction from encoded"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 159.89,
     "text": "reference text, not free generation. Accuracy describes this one example, not an aggregate."
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 138.19,
     "text": "Random code substitutions probe decoder sensitivity; they do not reproduce the generator’s actual error distribution. Similar"
   },
   {
-    "page": 8,
+    "page": 12,
     "x": 48,
     "y": 125.69,
     "text": "aggregate damage at levels 1–11 cannot rule out per-level effects or correlated prediction errors."
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
     "y": 815.89,
     "text": "NCM  /  COMPUTE-CONSTRAINED TRAINING"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 547.28,
     "y": 815.89,
     "text": "DISCUSSION & ARTIFACTS"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
     "y": 29,
-    "text": "Gianluca Meola  ·  Research note v0.2  ·  November 2026"
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 547.28,
     "y": 29,
-    "text": "09 / 11"
+    "text": "13 / 17"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
     "y": 767.89,
-    "text": "7 What the study supports"
+    "text": "8 What the study supports"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
     "y": 726.89,
     "text": "A practical training record with measurable gains; the full-budget explanation remains open."
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
     "y": 692.89,
     "text": "Supported conclusions"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
     "y": 667.89,
     "text": "Data-based codebook initialisation is a strong"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 653.29,
-    "text": "improvement in the tested short-budget comparison."
+    "y": 655.29,
+    "text": "improvement in the tested short-budget comparison. The"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 638.69,
-    "text": "The generator learns substantially faster with the"
+    "y": 642.69,
+    "text": "generator learns substantially faster with the retuned"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 624.09,
-    "text": "retuned short-run recipe. Extending tokenizer"
+    "y": 630.09,
+    "text": "short-run recipe. Extending tokenizer training improves"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 609.49,
-    "text": "training improves downstream PPL, but does not"
+    "y": 617.49,
+    "text": "downstream PPL, but does not match the official tokenizer."
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 594.89,
-    "text": "match the official tokenizer."
+    "y": 604.89,
+    "text": "In v0.3, a tokenizer trained at the paper’s exposure on"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 570.29,
-    "text": "Short generator runs can reveal a large difference"
+    "y": 592.29,
+    "text": "mixed data, with generators of 5.53M texts, brings the ratio"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 555.69,
-    "text": "between a fixed pair of tokenizers. They are less"
+    "y": 579.69,
+    "text": "to 1.10× (one seed per run): reduced, not shown closed."
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 541.09,
-    "text": "reliable for nearby choices: the 4,800- versus"
+    "y": 557.09,
+    "text": "Short generator runs can reveal a large difference between"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 526.49,
-    "text": "2,400-step ranking reverses when generator exposure"
+    "y": 544.49,
+    "text": "a fixed pair of tokenizers. They are less reliable for nearby"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 511.89,
-    "text": "increases from 51,200 to 102,400 stories, with"
+    "y": 531.89,
+    "text": "choices: the 4,800- versus 2,400-step ranking reverses"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 497.29,
-    "text": "differences within the study’s noise thresholds."
+    "y": 519.29,
+    "text": "when generator exposure increases from 51,200 to"
   },
   {
-    "page": 9,
+    "page": 13,
+    "x": 48,
+    "y": 506.69,
+    "text": "102,400 stories, with differences within the study’s noise"
+  },
+  {
+    "page": 13,
+    "x": 48,
+    "y": 494.09,
+    "text": "thresholds. On the mixed dataset they did not rank"
+  },
+  {
+    "page": 13,
+    "x": 48,
+    "y": 481.49,
+    "text": "tokenizers at all (section 6)."
+  },
+  {
+    "page": 13,
     "x": 309.64,
     "y": 692.89,
     "text": "Limits and next discriminating tests"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 309.64,
     "y": 667.89,
     "text": "The evidence covers one small English dataset, short"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 309.64,
-    "y": 653.29,
+    "y": 655.29,
     "text": "sequences, few training seeds and one automatic"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 309.64,
-    "y": 638.69,
+    "y": 642.69,
     "text": "text-quality metric. It does not establish competitive"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 309.64,
-    "y": 624.09,
+    "y": 630.09,
     "text": "general language ability, a new state of the art, or full"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 309.64,
-    "y": 609.49,
-    "text": "reproduction of the original NCM result."
+    "y": 617.49,
+    "text": "reproduction of the original NCM result. The mixed-data"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 309.64,
-    "y": 584.89,
-    "text": "The next useful controls are a generator-budget"
+    "y": 604.89,
+    "text": "generator of v0.3 is weak."
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 309.64,
-    "y": 570.29,
-    "text": "sweep on the 38,400-step tokenizer, an independent"
+    "y": 582.29,
+    "text": "The next useful controls are a second seed of the bridge"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 309.64,
-    "y": 555.69,
-    "text": "tokenizer seed for the isolated restart effect, and"
+    "y": 569.69,
+    "text": "and official long runs, which would fix the 1.10×; a"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 309.64,
-    "y": 541.09,
-    "text": "longer tokenizer training with matched batch and"
+    "y": 557.09,
+    "text": "generator-budget sweep on the 38,400-step tokenizer; an"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 309.64,
-    "y": 526.49,
-    "text": "schedule choices. A decoder-inert level 0 is a possible"
+    "y": 544.49,
+    "text": "independent tokenizer seed for the isolated restart effect;"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 309.64,
-    "y": 511.89,
-    "text": "experiment, not a validated remedy."
+    "y": 531.89,
+    "text": "and a longer run on the mix. A decoder-inert level 0 is a"
   },
   {
-    "page": 9,
+    "page": 13,
+    "x": 309.64,
+    "y": 519.29,
+    "text": "possible experiment, not a validated remedy."
+  },
+  {
+    "page": 13,
     "x": 48,
-    "y": 470.69,
+    "y": 456.89,
     "text": "Prepared checkpoints and required pairings"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 55,
-    "y": 435.69,
+    "y": 421.89,
     "text": "Checkpoint"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 291,
-    "y": 435.69,
+    "y": 421.89,
     "text": "Result / pairing"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 55,
-    "y": 406.69,
+    "y": 392.89,
     "text": "R12 tokenizer, 38,400 steps, seed 42"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 291,
-    "y": 406.69,
+    "y": 392.89,
     "text": "91.46 with a 51,200-story generator; that generator is not in the"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 291,
-    "y": 394.69,
+    "y": 381.29,
     "text": "prepared model package."
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 55,
-    "y": 364.69,
+    "y": 351.69,
     "text": "R12 tokenizer, 2,400 steps, seed 42"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 291,
-    "y": 364.69,
+    "y": 351.69,
     "text": "Required by the packaged generator on our tokenizer."
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 55,
-    "y": 334.69,
+    "y": 322.09,
     "text": "Generator on R12, 409,600 stories, seed 42"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 291,
-    "y": 334.69,
+    "y": 322.09,
     "text": "42.76; pair only with the 2,400-step tokenizer."
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 55,
-    "y": 304.69,
+    "y": 292.49,
     "text": "Generator on official tokenizer, same budget"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 291,
-    "y": 304.69,
+    "y": 292.49,
     "text": "26.04; official tokenizer is an upstream dependency."
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 55,
-    "y": 274.69,
+    "y": 262.89,
     "text": "v0.2: six looped generators, same budget"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 291,
-    "y": 274.69,
+    "y": 262.89,
     "text": "16 from scratch, grown 12 → 16, grown 12 → 16 → 20; seeds 42"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 291,
-    "y": 262.69,
+    "y": 251.29,
     "text": "and 43; 23.81–25.20 (on Hugging Face since v0.2)."
   },
   {
-    "page": 9,
+    "page": 13,
+    "x": 55,
+    "y": 221.69,
+    "text": "v0.3: mixed-data tokenizer; three generators, 5.53M texts"
+  },
+  {
+    "page": 13,
+    "x": 291,
+    "y": 221.69,
+    "text": "20.59 and 184.54 need that tokenizer and its BPE; 18.66 the"
+  },
+  {
+    "page": 13,
+    "x": 291,
+    "y": 210.09,
+    "text": "official one (on Hugging Face since v0.3)."
+  },
+  {
+    "page": 13,
     "x": 48,
-    "y": 227.69,
+    "y": 175.49,
     "text": "Weights: huggingface.co/janlu89/ncm-12gb. Mean results in the figures must not be confused with individual"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 214.19,
+    "y": 162.69,
     "text": "checkpoint scores. Different tokenizer checkpoints learn different code spaces and are not interchangeable for a fixed"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 200.69,
+    "y": 149.89,
     "text": "generator."
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 174.19,
+    "y": 127.09,
     "text": "Measured resource use"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 149.19,
-    "text": "On an RTX 3080 Ti, a 51,200-story generator run takes roughly 10–12 minutes and peaks at 7.0 GiB allocated by"
+    "y": 102.09,
+    "text": "On an RTX 3080 Ti, a 51,200-story generator run takes roughly 10–12 minutes and peaks at 7.0 GiB allocated by PyTorch;"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 135.69,
-    "text": "PyTorch; 409,600 stories take 62–70 minutes. A 38,400-step tokenizer takes about 3 h 15 min. Host: Intel i5-6600K,"
+    "y": 89.69,
+    "text": "409,600 stories take 62–70 minutes. A 38,400-step tokenizer takes about 3 h 15 min. Host: Intel i5-6600K, PyTorch 2.14.1 /"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 122.19,
-    "text": "PyTorch 2.14.1 / CUDA 12.6; Windows 10 for v0.1 runs, Ubuntu for v0.2 runs (looped generators at 409,600 stories:"
+    "y": 77.29,
+    "text": "CUDA 12.6; Windows 10 for v0.1 runs, Ubuntu for v0.2 and v0.3 runs (looped generators at 409,600 stories: 74–84 min end"
   },
   {
-    "page": 9,
+    "page": 13,
     "x": 48,
-    "y": 108.69,
-    "text": "74–84 min end to end, 7.0–8.1 GiB). Local timings, not a total project-cost estimate."
+    "y": 64.89,
+    "text": "to end, 7.0–8.1 GiB; v0.3 timings: page 14). Local timings, not a total project-cost estimate."
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 48,
     "y": 815.89,
     "text": "NCM  /  COMPUTE-CONSTRAINED TRAINING"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 547.28,
     "y": 815.89,
-    "text": "REFERENCES & REPRODUCIBILITY"
+    "text": "REPRODUCIBILITY"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 48,
     "y": 29,
-    "text": "Gianluca Meola  ·  Research note v0.2  ·  November 2026"
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 547.28,
     "y": 29,
-    "text": "10 / 11"
+    "text": "14 / 17"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 48,
     "y": 767.89,
-    "text": "8 Reproducibility and references"
+    "text": "9 Reproducibility"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 48,
     "y": 726.89,
     "text": "The narrative is a guide to the evidence; configurations, logs and evaluation outputs remain the detailed record."
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 55,
     "y": 682.89,
     "text": "Repository artifact"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 281,
     "y": 682.89,
     "text": "Purpose"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 55,
     "y": 653.89,
     "text": "README.md / REPRODUCING.md"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 281,
     "y": 653.89,
     "text": "Research overview; environment, upstream assets and exact"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 281,
     "y": 642.89,
     "text": "training/evaluation commands."
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 55,
     "y": 613.89,
     "text": "EXPERIMENTS.md"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 281,
     "y": 613.89,
-    "text": "Chronological questions, decision rules, results and limitations for 22"
+    "text": "Chronological questions, decision rules, results and limitations for 27"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 281,
     "y": 602.89,
     "text": "experiments."
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 55,
     "y": 573.89,
     "text": "results/RUNS.md / results/runs_index.csv"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 281,
     "y": 573.89,
-    "text": "20 tokenizer runs, 92 evaluated generator runs, 5 interrupted or"
+    "text": "27 tokenizer runs, 108 evaluated generator runs, 5 interrupted or"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 281,
     "y": 562.89,
     "text": "cancelled runs."
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 55,
     "y": 533.89,
     "text": "results/runs/<run>/"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 281,
     "y": 533.89,
     "text": "Per-run configuration, logs, evaluation seeds and generated sample"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 281,
     "y": 522.89,
     "text": "text."
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 55,
     "y": 493.89,
+    "text": "results/evaluation/ · results/data_mix/ · data/mix/"
+  },
+  {
+    "page": 14,
+    "x": 281,
+    "y": 493.89,
+    "text": "v0.3: reference and additional measurements; statistics, logs and"
+  },
+  {
+    "page": 14,
+    "x": 281,
+    "y": 482.89,
+    "text": "scripts of the mixed dataset, with its BPE."
+  },
+  {
+    "page": 14,
+    "x": 55,
+    "y": 453.89,
     "text": "paper/build_paper.py / figure-data.json"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 281,
-    "y": 493.89,
+    "y": 453.89,
     "text": "Editable PDF source and exact run IDs behind the principal plots."
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 48,
-    "y": 459.89,
+    "y": 419.89,
     "text": "Training checkpoints support pause and resume. A deterministic short test matches uninterrupted training exactly; the"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 48,
-    "y": 447.69,
+    "y": 407.69,
     "text": "reported research runs use the faster non-deterministic mode. Interrupted run folders are retained. Building this document"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 48,
-    "y": 435.49,
+    "y": 395.49,
     "text": "does not rerun or overwrite model weights. Licences and upstream attribution: LICENSE and third_party/."
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 48,
-    "y": 417.29,
-    "text": "Primary references"
+    "y": 373.29,
+    "text": "Reproducing v0.3 on a 12 GB GPU"
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 392.29,
-    "text": "[1] Kumbong, H., et al. (2026). Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation. arXiv:2610.14162."
+    "page": 14,
+    "x": 55,
+    "y": 338.29,
+    "text": "Step (commands in REPRODUCING.md)"
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 381.39,
-    "text": "arxiv.org/abs/2610.14162"
+    "page": 14,
+    "x": 335,
+    "y": 338.29,
+    "text": "Measured on the study machine"
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 369.79,
-    "text": "[2] Hazy Research. NCM: architecture code, evaluation scripts and released checkpoint references. Upstream revision is pinned in"
+    "page": 14,
+    "x": 55,
+    "y": 309.29,
+    "text": "Download SimpleStories and Cosmopedia stories"
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 359.39,
-    "text": "third_party/README.md."
+    "page": 14,
+    "x": 335,
+    "y": 309.29,
+    "text": "13.6 GB (51 parquet files)"
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 348.49,
-    "text": "github.com/HazyResearch/ncm"
+    "page": 14,
+    "x": 55,
+    "y": 279.69,
+    "text": "Extract texts, train and verify the BPE, tokenise into pieces"
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 336.89,
-    "text": "[3] HazyResearch/ncm, pull request #27. Prior early-restart stopping proposal and related codebook changes."
+    "page": 14,
+    "x": 335,
+    "y": 279.69,
+    "text": "About 50 minutes of CPU, peak memory 1.9 GB; 16.5"
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 325.99,
-    "text": "github.com/HazyResearch/ncm/pull/27"
+    "page": 14,
+    "x": 335,
+    "y": 268.09,
+    "text": "GB of data"
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 314.39,
-    "text": "[4] HazyResearch/ncm, issue #16. Discussion of code restarts and reconstruction versus generation."
+    "page": 14,
+    "x": 55,
+    "y": 238.49,
+    "text": "Tokenizer, 480,000 steps × 256"
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 303.49,
-    "text": "github.com/HazyResearch/ncm/issues/16"
+    "page": 14,
+    "x": 335,
+    "y": 238.49,
+    "text": "39.3 hours, 5.5 GiB"
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 291.89,
-    "text": "[5] Eldan, R., and Li, Y. (2023). TinyStories: How Small Can Language Models Be and Still Speak Coherent English? arXiv:2305.07759. Licence"
+    "page": 14,
+    "x": 55,
+    "y": 208.89,
+    "text": "Three generators, 43,200 steps × 128, and their evaluation"
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 281.49,
-    "text": "CDLA-Sharing-1.0; used through the NCM authors’ pre-tokenised release."
+    "page": 14,
+    "x": 335,
+    "y": 208.89,
+    "text": "13.9 to 15.4 hours each, 7.0 GiB; about a minute per"
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 270.59,
-    "text": "huggingface.co/datasets/roneneldan/TinyStories"
+    "page": 14,
+    "x": 335,
+    "y": 197.29,
+    "text": "evaluation"
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 258.99,
-    "text": "[6] Gong, L., et al. (2019). Efficient Training of BERT by Progressively Stacking. ICML 2019, PMLR 97."
+    "page": 14,
+    "x": 55,
+    "y": 167.69,
+    "text": "Real-text references, tokenizer floor, sample statistics, log check"
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 248.09,
-    "text": "proceedings.mlr.press/v97/gong19a.html"
+    "page": 14,
+    "x": 335,
+    "y": 167.69,
+    "text": "About 10 minutes in all"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 48,
-    "y": 236.49,
-    "text": "[7] Du, W., et al. (2024). Stacking Your Transformers: A Closer Look at Model Growth for Efficient LLM Pre-Training. NeurIPS 2024."
+    "y": 133.09,
+    "text": "About 50 GB of free disk and 85 hours of GPU. Re-training the BPE on the same texts gave byte-identical files; the files"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 48,
-    "y": 225.59,
-    "text": "arxiv.org/abs/2405.15319"
+    "y": 120.89,
+    "text": "used are in data/mix/base/. The tokenisation reads the largest parquet file one row group at a time: with pyarrow’s"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 48,
-    "y": 213.99,
-    "text": "[8] Dehghani, M., et al. (2019). Universal Transformers. ICLR 2019."
+    "y": 108.69,
+    "text": "iter_batches the system killed the process twice for lack of memory. Evaluating the three exported generators again from a"
   },
   {
-    "page": 10,
+    "page": 14,
     "x": 48,
-    "y": 203.09,
-    "text": "arxiv.org/abs/1807.03819"
+    "y": 96.49,
+    "text": "clean copy of the repository gave the same Gen. PPL values. A STOP file pauses a run; the same command resumes it."
   },
   {
-    "page": 10,
-    "x": 48,
-    "y": 191.49,
-    "text": "[9] Fishman, M., Sun, S., Acharya, S., Ladhak, F., Chmiel, B., Akle Serano, S., Banner, R., Ginsburg, B., Puvvada, K. C. (2026). Dory1.0-4B: A"
-  },
-  {
-    "page": 10,
-    "x": 48,
-    "y": 181.09,
-    "text": "Looped Normalized-GPT. arXiv:2611.03998."
-  },
-  {
-    "page": 10,
-    "x": 48,
-    "y": 170.19,
-    "text": "arxiv.org/abs/2611.03998"
-  },
-  {
-    "page": 10,
-    "x": 48,
-    "y": 158.59,
-    "text": "[10] Chen, Z., Vegesna, A., Dahal, S., Wilson, A. G. (2026). How Model Growth, Recursion, and Boundary Operators Influence Scaling"
-  },
-  {
-    "page": 10,
-    "x": 48,
-    "y": 148.19,
-    "text": "Exponents. arXiv:2609.19107."
-  },
-  {
-    "page": 10,
-    "x": 48,
-    "y": 137.29,
-    "text": "arxiv.org/abs/2609.19107"
-  },
-  {
-    "page": 10,
-    "x": 48,
-    "y": 125.69,
-    "text": "[11] Liang, C., et al. (2026). UpLoop: Training Looped Transformers via Upcycling at No Extra Pretraining Compute. arXiv:2610.41720."
-  },
-  {
-    "page": 10,
-    "x": 48,
-    "y": 114.79,
-    "text": "arxiv.org/abs/2610.41720"
-  },
-  {
-    "page": 10,
-    "x": 48,
-    "y": 103.19,
-    "text": "[12] Lee, S., et al. (2026). Looped Diffusion Language Models. arXiv:2605.26106."
-  },
-  {
-    "page": 10,
-    "x": 48,
-    "y": 92.29,
-    "text": "arxiv.org/abs/2605.26106"
-  },
-  {
-    "page": 10,
-    "x": 48,
-    "y": 78.69,
-    "text": "Gianluca Meola · Independent research note v0.2, 23 Nov 2026 (v0.1: 20 Nov 2026 UTC) · github.com/janlu89/ncm-12gb"
-  },
-  {
-    "page": 10,
-    "x": 48,
-    "y": 63.29,
-    "text": "Contact: gianluca.meola89@gmail.com"
-  },
-  {
-    "page": 11,
+    "page": 15,
     "x": 48,
     "y": 815.89,
     "text": "NCM  /  COMPUTE-CONSTRAINED TRAINING"
   },
   {
-    "page": 11,
+    "page": 15,
+    "x": 547.28,
+    "y": 815.89,
+    "text": "REFERENCES"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 29,
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
+  },
+  {
+    "page": 15,
+    "x": 547.28,
+    "y": 29,
+    "text": "15 / 17"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 767.89,
+    "text": "References"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 726.89,
+    "text": "[1] Kumbong, H., et al. (2026). Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation. arXiv:2610.14162."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 715.19,
+    "text": "arxiv.org/abs/2610.14162"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 701.19,
+    "text": "[2] Hazy Research. NCM: architecture code, evaluation scripts and released checkpoint references. Upstream revision is pinned in"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 689.99,
+    "text": "third_party/README.md."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 678.29,
+    "text": "github.com/HazyResearch/ncm"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 664.29,
+    "text": "[3] HazyResearch/ncm, pull request #27. Prior early-restart stopping proposal and related codebook changes."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 652.59,
+    "text": "github.com/HazyResearch/ncm/pull/27"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 638.59,
+    "text": "[4] HazyResearch/ncm, issue #16. Discussion of code restarts and reconstruction versus generation."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 626.89,
+    "text": "github.com/HazyResearch/ncm/issues/16"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 612.89,
+    "text": "[5] Eldan, R., and Li, Y. (2023). TinyStories: How Small Can Language Models Be and Still Speak Coherent English? arXiv:2305.07759."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 601.69,
+    "text": "Licence CDLA-Sharing-1.0; used through the NCM authors’ pre-tokenised release."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 589.99,
+    "text": "huggingface.co/datasets/roneneldan/TinyStories"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 575.99,
+    "text": "[6] Gong, L., et al. (2019). Efficient Training of BERT by Progressively Stacking. ICML 2019, PMLR 97."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 564.29,
+    "text": "proceedings.mlr.press/v97/gong19a.html"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 550.29,
+    "text": "[7] Du, W., et al. (2024). Stacking Your Transformers: A Closer Look at Model Growth for Efficient LLM Pre-Training. NeurIPS 2024."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 538.59,
+    "text": "arxiv.org/abs/2405.15319"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 524.59,
+    "text": "[8] Dehghani, M., et al. (2019). Universal Transformers. ICLR 2019."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 512.89,
+    "text": "arxiv.org/abs/1807.03819"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 498.89,
+    "text": "[9] Fishman, M., Sun, S., Acharya, S., Ladhak, F., Chmiel, B., Akle Serano, S., Banner, R., Ginsburg, B., Puvvada, K. C. (2026). Dory1.0-4B:"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 487.69,
+    "text": "A Looped Normalized-GPT. arXiv:2611.03998."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 475.99,
+    "text": "arxiv.org/abs/2611.03998"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 461.99,
+    "text": "[10] Chen, Z., Vegesna, A., Dahal, S., Wilson, A. G. (2026). How Model Growth, Recursion, and Boundary Operators Influence Scaling"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 450.79,
+    "text": "Exponents. arXiv:2609.19107."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 439.09,
+    "text": "arxiv.org/abs/2609.19107"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 425.09,
+    "text": "[11] Liang, C., et al. (2026). UpLoop: Training Looped Transformers via Upcycling at No Extra Pretraining Compute. arXiv:2610.41720."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 413.39,
+    "text": "arxiv.org/abs/2610.41720"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 399.39,
+    "text": "[12] Lee, S., et al. (2026). Looped Diffusion Language Models. arXiv:2605.26106."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 387.69,
+    "text": "arxiv.org/abs/2605.26106"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 373.69,
+    "text": "[13] Finke, L., et al. (2025). Parameterized Synthetic Text Generation with SimpleStories. arXiv:2504.09184. Dataset licence MIT."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 361.99,
+    "text": "huggingface.co/datasets/SimpleStories/SimpleStories"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 347.99,
+    "text": "[14] Ben Allal, L., Lozhkov, A., Penedo, G., Wolf, T., and von Werra, L. (2024). Cosmopedia. Synthetic dataset; subset “stories” used"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 336.79,
+    "text": "here. Licence Apache-2.0."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 325.09,
+    "text": "huggingface.co/datasets/HuggingFaceTB/cosmopedia"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 311.09,
+    "text": "[15] Takizawa, R. (2026). ja-ncm: a Japanese Next-Concept foundation model; training code with code corruption in tokenizer"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 299.89,
+    "text": "training. First announced at github.com/ronantakizawa/ja-ncm, an address that returned 404 on 30 Nov 2026."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 288.19,
+    "text": "github.com/ronantak/ja-ncm"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 270.19,
+    "text": "Upstream on 30 November 2026: the authors’ training code is not released (issue #10 open); their checkpoint repository is at the"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 258.79,
+    "text": "release of 23 November 2026, not evaluated here. All results use the October 2026 release (revision d342ce8a)."
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 237.39,
+    "text": "Gianluca Meola · Independent research note v0.3, 2 Dec 2026 (v0.2: 23 Nov 2026; v0.1: 20 Nov 2026 UTC) ·"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 225.99,
+    "text": "github.com/janlu89/ncm-12gb"
+  },
+  {
+    "page": 15,
+    "x": 48,
+    "y": 210.59,
+    "text": "Contact: gianluca.meola89@gmail.com"
+  },
+  {
+    "page": 16,
+    "x": 48,
+    "y": 815.89,
+    "text": "NCM  /  COMPUTE-CONSTRAINED TRAINING"
+  },
+  {
+    "page": 16,
     "x": 547.28,
     "y": 815.89,
     "text": "VERSION HISTORY"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 48,
     "y": 29,
-    "text": "Gianluca Meola  ·  Research note v0.2  ·  November 2026"
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 547.28,
     "y": 29,
-    "text": "11 / 11"
+    "text": "16 / 17"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 48,
     "y": 767.89,
-    "text": "9 Version history"
+    "text": "10 Version history"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 48,
     "y": 726.89,
     "text": "This note is updated as new experiments finish. Each version keeps earlier results unless a correction is listed."
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 55,
     "y": 682.89,
     "text": "Version"
   },
   {
-    "page": 11,
-    "x": 97,
+    "page": 16,
+    "x": 93,
     "y": 682.89,
     "text": "Date"
   },
   {
-    "page": 11,
-    "x": 161,
+    "page": 16,
+    "x": 151,
     "y": 682.89,
     "text": "What’s new"
   },
   {
-    "page": 11,
-    "x": 327,
+    "page": 16,
+    "x": 351,
     "y": 682.89,
     "text": "Conclusions"
   },
   {
-    "page": 11,
-    "x": 327,
+    "page": 16,
+    "x": 351,
     "y": 671.89,
     "text": "changed?"
   },
   {
-    "page": 11,
-    "x": 411,
+    "page": 16,
+    "x": 447,
     "y": 682.89,
     "text": "DOI"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 55,
     "y": 642.89,
+    "text": "v0.3"
+  },
+  {
+    "page": 16,
+    "x": 93,
+    "y": 642.89,
+    "text": "2 Dec 2026"
+  },
+  {
+    "page": 16,
+    "x": 151,
+    "y": 642.89,
+    "text": "Mixed dataset and its BPE; our tokenizer at the"
+  },
+  {
+    "page": 16,
+    "x": 151,
+    "y": 631.89,
+    "text": "paper’s exposure; three generators at 5.53M texts"
+  },
+  {
+    "page": 16,
+    "x": 151,
+    "y": 620.89,
+    "text": "(section 6); short tests did not predict the long"
+  },
+  {
+    "page": 16,
+    "x": 151,
+    "y": 609.89,
+    "text": "result on the mix"
+  },
+  {
+    "page": 16,
+    "x": 351,
+    "y": 642.89,
+    "text": "No; the 1.39× gap is"
+  },
+  {
+    "page": 16,
+    "x": 351,
+    "y": 631.89,
+    "text": "qualified: 1.10× in the"
+  },
+  {
+    "page": 16,
+    "x": 351,
+    "y": 620.89,
+    "text": "long runs, reduced,"
+  },
+  {
+    "page": 16,
+    "x": 351,
+    "y": 609.89,
+    "text": "not shown closed"
+  },
+  {
+    "page": 16,
+    "x": 447,
+    "y": 642.89,
+    "text": "Assigned on release; all"
+  },
+  {
+    "page": 16,
+    "x": 447,
+    "y": 631.89,
+    "text": "versions"
+  },
+  {
+    "page": 16,
+    "x": 447,
+    "y": 620.89,
+    "text": "10.5281/zenodo.24408540"
+  },
+  {
+    "page": 16,
+    "x": 55,
+    "y": 580.89,
     "text": "v0.2"
   },
   {
-    "page": 11,
-    "x": 97,
-    "y": 642.89,
-    "text": "23 Nov 2026"
+    "page": 16,
+    "x": 93,
+    "y": 580.89,
+    "text": "23 Nov"
   },
   {
-    "page": 11,
-    "x": 161,
-    "y": 642.89,
-    "text": "Looped generator grown in depth"
+    "page": 16,
+    "x": 93,
+    "y": 569.89,
+    "text": "2026"
   },
   {
-    "page": 11,
-    "x": 161,
-    "y": 631.29,
-    "text": "(section 5); two negative tokenizer tests;"
+    "page": 16,
+    "x": 151,
+    "y": 580.89,
+    "text": "Looped generator grown in depth (section 5); two"
   },
   {
-    "page": 11,
-    "x": 161,
-    "y": 619.69,
-    "text": "WSD and descent-branch tooling, not"
+    "page": 16,
+    "x": 151,
+    "y": 569.89,
+    "text": "negative tokenizer tests; WSD and descent-branch"
   },
   {
-    "page": 11,
-    "x": 161,
-    "y": 608.09,
-    "text": "yet used; upstream checkpoint revision"
+    "page": 16,
+    "x": 151,
+    "y": 558.89,
+    "text": "tooling, not yet used; upstream checkpoint"
   },
   {
-    "page": 11,
-    "x": 161,
-    "y": 596.49,
-    "text": "pinned"
+    "page": 16,
+    "x": 151,
+    "y": 547.89,
+    "text": "revision pinned"
   },
   {
-    "page": 11,
-    "x": 327,
-    "y": 642.89,
+    "page": 16,
+    "x": 351,
+    "y": 580.89,
     "text": "No; one finding"
   },
   {
-    "page": 11,
-    "x": 327,
-    "y": 631.29,
+    "page": 16,
+    "x": 351,
+    "y": 569.89,
     "text": "added"
   },
   {
-    "page": 11,
-    "x": 411,
-    "y": 642.89,
+    "page": 16,
+    "x": 447,
+    "y": 580.89,
     "text": "10.5281/zenodo.24478988"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 55,
-    "y": 566.89,
+    "y": 518.89,
     "text": "v0.1"
   },
   {
-    "page": 11,
-    "x": 97,
-    "y": 566.89,
-    "text": "20 Nov 2026"
+    "page": 16,
+    "x": 93,
+    "y": 518.89,
+    "text": "20 Nov"
   },
   {
-    "page": 11,
-    "x": 97,
-    "y": 555.29,
-    "text": "(UTC);"
+    "page": 16,
+    "x": 93,
+    "y": 507.89,
+    "text": "2026 (UTC);"
   },
   {
-    "page": 11,
-    "x": 97,
-    "y": 543.69,
+    "page": 16,
+    "x": 93,
+    "y": 496.89,
     "text": "Zenodo 21"
   },
   {
-    "page": 11,
-    "x": 97,
-    "y": 532.09,
+    "page": 16,
+    "x": 93,
+    "y": 485.89,
     "text": "Nov"
   },
   {
-    "page": 11,
-    "x": 161,
-    "y": 566.89,
-    "text": "Initial release: data-initialised"
+    "page": 16,
+    "x": 151,
+    "y": 518.89,
+    "text": "Initial release: data-initialised codebooks,"
   },
   {
-    "page": 11,
-    "x": 161,
-    "y": 555.29,
-    "text": "codebooks, short-budget recipe,"
+    "page": 16,
+    "x": 151,
+    "y": 507.89,
+    "text": "short-budget recipe, remaining 1.39× tokenizer"
   },
   {
-    "page": 11,
-    "x": 161,
-    "y": 543.69,
-    "text": "remaining 1.39× tokenizer gap"
+    "page": 16,
+    "x": 151,
+    "y": 496.89,
+    "text": "gap"
   },
   {
-    "page": 11,
-    "x": 327,
-    "y": 566.89,
+    "page": 16,
+    "x": 351,
+    "y": 518.89,
     "text": "—"
   },
   {
-    "page": 11,
-    "x": 411,
-    "y": 566.89,
+    "page": 16,
+    "x": 447,
+    "y": 518.89,
     "text": "10.5281/zenodo.24408541"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 48,
-    "y": 497.49,
+    "y": 451.89,
     "text": "Best generator so far: this study, 409,600 stories, official tokenizer"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 55,
-    "y": 462.49,
+    "y": 416.89,
     "text": "#"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 85,
-    "y": 462.49,
+    "y": 416.89,
     "text": "Gen. PPL"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 155,
-    "y": 462.49,
+    "y": 416.89,
     "text": "Change"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 464.28,
-    "y": 462.49,
+    "y": 416.89,
     "text": "Date"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 55,
-    "y": 433.49,
+    "y": 387.89,
     "text": "1"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 85,
-    "y": 433.49,
+    "y": 387.89,
     "text": "25.88"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 155,
-    "y": 433.49,
+    "y": 387.89,
     "text": "12-layer standard generator (v0.1)"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 464.28,
-    "y": 433.49,
+    "y": 387.89,
     "text": "20 Nov 2026"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 55,
-    "y": 403.89,
+    "y": 358.89,
     "text": "2"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 85,
-    "y": 403.89,
+    "y": 358.89,
     "text": "25.10"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 155,
-    "y": 403.89,
+    "y": 358.89,
     "text": "Looped, 16 applied layers, from scratch (more compute than #1)"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 464.28,
-    "y": 403.89,
+    "y": 358.89,
     "text": "23 Nov 2026"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 55,
-    "y": 374.29,
+    "y": 329.89,
     "text": "3"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 85,
-    "y": 374.29,
+    "y": 329.89,
     "text": "24.52"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 155,
-    "y": 374.29,
+    "y": 329.89,
     "text": "Grown 12 → 16 at step 1,600 (12.5% fewer applied layers than #2)"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 464.28,
-    "y": 374.29,
+    "y": 329.89,
     "text": "23 Nov 2026"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 55,
-    "y": 344.69,
+    "y": 300.89,
     "text": "4"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 85,
-    "y": 344.69,
+    "y": 300.89,
     "text": "24.17"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 155,
-    "y": 344.69,
+    "y": 300.89,
     "text": "Grown 12 → 16 → 20 at steps 1,067, 2,133, ending at 20 layers (same average"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 155,
-    "y": 333.09,
+    "y": 289.89,
     "text": "applied layers as #2)"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 464.28,
-    "y": 344.69,
+    "y": 300.89,
     "text": "23 Nov 2026"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 48,
-    "y": 298.49,
+    "y": 255.89,
     "text": "Means of two training seeds. Consecutive records differ by less than the 4.7% threshold; #3 and #4 against #1 (−5.3% and −6.6%)"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 48,
-    "y": 286.79,
+    "y": 244.19,
     "text": "exceed it, both with more compute (14 and 16 applied layers on average against 12). Short-budget records of this study, not the"
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 48,
-    "y": 275.09,
+    "y": 232.49,
     "text": "authors’ full-budget model (15.41 in the paper; its October 2026 release scores 16.58 here)."
   },
   {
-    "page": 11,
+    "page": 16,
     "x": 48,
-    "y": 253.39,
-    "text": "Changes in v0.2"
+    "y": 210.79,
+    "text": "Longer budget, new in v0.3: 5,529,600 texts, 12-layer generator, one seed per run"
   },
   {
-    "page": 11,
+    "page": 16,
+    "x": 55,
+    "y": 175.79,
+    "text": "Gen. PPL"
+  },
+  {
+    "page": 16,
+    "x": 125,
+    "y": 175.79,
+    "text": "Generator and tokenizer"
+  },
+  {
+    "page": 16,
+    "x": 464.28,
+    "y": 175.79,
+    "text": "Date"
+  },
+  {
+    "page": 16,
+    "x": 55,
+    "y": 146.79,
+    "text": "18.66"
+  },
+  {
+    "page": 16,
+    "x": 125,
+    "y": 146.79,
+    "text": "Official tokenizer, TinyStories (−27.9% against #1; 12.5% above the authors’ full model)"
+  },
+  {
+    "page": 16,
+    "x": 464.28,
+    "y": 146.79,
+    "text": "30 Nov 2026"
+  },
+  {
+    "page": 16,
+    "x": 55,
+    "y": 117.79,
+    "text": "20.59"
+  },
+  {
+    "page": 16,
+    "x": 125,
+    "y": 117.79,
+    "text": "Tokenizer trained here on mixed data; generator on the TinyStories openings of the mix"
+  },
+  {
+    "page": 16,
+    "x": 125,
+    "y": 106.79,
+    "text": "(42.00 at 409,600 stories in v0.1)"
+  },
+  {
+    "page": 16,
+    "x": 464.28,
+    "y": 117.79,
+    "text": "29 Nov 2026"
+  },
+  {
+    "page": 16,
     "x": 48,
-    "y": 228.39,
+    "y": 72.79,
+    "text": "A separate budget: no looped or grown generator was trained at it; these rows do not extend the ranking above."
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 815.89,
+    "text": "NCM  /  COMPUTE-CONSTRAINED TRAINING"
+  },
+  {
+    "page": 17,
+    "x": 547.28,
+    "y": 815.89,
+    "text": "VERSION HISTORY"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 29,
+    "text": "Gianluca Meola  ·  Research note v0.3  ·  December 2026"
+  },
+  {
+    "page": 17,
+    "x": 547.28,
+    "y": 29,
+    "text": "17 / 17"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 767.89,
+    "text": "10 Changes in each version"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 726.89,
+    "text": "What was added, what failed and what was corrected. The full list is CHANGELOG.md in the repository."
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 692.89,
+    "text": "Changes in v0.3 · 2 December 2026"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 667.89,
+    "text": "• Added: section 6 and Figure 6; experiments 23–27 in EXPERIMENTS.md; 23 run folders (7 tokenizers, 16 generators);"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 654.89,
+    "text": "scripts that build the mixed dataset and its BPE; a complete, ordered recipe for a 12 GB GPU in REPRODUCING.md."
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 637.89,
+    "text": "• Finding: with a tokenizer trained at the paper’s exposure on mixed data and generators of 5.53M texts, the ratio to the"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 624.89,
+    "text": "official tokenizer is 1.10× (20.59 / 18.66): reduced, not shown closed. One seed per run; tokenizer data, BPE and exposure"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 611.89,
+    "text": "change together."
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 594.89,
+    "text": "• Negative: the generator trained on the mix (184.54; 9.85 times real mixed text; entropy guard not met). Short tests on the"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 581.89,
+    "text": "mix did not predict the long result; code corruption, 16 levels and balanced sources remain unconfirmed in either direction."
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 568.89,
+    "text": "The paper’s real-text value (9.67) is not reproduced (8.57)."
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 551.89,
+    "text": "• Disclosed deviations: the reading of the real-text check was changed after its value was known, about eight minutes into"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 538.89,
+    "text": "the first long run and before any long-run result; a rule that would have dropped the longer-trained tokenizer was not"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 525.89,
+    "text": "followed."
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 508.89,
+    "text": "• Execution: all four long runs were paused or interrupted and resumed from checkpoints (page 11); a check of the logs"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 495.89,
+    "text": "finds no missing step."
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 478.89,
+    "text": "• Tooling: selection of training pieces by source, code corruption in tokenizer training (off by default), an optional cap on"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 465.89,
+    "text": "GPU memory (off by default), a guard against a second start of a running training, automatic restart after a crash in the"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 452.89,
+    "text": "cycle runner, scripts for real-text Gen. PPL, tokenizer floor, sample statistics and log checks."
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 435.89,
+    "text": "• Upstream on 30 Nov 2026: training code not released; no reply on issue #30 of the upstream repository; no official"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 422.89,
+    "text": "checkpoint newer than 23 Nov 2026."
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 405.89,
+    "text": "• Unchanged: all v0.1 and v0.2 results and conclusions; no earlier number corrected. The 1.39× of v0.1 stands for the"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 392.89,
+    "text": "tokenizer and budget it was measured on."
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 369.89,
+    "text": "Changes in v0.2 · 23 November 2026"
+  },
+  {
+    "page": 17,
+    "x": 48,
+    "y": 344.89,
     "text": "• Added: section 5 and Figure 5 (looped generator grown in depth); experiments 17–22 in EXPERIMENTS.md; 17 run"
   },
   {
-    "page": 11,
+    "page": 17,
     "x": 48,
-    "y": 215.39,
+    "y": 331.89,
     "text": "folders."
   },
   {
-    "page": 11,
+    "page": 17,
     "x": 48,
-    "y": 198.39,
+    "y": 314.89,
     "text": "• Negative: relative dead-code restart threshold (114.90 vs 106.54) and codebook EMA decay 0.9968 (157.80); one seed"
   },
   {
-    "page": 11,
+    "page": 17,
     "x": 48,
-    "y": 185.39,
+    "y": 301.89,
     "text": "each."
   },
   {
-    "page": 11,
+    "page": 17,
     "x": 48,
-    "y": 168.39,
+    "y": 284.89,
     "text": "• Tooling, not yet used in a reported run: warmup-stable-decay schedule, run extension, descent branch, checkpoint"
   },
   {
-    "page": 11,
+    "page": 17,
     "x": 48,
-    "y": 155.39,
+    "y": 271.89,
     "text": "evaluation; Linux launcher."
   },
   {
-    "page": 11,
+    "page": 17,
     "x": 48,
-    "y": 138.39,
+    "y": 254.89,
     "text": "• Upstream: “official” means the authors’ October 2026 release (revision d342ce8a), replaced on 23 Nov 2026; the new"
   },
   {
-    "page": 11,
+    "page": 17,
     "x": 48,
-    "y": 125.39,
+    "y": 241.89,
     "text": "release was not evaluated."
   },
   {
-    "page": 11,
+    "page": 17,
     "x": 48,
-    "y": 108.39,
+    "y": 224.89,
     "text": "• Code fix: evaluation of the official generator (--official) broke while v0.2 was prepared and was fixed before release; no"
   },
   {
-    "page": 11,
+    "page": 17,
     "x": 48,
-    "y": 95.39,
+    "y": 211.89,
     "text": "published number affected."
   },
   {
-    "page": 11,
+    "page": 17,
     "x": 48,
-    "y": 78.39,
-    "text": "• Unchanged: all v0.1 results and conclusions; no v0.1 number corrected. Full list: CHANGELOG.md in the repository."
+    "y": 194.89,
+    "text": "• Unchanged: all v0.1 results and conclusions; no v0.1 number corrected."
   }
 ]

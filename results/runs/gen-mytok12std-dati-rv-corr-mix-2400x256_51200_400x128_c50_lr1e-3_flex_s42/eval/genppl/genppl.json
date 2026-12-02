@@ -1,0 +1,45 @@
+{
+  "genppl_mean": 660.16,
+  "genppl_std": 34.97,
+  "entropy_mean": 3.8605,
+  "per_seed": [
+    {
+      "seed": 42,
+      "genppl": 633.34,
+      "entropy": 3.854
+    },
+    {
+      "seed": 0,
+      "genppl": 642.89,
+      "entropy": 3.8431
+    },
+    {
+      "seed": 1,
+      "genppl": 718.65,
+      "entropy": 3.8671
+    },
+    {
+      "seed": 2,
+      "genppl": 639.72,
+      "entropy": 3.8599
+    },
+    {
+      "seed": 3,
+      "genppl": 666.2,
+      "entropy": 3.8784
+    }
+  ],
+  "n_samples": 1280,
+  "samples_per_seed": 256,
+  "ref_model": "./evaluation/ref_models/gpt2-large",
+  "checkpoint_dir": "./runs/gen-mytok12std-dati-rv-corr-mix-2400x256_51200_400x128_c50_lr1e-3_flex_s42/export",
+  "secondi_generazione": 21.0,
+  "secondi_totali": 45.2,
+  "comando": [
+    "~/venv/ncm/bin/python",
+    "./evaluation/gen_ppl_run.py",
+    "--run",
+    "gen-mytok12std-dati-rv-corr-mix-2400x256_51200_400x128_c50_lr1e-3_flex_s42"
+  ],
+  "data": "2026-11-24 18:38:30"
+}

@@ -77,9 +77,10 @@ env = {**os.environ, "NCM_ROOT": NCM, "HF_HUB_OFFLINE": "1", "TRANSFORMERS_OFFLI
        "TOKENIZERS_PARALLELISM": "false", "PYTHONIOENCODING": "utf-8"}
 py = sys.executable
 shard = os.path.join(out, "shard_0.pkl")
-cmd_gen = [py, os.path.join(NCM, "scripts", "eval_shard.py"), "--config", cfg_path, "--checkpoint-dir", ck_dir,
+LIM = os.path.join(ROOT, "evaluation", "con_limite.py")   # applica il limite di memoria GPU di questo PC, se impostato
+cmd_gen = [py, LIM, os.path.join(NCM, "scripts", "eval_shard.py"), "--config", cfg_path, "--checkpoint-dir", ck_dir,
            "--shard", "0", "--nshards", "1", "--n", str(a.n), "--bs", str(a.bs), "--out", shard]
-cmd_merge = [py, os.path.join(NCM, "scripts", "eval_merge.py"), "--config", cfg_path,
+cmd_merge = [py, LIM, os.path.join(NCM, "scripts", "eval_merge.py"), "--config", cfg_path,
              "--glob", os.path.join(out, "shard_*.pkl")]
 
 t0 = time.time()

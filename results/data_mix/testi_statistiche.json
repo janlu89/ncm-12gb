@@ -1,0 +1,55 @@
+{
+  "tinystories_train": {
+    "storie": 2717494,
+    "vuoti": 205,
+    "duplicati": 1,
+    "caratteri": 2184987342,
+    "caratteri_medi": 804.0
+  },
+  "tinystories_valid": {
+    "storie": 27630,
+    "vuoti": 1,
+    "duplicati": 0,
+    "caratteri": 22067904,
+    "caratteri_medi": 798.7
+  },
+  "simplestories_train": {
+    "storie": 2115671,
+    "vuoti": 0,
+    "duplicati": 25,
+    "caratteri": 2616776672,
+    "caratteri_medi": 1236.9
+  },
+  "simplestories_valid": {
+    "storie": 21371,
+    "vuoti": 0,
+    "duplicati": 0,
+    "caratteri": 26430797,
+    "caratteri_medi": 1236.8
+  },
+  "cosmopedia_train": {
+    "storie": 4954049,
+    "vuoti": 0,
+    "duplicati": 0,
+    "caratteri": 13460902041,
+    "caratteri_medi": 2717.2
+  },
+  "cosmopedia_valid": {
+    "storie": 38915,
+    "vuoti": 0,
+    "duplicati": 0,
+    "caratteri": 105681539,
+    "caratteri_medi": 2715.7
+  },
+  "cosmopedia_formati": {
+    "story_children": 1286131,
+    "story_reddit": 1276793,
+    "story_life_lessons": 1290733,
+    "story_forums": 565980,
+    "story_morality": 573327
+  },
+  "cosmopedia_pubblico": {
+    "young_children": 1286131,
+    "general": 3706833
+  }
+}

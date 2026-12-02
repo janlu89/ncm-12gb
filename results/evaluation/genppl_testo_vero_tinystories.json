@@ -1,0 +1,34 @@
+{
+  "dati": "data/raw/tinystories",
+  "bpe": "artifacts/tinystories",
+  "ref_model": "./evaluation/ref_models/gpt2-large",
+  "risultati": {
+    "tutto, pezzi a caso": {
+      "genppl": 8.57,
+      "std": 0.05,
+      "entropia": 3.9548,
+      "per_gruppo": [
+        8.55,
+        8.53,
+        8.52,
+        8.61,
+        8.65
+      ],
+      "pezzi": 1280
+    },
+    "tutto, inizi di storia": {
+      "genppl": 8.57,
+      "std": 0.05,
+      "entropia": 3.9548,
+      "per_gruppo": [
+        8.55,
+        8.53,
+        8.52,
+        8.61,
+        8.65
+      ],
+      "pezzi": 1280
+    }
+  },
+  "data": "2026-11-27 14:35:14"
+}

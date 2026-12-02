@@ -207,8 +207,16 @@ def main():
             set_state(spec, f"training {r['id']} ({name})")
             from common.rundirs import run_dir as prepara_run_dir
             prepara_run_dir(name)
-            with open(os.path.join(d, "console.log"), "a", encoding="utf-8") as log:
-                p = subprocess.run(cmd, cwd=ROOT, env=env, stdout=log, stderr=subprocess.STDOUT)
+            # Ripresa automatica (2026-11-28): se il training muore per un segnale (crash, es. segfault nel driver),
+            # riparte dall'ultimo checkpoint fino a 5 volte. Pause volute (file STOP) ed errori normali non si ripetono.
+            for tentativo in range(6):
+                with open(os.path.join(d, "console.log"), "a", encoding="utf-8") as log:
+                    p = subprocess.run(cmd, cwd=ROOT, env=env, stdout=log, stderr=subprocess.STDOUT)
+                if p.returncode >= 0 or last_event(name) == "done" or tentativo == 5:
+                    break
+                print(f"[ciclo] {time.strftime('%H:%M')} {r['id']} terminato dal segnale {-p.returncode}: "
+                      f"ripresa automatica {tentativo + 1}/5 tra 30 s", flush=True)
+                time.sleep(30)
             if last_event(name) != "done":
                 set_state(spec, f"fermato: {r['id']} non completato (codice {p.returncode}, evento {last_event(name)})")
                 break

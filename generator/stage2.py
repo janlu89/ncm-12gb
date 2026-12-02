@@ -217,6 +217,9 @@ def build(config, dev="cuda"):
         tot = torch.zeros(len(seg), dtype=torch.float64)
         ok = torch.zeros(len(seg), dtype=torch.float64)
         bs = int(config.eval.batch)
+        from common import gpu as _gpu
+        if _gpu.eval_batch_max():           # solo memoria: la loss di validazione non dipende dal batch
+            bs = min(bs, _gpu.eval_batch_max())
         for i in range(0, len(valid_idx), bs):
             idx = valid_idx[i:i + bs]
             with torch.autocast("cuda", enabled=False):
@@ -245,7 +248,8 @@ def build(config, dev="cuda"):
         model.eval()
         torch.cuda.empty_cache()  # libera la memoria lasciata dal training
         # Unigramma del livello 0 contato su sequenze di train (seed diverso da quello del training).
-        ds = TrainStories(P(config.data.dir), int(config.data.length), seed=int(config.data.seed) + 999)
+        from common.data import dati_train
+        ds = dati_train(config, seed_extra=999)   # stessa selezione dei dati del training
         counts = torch.zeros(vq.vqvae_vocab_sizes[0], dtype=torch.float64, device=dev)
         n_seq, done = int(config.export.level0_sequences), 0
         while done < n_seq:

@@ -1,0 +1,41 @@
+{
+  "tinystories": {
+    "storie": 2717494,
+    "pezzi": 5599532,
+    "token": 557744527,
+    "token_nei_pezzi": 555235219,
+    "token_medi": 205.2,
+    "pezzi_per_storia": 2.06
+  },
+  "simplestories": {
+    "storie": 2115671,
+    "pezzi": 5705214,
+    "token": 620051460,
+    "token_nei_pezzi": 617648318,
+    "token_medi": 293.1,
+    "pezzi_per_storia": 2.7
+  },
+  "cosmopedia": {
+    "storie": 4954049,
+    "pezzi": 25366898,
+    "token": 3006324443,
+    "token_nei_pezzi": 3001676523,
+    "token_medi": 606.8,
+    "pezzi_per_storia": 5.12
+  },
+  "tinystories_valid": {
+    "storie": 27630,
+    "token": 5631716
+  },
+  "simplestories_valid": {
+    "storie": 21371,
+    "token": 6263103
+  },
+  "cosmopedia_valid": {
+    "storie": 38915,
+    "token": 23601267
+  },
+  "totale_pezzi": 36671644,
+  "totale_token": 4184120430,
+  "secondi": 1851
+}

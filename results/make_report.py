@@ -88,6 +88,20 @@ def tok_label(cfg):
     return "official" + (" (fp64 codes)" if cfg.get("encode_fp64") else "")
 
 
+def data_label(cfg):
+    """Training data of a run: TinyStories, or the mixed dataset of v0.3 with its selection of pieces."""
+    d = cfg.get("data") or {}
+    base = os.path.basename(str(d.get("dir", "")).replace("\\", "/").rstrip("/"))
+    name = {"tinystories": "TinyStories", "bpe8192": "mix"}.get(base, base)
+    if d.get("solo_fonte") is not None:
+        name += ": " + ["TinyStories", "SimpleStories", "Cosmopedia"][int(d["solo_fonte"])] + " only"
+    if d.get("solo_inizi"):
+        name += ", story openings"
+    if d.get("pesi_fonti"):
+        name += ", balanced sources"
+    return name
+
+
 def corruption(cfg):
     c = cfg.get("corruption", {})
     if not c.get("enabled", True):
@@ -124,7 +138,7 @@ for d in sorted(glob.glob(os.path.join(RUNS, "*"))):
          "resumed": sum(1 for e in ev if e.get("event") == "resume"),
          "minutes": minutes(ev), "peak_vram_gb": max([e.get("peak_vram_gb", 0) for e in trains] or [0]) or None,
          "seq_per_s": (sorted(e["seq_per_s"] for e in trains if "seq_per_s" in e) or [None])[len(trains) // 2] if trains else None,
-         "val_loss": evals[-1].get("val_loss") if evals else None,
+         "val_loss": evals[-1].get("val_loss") if evals else None, "data": data_label(cfg),
          "notes": "interrupted, kept for the record" if run.endswith("_interrotta") else
                   "cancelled, kept for the record" if run.endswith("_annullata") else ""}
     if stage == "tokenizer":
@@ -136,6 +150,7 @@ for d in sorted(glob.glob(os.path.join(RUNS, "*"))):
         r.update({"levels": tk.get("livelli"), "schema": spacing.get(tk.get("schema"), tk.get("schema")),
                   "init_from_data": bool(rim.get("init_dati")), "restart_until_step": rim.get("riavvio_fino_al_passo", 0),
                   "level0_norm": bool(tk.get("norma_livello0", True)),
+                  "code_corruption": bool(g(tk, "corruzione_codici.enabled", False)),
                   "token_accuracy": ex.get("acc_token"), "perfect_stories": ex.get("sequenze_perfette"),
                   "codes_used_mean": ex.get("codici_usati_media"), "codes_used_per_level": ex.get("codici_usati_per_livello"),
                   "tokenizer": "", "gen_ppl": None, "gen_ppl_std": None, "entropy": None})
@@ -150,7 +165,7 @@ for d in sorted(glob.glob(os.path.join(RUNS, "*"))):
 
 # ---------------------------------------------------------------- CSV
 cols = ["run", "stage", "status", "steps", "last_step", "batch", "stories_seen", "seed", "lr", "warmup", "tokenizer", "gen_ppl",
-        "gen_ppl_std", "entropy", "val_loss", "minutes", "peak_vram_gb", "resumed", "notes"]
+        "gen_ppl_std", "entropy", "val_loss", "minutes", "peak_vram_gb", "resumed", "notes", "data"]
 with open(os.path.join(HERE, "runs_index.csv"), "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)
     w.writerow(cols)
@@ -183,6 +198,11 @@ A("- **Init from data** = codebooks initialised with k-means; **dead-code restar
   "batch, only up to the given step; **level-0 norm** = normalisation of the level-0 path.")
 A("- **Stories seen** = steps × batch. **Seed** is the training seed (model initialisation, corruption noise); the "
   "order of the training data is the same in every run.")
+A("- **Data** (v0.3): `TinyStories`, or `mix` = the mixed dataset of TinyStories, SimpleStories and Cosmopedia stories "
+  "cut into pieces of at most 128 tokens, where \"stories seen\" counts pieces. `mix: TinyStories only, story openings` "
+  "= only the pieces of the mix that open a TinyStories story. For every run on the mix, the validation loss is computed "
+  "on the first 4,096 rows of the mixed validation set (story openings of the three sources in turn), also when the run "
+  "trains on TinyStories openings only: it is not a TinyStories validation loss.")
 A("- **Min** is wall-clock time from the first to the last logged event, including validation, compilation and "
   "checkpoints, excluding time spent paused. A run resumed after an interruption counts the repeated steps twice. "
   "**VRAM** is the peak memory allocated by PyTorch, in GiB.")
@@ -191,14 +211,15 @@ A("- Run names are explained in `results/README.md`.")
 A("- Each run's exact settings are in `results/runs/<run>/config.yaml`.\n")
 
 A("## 1. Tokenizers\n")
-A("| Run | Levels | Steps × batch | Stories seen | Seed | Init from data | Dead-code restart until step | Level-0 norm | "
-  "Val loss | Token accuracy | Perfect stories | Codes in use (mean) | Min |")
-A("|---|---|---|---|---|---|---|---|---|---|---|---|---|")
+A("| Run | Data | Levels | Steps × batch | Stories seen | Seed | Init from data | Dead-code restart until step | Level-0 norm | "
+  "Code corruption | Val loss | Token accuracy | Perfect stories | Codes in use (mean) | Min |")
+A("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
 for r in sorted(toks, key=lambda r: (r["levels"], r["stories_seen"], r["run"])):
-    A(f"| `{r['run']}` | {r['levels']} ({r['schema']}) | {r['steps']:,} × {r['batch']:,} | {r['stories_seen']:,} | {r['seed']} | "
+    A(f"| `{r['run']}` | {r['data']} | {r['levels']} ({r['schema']}) | {r['steps']:,} × {r['batch']:,} | {r['stories_seen']:,} | {r['seed']} | "
       f"{'yes' if r['init_from_data'] else 'no'} | {r['restart_until_step'] or '-'} | {'yes' if r['level0_norm'] else 'no'} | "
-      f"{fmt(r['val_loss'], 4)} | {fmt(r['token_accuracy'], 4)} | {fmt(r['perfect_stories'], 3)} | {fmt(r['codes_used_mean'], 3)} | {fmt(r['minutes'], 0)} |")
-A("\nToken accuracy and perfect stories are measured on 4,096 validation stories after encoding and decoding. "
+      f"{'yes' if r['code_corruption'] else 'no'} | {fmt(r['val_loss'], 4)} | {fmt(r['token_accuracy'], 4)} | {fmt(r['perfect_stories'], 3)} | {fmt(r['codes_used_mean'], 3)} | {fmt(r['minutes'], 0)} |")
+A("\nToken accuracy and perfect stories are measured on 4,096 validation stories after encoding and decoding "
+  "(for tokenizers trained on the mix: story openings of the three sources in turn, truncated to 128 tokens). "
   "\"Codes in use\" is the fraction of the 4,096 codes of a level that appear at least once on those stories, "
   "averaged over levels.\n")
 
@@ -216,16 +237,18 @@ A("Grouped by tokenizer, then by stories seen. A generator on a 12-level tokeniz
   "the count changes with the number of levels (87.4M with 8, 89.8M with 16, 92.8M with 26, 96.9M with 40). "
   "Names containing `cicli<a>-<b>x<r>-<c>` are looped generators: a layers, then a block of b layers applied r times "
   "with shared weights, then c layers (4+2x2+4: 74.4M parameters; 4+4x2+4 and 4+4x3+4: 88.6M). `-cresce<k>` = the "
-  "repetitions after the first are switched on at step k; `-cresce<k2>-<k3>` = repetition 2 at step k2, 3 at step k3.\n")
+  "repetitions after the first are switched on at step k; `-cresce<k2>-<k3>` = repetition 2 at step k2, 3 at step k3. "
+  "Gen. PPL values of runs trained on different data are not comparable with each other: a generator trained on the mix "
+  "is scored on mixed-style text, one trained on TinyStories openings on TinyStories-style text.\n")
 groups = {}
 for r in done:
     groups.setdefault(r["tokenizer"], []).append(r)
 for tk in sorted(groups, key=tok_key):
     A(f"### Tokenizer: {tok_title(tk)}\n")
-    A("| Run | Stories seen | Steps × batch | Corruption | LR | Flex | Seed | Val loss | Gen. PPL | ± eval | Entropy | Min | VRAM GiB |")
-    A("|---|---|---|---|---|---|---|---|---|---|---|---|---|")
+    A("| Run | Data | Stories seen | Steps × batch | Corruption | LR | Flex | Seed | Val loss | Gen. PPL | ± eval | Entropy | Min | VRAM GiB |")
+    A("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
     for r in sorted(groups[tk], key=lambda r: (r["stories_seen"], r["corruption"], r["lr"], r["flex"], r["seed"], r["run"])):
-        A(f"| `{r['run']}` | {r['stories_seen']:,} | {r['steps']:,} × {r['batch']} | {r['corruption']} | {r['lr']:g} | "
+        A(f"| `{r['run']}` | {r['data']} | {r['stories_seen']:,} | {r['steps']:,} × {r['batch']} | {r['corruption']} | {r['lr']:g} | "
           f"{'yes' if r['flex'] else 'no'} | {r['seed']} | {fmt(r['val_loss'], 3)} | **{fmt(r['gen_ppl'])}** | {fmt(r['gen_ppl_std'])} | "
           f"{fmt(r['entropy'], 3)} | {fmt(r['minutes'], 0)} | {fmt(r['peak_vram_gb'], 1)} |")
     A("")

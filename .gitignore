@@ -15,6 +15,14 @@ venv/
 # Large local data (not part of the repository)
 /data/raw/
 /data/processed/
+# Mixed dataset of v0.3: extracted texts, the BPE you train, tokenised pieces (data/mix/base/ stays in the repository)
+/data/mix/testi/
+/data/mix/bpe/
+/data/mix/bpe8192/
+*.parquet
+*.tmp
+# Settings of one machine (optional GPU memory cap)
+configs/locale.yaml
 /artifacts/
 /third_party/ncm/
 /runs/

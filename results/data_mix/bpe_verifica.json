@@ -1,0 +1,23 @@
+{
+  "campione_quota": 0.1095130357187052,
+  "verifica": {
+    "tinystories": {
+      "storie": 666,
+      "codifiche_diverse": 0,
+      "token_medi": 199.8,
+      "caratteri_per_token": 3.94
+    },
+    "simplestories": {
+      "storie": 666,
+      "codifiche_diverse": 0,
+      "token_medi": 288.0,
+      "caratteri_per_token": 4.231
+    },
+    "cosmopedia": {
+      "storie": 666,
+      "codifiche_diverse": 0,
+      "token_medi": 605.5,
+      "caratteri_per_token": 4.494
+    }
+  }
+}

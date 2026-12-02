@@ -1,0 +1,45 @@
+[nome] mytok-12std-dati-rv-mix_122880000_480000x256_s42
+VQVAE, Total parameter count: 36.43M
+VQVAE, Non embedding parameter count: 33.24M
+[tokenizer] 12 livelli (ufficiale), 641 codici per storia, 641 posizioni per il generatore: [1, 8, 16, 24, 32, 40, 52, 64, 76, 92, 108, 128]
+[W1124 23:57:12.939065545 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 956301312 bytes (free: 594804736, total: 12486836224).
+[W1124 23:57:14.691665468 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1610612736 bytes (free: 683540480, total: 12486836224).
+[tokenizer] codebook inizializzati dai dati (8192 storie)
+passo 200/480000 loss 7.5563 lr 5.21e-05 gnorm 0.80 774 seq/s GPU 64°C 278.39W
+passo 400/480000 loss 7.2077 lr 1.04e-04 gnorm 0.92 813 seq/s GPU 70°C 280.89W
+passo 600/480000 loss 3.2386 lr 1.56e-04 gnorm 0.73 848 seq/s GPU 72°C 290.61W
+passo 800/480000 loss 3.9838 lr 2.08e-04 gnorm 0.77 851 seq/s GPU 72°C 288.09W
+[checkpoint] passo 967 salvato (periodico, 0.5s)
+passo 1000/480000 loss 1.7555 lr 2.60e-04 gnorm 0.29 843 seq/s GPU 72°C 293.63W
+passo 1200/480000 loss 1.3693 lr 3.13e-04 gnorm 0.28 849 seq/s GPU 72°C 289.55W
+passo 1400/480000 loss 5.5172 lr 3.65e-04 gnorm 1.42 855 seq/s GPU 73°C 296.86W
+passo 1600/480000 loss 1.1628 lr 4.17e-04 gnorm 0.17 862 seq/s GPU 72°C 295.59W
+passo 1800/480000 loss 2.6704 lr 4.69e-04 gnorm 0.22 864 seq/s GPU 72°C 291.66W
+[checkpoint] passo 1970 salvato (periodico, 0.5s)
+passo 2000/480000 loss 1.0168 lr 5.00e-04 gnorm 0.08 838 seq/s GPU 73°C 292.05W
+passo 2200/480000 loss 0.9912 lr 5.00e-04 gnorm 0.07 871 seq/s GPU 72°C 294.52W
+passo 2400/480000 loss 0.9831 lr 5.00e-04 gnorm 0.07 877 seq/s GPU 73°C 293.93W
+passo 2600/480000 loss 0.9440 lr 5.00e-04 gnorm 0.05 875 seq/s GPU 72°C 295.38W
+passo 2800/480000 loss 1.6973 lr 5.00e-04 gnorm 0.18 868 seq/s GPU 72°C 291.15W
+[checkpoint] passo 2990 salvato (periodico, 0.5s)
+passo 3000/480000 loss 7.3215 lr 5.00e-04 gnorm 0.49 864 seq/s GPU 72°C 291.83W
+passo 3200/480000 loss 0.9550 lr 5.00e-04 gnorm 0.04 867 seq/s GPU 73°C 294.12W
+passo 3400/480000 loss 0.9409 lr 5.00e-04 gnorm 0.05 856 seq/s GPU 73°C 294.39W
+passo 3600/480000 loss 0.9471 lr 5.00e-04 gnorm 0.04 829 seq/s GPU 72°C 292.72W
+passo 3800/480000 loss 4.6818 lr 5.00e-04 gnorm 0.38 847 seq/s GPU 73°C 294.68W
+[checkpoint] passo 3989 salvato (periodico, 0.5s)
+passo 4000/480000 loss 6.1855 lr 5.00e-04 gnorm 0.31 859 seq/s GPU 72°C 287.52W
+passo 4200/480000 loss 3.0766 lr 5.00e-04 gnorm 0.44 784 seq/s GPU 72°C 287.27W
+passo 4400/480000 loss 7.0086 lr 5.00e-04 gnorm 0.94 802 seq/s GPU 72°C 294.44W
+passo 4600/480000 loss 4.5462 lr 5.00e-04 gnorm 0.30 845 seq/s GPU 73°C 294.54W
+passo 4800/480000 loss 3.0602 lr 5.00e-04 gnorm 0.33 865 seq/s GPU 72°C 297.03W
+[checkpoint] passo 4965 salvato (periodico, 0.5s)
+passo 5000/480000 loss 2.3526 lr 5.00e-04 gnorm 0.27 873 seq/s GPU 73°C 296.91W
+passo 5200/480000 loss 2.9503 lr 5.00e-04 gnorm 0.26 842 seq/s GPU 70°C 271.41W
+passo 5400/480000 loss 0.9931 lr 5.00e-04 gnorm 0.03 771 seq/s GPU 70°C 281.0W
+passo 5600/480000 loss 0.9872 lr 5.00e-04 gnorm 0.03 812 seq/s GPU 71°C 290.95W
+passo 5800/480000 loss 5.4503 lr 5.00e-04 gnorm 0.36 845 seq/s GPU 72°C 293.44W
+[checkpoint] passo 5931 salvato (periodico, 0.5s)
+[checkpoint] passo 5979 salvato (pausa (file STOP), 1.4s)
+[pausa] fermato al passo 5979. Per riprendere rilancia lo stesso comando.
+paused

@@ -12,6 +12,9 @@ encode_fp64: false
 data:
   dir: data/raw/tinystories
   length: 128
+  pesi_fonti: null       # es. [1,1,1]: sorgenti bilanciate (dataset misto, 2026-11-24)
+  solo_fonte: null       # 0 tinystories, 1 simplestories, 2 cosmopedia
+  solo_inizi: false      # solo i pezzi che iniziano una storia
   seed: 1234
   # Codici VQ pre-calcolati (data/build_codes.py). null = codifica a ogni passo.
   codes_file: null

@@ -20,6 +20,8 @@ from omegaconf import OmegaConf  # noqa: E402
 from common import PROJECT_ROOT  # noqa: E402
 from common.data import TrainStories  # noqa: E402
 from common.trainer import Trainer  # noqa: E402
+from common import gpu as _gpu  # noqa: E402
+_gpu.applica()   # limite di memoria GPU di questo PC (configs/locale.yaml), se impostato
 from generator.stage2 import P, build  # noqa: E402
 
 ap = argparse.ArgumentParser()
@@ -37,6 +39,10 @@ if a.run == "auto":
 from common.rundirs import run_dir as prepara_run_dir  # noqa: E402
 
 run_dir = prepara_run_dir(a.run)  # run nuove: sul disco indicato in configs/locale.yaml, collegate in runs/
+from common.trainer import _gia_attivo  # noqa: E402
+_gia_attivo(run_dir)   # se la stessa run è già in training, questo avvio si ferma qui (prima di toccare la GPU)
+with open(os.path.join(run_dir, "pid.txt"), "w") as _f:   # subito, così un secondo avvio la vede attiva
+    _f.write(str(os.getpid()))
 saved_cfg = os.path.join(run_dir, "config.yaml")
 if os.path.exists(saved_cfg):
     # Ripresa: si usa la config salvata alla prima partenza, per non cambiare il run a metà.
@@ -80,7 +86,8 @@ if codes_file:
     data = TrainCodes(P(codes_file), int(config.data.seed))
     assert data.length == int(config.data.length), "lunghezza dei codici diversa da data.length"
 else:
-    data = TrainStories(P(config.data.dir), int(config.data.length), int(config.data.seed))
+    from common.data import dati_train
+    data = dati_train(config)
 _tr["t"] = Trainer(run_dir, config, s.net, data, loss_fn, s.eval_fn, step_hook=s.crescita)
 status = _tr["t"].run()
 s.crescita(_tr["t"].step)   # anche se la ripresa trova il training già finito: export e storie con lo stato giusto

@@ -1,0 +1,6 @@
+# Separate environment used only to prepare the mixed dataset of v0.3 (data/mix/*.py): Python 3.12.
+# Versions used in the study (Ubuntu). The training environment is in requirements.txt.
+numpy==2.5.5
+pyarrow==26.0.1
+regex==2026.11.19
+tokenizers==0.23.3

@@ -1,0 +1,77 @@
+{
+  "data": "2026-11-30 21:48:45",
+  "risultati": {
+    "gen-mytok12std-dati-rv-mix-480000x256_5529600_43200x128_c50_lr1e-3_flex_s42": {
+      "campioni": 1280,
+      "posizioni": 128,
+      "fine_prima_di_128": 0.368,
+      "lunghezza_media": 103.3,
+      "testo_sotto_127_token": 0.4148,
+      "entropia": 4.037,
+      "entropia_campioni_interi": 4.3157,
+      "entropia_campioni_corti": 3.5582,
+      "parole": 97909,
+      "parole_raddoppiate": 0.0215
+    },
+    "gen-mytok12std-dati-rv-mix-480000x256_5529600_43200x128_c50_lr1e-3_flex_ts-inizi_s42": {
+      "campioni": 1280,
+      "posizioni": 128,
+      "fine_prima_di_128": 0.0305,
+      "lunghezza_media": 127.6,
+      "testo_sotto_127_token": 0.0312,
+      "entropia": 3.9891,
+      "entropia_campioni_interi": 3.9927,
+      "entropia_campioni_corti": 3.8755,
+      "parole": 131545,
+      "parole_raddoppiate": 0.0103
+    },
+    "gen-tokuff_5529600_43200x128_c50_lr1e-3_flex_s42": {
+      "campioni": 1280,
+      "posizioni": 128,
+      "fine_prima_di_128": 0.0672,
+      "lunghezza_media": 127.2,
+      "testo_sotto_127_token": 0.0625,
+      "entropia": 3.9533,
+      "entropia_campioni_interi": 3.9651,
+      "entropia_campioni_corti": 3.7891,
+      "parole": 131957,
+      "parole_raddoppiate": 0.0101
+    },
+    "gen-tokuff_409600_3200x128_c50_lr1e-3_flex_s42": {
+      "campioni": 1280,
+      "posizioni": 128,
+      "fine_prima_di_128": 0.0602,
+      "lunghezza_media": 127.1,
+      "testo_sotto_127_token": 0.0625,
+      "entropia": 3.9522,
+      "entropia_campioni_interi": 3.9619,
+      "entropia_campioni_corti": 3.7991,
+      "parole": 131333,
+      "parole_raddoppiate": 0.0199
+    },
+    "gen-tokuff_409600_3200x128_c50_lr1e-3_flex_s43": {
+      "campioni": 1280,
+      "posizioni": 128,
+      "fine_prima_di_128": 0.05,
+      "lunghezza_media": 127.2,
+      "testo_sotto_127_token": 0.0523,
+      "entropia": 3.9462,
+      "entropia_campioni_interi": 3.9546,
+      "entropia_campioni_corti": 3.7799,
+      "parole": 131540,
+      "parole_raddoppiate": 0.0191
+    },
+    "gen-mytok12std-dati-rv-mix-2400x256_51200_400x128_c50_lr1e-3_flex_s42": {
+      "campioni": 1280,
+      "posizioni": 128,
+      "fine_prima_di_128": 0.2313,
+      "lunghezza_media": 114.1,
+      "testo_sotto_127_token": 0.425,
+      "entropia": 3.9393,
+      "entropia_campioni_interi": 4.08,
+      "entropia_campioni_corti": 3.4716,
+      "parole": 107255,
+      "parole_raddoppiate": 0.0547
+    }
+  }
+}

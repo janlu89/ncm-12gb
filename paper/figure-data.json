@@ -292,5 +292,37 @@
     "values": [
       "62.46"
     ]
+  },
+  "long 5529600: official": {
+    "mean_gen_ppl": "18.66",
+    "runs": [
+      "gen-tokuff_5529600_43200x128_c50_lr1e-3_flex_s42"
+    ],
+    "values": [
+      "18.66"
+    ]
+  },
+  "long 5529600: bridge": {
+    "mean_gen_ppl": "20.59",
+    "runs": [
+      "gen-mytok12std-dati-rv-mix-480000x256_5529600_43200x128_c50_lr1e-3_flex_ts-inizi_s42"
+    ],
+    "values": [
+      "20.59"
+    ]
+  },
+  "long 5529600: mixed": {
+    "mean_gen_ppl": "184.54",
+    "runs": [
+      "gen-mytok12std-dati-rv-mix-480000x256_5529600_43200x128_c50_lr1e-3_flex_s42"
+    ],
+    "values": [
+      "184.54"
+    ]
+  },
+  "long 5529600: references": {
+    "real_tinystories_text": 8.57,
+    "authors_full_model": 16.58,
+    "real_mixed_text_random_pieces": 18.73
   }
 }

@@ -1,0 +1,34 @@
+Loading weights:   0%|          | 0/436 [00:00<?, ?it/s]Loading weights:  78%|███████▊  | 339/436 [00:00<00:00, 2441.66it/s]Loading weights: 100%|██████████| 436/436 [00:00<00:00, 2689.61it/s]
+[W1127 14:34:37.185492195 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 920649728 bytes (free: 195821568, total: 12486836224).
+[testo vero] tutto, pezzi a caso: Gen. PPL 8.57 ± 0.05, entropia 3.955 (21s)
+[testo vero] tutto, inizi di storia: Gen. PPL 8.57 ± 0.05, entropia 3.955 (20s)
+-> ./evaluation/results/genppl_testo_vero_tinystories.json
+[ciclo] 14:35 training NOI (gen-mytok12std-dati-rv-mix-480000x256_5529600_43200x128_c50_lr1e-3_flex_s42)
+[ciclo] 18:59 training NOI (gen-mytok12std-dati-rv-mix-480000x256_5529600_43200x128_c50_lr1e-3_flex_s42)
+[ciclo] 20:50 fermato: NOI non completato (codice -11, evento resume)
+[ciclo] tabella: ./runs/_cicli/2026-11-27_v03-generatori-lunghi.md
+[ciclo] 20:33 training NOI (gen-mytok12std-dati-rv-mix-480000x256_5529600_43200x128_c50_lr1e-3_flex_s42)
+[ciclo] 22:08 valutazione Gen. PPL di NOI
+--n 256 --bs 128 --out ./runs/gen-mytok12std-dati-rv-mix-480000x256_5529600_43200x128_c50_lr1e-3_flex_s42/eval/genppl/shard_0.pkl
+[gen_ppl] valutazione con GPT-2 large ...
+[gen_ppl] Gen. PPL 184.54 ± 16.17 | entropia 4.0370 | 1280 campioni | 45s -> ./runs/gen-mytok12std-dati-rv-mix-480000x256_5529600_43200x128_c50_lr1e-3_flex_s42/eval/genppl
+ 
+[ciclo] 22:08 training PONTE (gen-mytok12std-dati-rv-mix-480000x256_5529600_43200x128_c50_lr1e-3_flex_ts-inizi_s42)
+[ciclo] 02:53 fermato: PONTE non completato (codice 0, evento paused)
+[ciclo] tabella: ./runs/_cicli/2026-11-27_v03-generatori-lunghi.md
+[ciclo] 21:04 valutazione Gen. PPL di PONTE
+ --out ./runs/gen-mytok12std-dati-rv-mix-480000x256_5529600_43200x128_c50_lr1e-3_flex_ts-inizi_s42/eval/genppl/shard_0.pkl
+[gen_ppl] valutazione con GPT-2 large ...
+[gen_ppl] Gen. PPL 20.59 ± 0.38 | entropia 3.9891 | 1280 campioni | 45s -> ./runs/gen-mytok12std-dati-rv-mix-480000x256_5529600_43200x128_c50_lr1e-3_flex_ts-inizi_s42/eval/genppl
+ 
+[ciclo] 21:04 training LORO (gen-tokuff_5529600_43200x128_c50_lr1e-3_flex_s42)
+[ciclo] 02:07 fermato: LORO non completato (codice 0, evento paused)
+[ciclo] tabella: ./runs/_cicli/2026-11-27_v03-generatori-lunghi.md
+[ciclo] 16:33 training LORO (gen-tokuff_5529600_43200x128_c50_lr1e-3_flex_s42)
+[ciclo] 17:56 valutazione Gen. PPL di LORO
+00x128_c50_lr1e-3_flex_s42/export --shard 0 --nshards 1 --n 256 --bs 128 --out ./runs/gen-tokuff_5529600_43200x128_c50_lr1e-3_flex_s42/eval/genppl/shard_0.pkl
+[gen_ppl] valutazione con GPT-2 large ...
+[gen_ppl] Gen. PPL 18.66 ± 0.15 | entropia 3.9533 | 1280 campioni | 47s -> ./runs/gen-tokuff_5529600_43200x128_c50_lr1e-3_flex_s42/eval/genppl
+ 
+[ciclo] 17:57 completato
+[ciclo] tabella: ./runs/_cicli/2026-11-27_v03-generatori-lunghi.md

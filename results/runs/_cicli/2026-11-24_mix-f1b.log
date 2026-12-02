@@ -1,0 +1,159 @@
+[nome] mytok-12std-dati-rv-corr-mix_614400_2400x256_s42
+VQVAE, Total parameter count: 36.43M
+VQVAE, Non embedding parameter count: 33.24M
+[tokenizer] 12 livelli (ufficiale), 641 codici per storia, 641 posizioni per il generatore: [1, 8, 16, 24, 32, 40, 52, 64, 76, 92, 108, 128]
+[W1124 17:47:04.368347361 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 956301312 bytes (free: 654180352, total: 12486836224).
+[W1124 17:47:07.988060092 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1610612736 bytes (free: 735969280, total: 12486836224).
+[tokenizer] codebook inizializzati dai dati (8192 storie)
+passo 50/2400 loss 11.3764 lr 2.08e-04 gnorm 1.42 394 seq/s GPU 72°C 277.98W
+passo 100/2400 loss 8.1871 lr 4.17e-04 gnorm 0.49 397 seq/s GPU 73°C 276.41W
+passo 150/2400 loss 6.2084 lr 5.00e-04 gnorm 0.47 399 seq/s GPU 72°C 278.04W
+passo 200/2400 loss 9.5176 lr 4.99e-04 gnorm 1.86 401 seq/s GPU 73°C 276.37W
+passo 250/2400 loss 4.6298 lr 4.96e-04 gnorm 0.27 404 seq/s GPU 72°C 281.98W
+passo 300/2400 loss 8.1971 lr 4.93e-04 gnorm 0.75 405 seq/s GPU 72°C 282.04W
+passo 350/2400 loss 6.1970 lr 4.89e-04 gnorm 2.11 405 seq/s GPU 72°C 277.83W
+passo 400/2400 loss 9.2224 lr 4.84e-04 gnorm 1.94 406 seq/s GPU 71°C 282.15W
+passo 450/2400 loss 9.0043 lr 4.77e-04 gnorm 1.16 407 seq/s GPU 72°C 282.88W
+[checkpoint] passo 471 salvato (periodico, 0.5s)
+passo 500/2400 loss 3.2235 lr 4.70e-04 gnorm 0.30 400 seq/s GPU 71°C 284.39W
+passo 550/2400 loss 6.6007 lr 4.62e-04 gnorm 0.65 408 seq/s GPU 73°C 284.95W
+passo 600/2400 loss 3.0660 lr 4.53e-04 gnorm 0.30 409 seq/s GPU 72°C 291.04W
+passo 650/2400 loss 2.9772 lr 4.43e-04 gnorm 0.22 410 seq/s GPU 72°C 282.81W
+passo 700/2400 loss 2.8418 lr 4.32e-04 gnorm 0.21 410 seq/s GPU 72°C 287.26W
+passo 750/2400 loss 2.8962 lr 4.21e-04 gnorm 0.21 408 seq/s GPU 71°C 279.65W
+passo 800/2400 loss 4.5294 lr 4.09e-04 gnorm 0.44 410 seq/s GPU 73°C 285.15W
+[eval] passo 800: val_loss=0.3455 acc_token=0.9521 acc_token_senza_pad=0.9519 sequenze_perfette=0.03125 norma_codebook_max=19.6 norma_codebook_l0_mediana=19.6 codici_usati_media=0.3153 acc_per_livello=[0.06298, 0.08574, 0.12368, 0.18763, 0.26081, 0.30673, 0.38036, 0.5417, 0.62263, 0.70457, 0.7803, 0.95207] codici_usati_per_livello=[0.0037, 0.0093, 0.0308, 0.0833, 0.1802, 0.1895, 0.2803, 0.481, 0.5212, 0.5901, 0.5298, 0.8843]
+passo 850/2400 loss 2.8146 lr 3.96e-04 gnorm 0.20 316 seq/s GPU 72°C 289.89W
+passo 900/2400 loss 2.6772 lr 3.82e-04 gnorm 0.24 411 seq/s GPU 72°C 285.5W
+[checkpoint] passo 936 salvato (periodico, 0.5s)
+passo 950/2400 loss 2.8248 lr 3.68e-04 gnorm 0.15 404 seq/s GPU 72°C 286.07W
+passo 1000/2400 loss 2.6351 lr 3.54e-04 gnorm 0.26 410 seq/s GPU 72°C 285.2W
+passo 1050/2400 loss 4.8737 lr 3.39e-04 gnorm 0.47 407 seq/s GPU 72°C 282.69W
+passo 1100/2400 loss 5.1783 lr 3.25e-04 gnorm 0.43 404 seq/s GPU 71°C 284.12W
+passo 1150/2400 loss 7.8751 lr 3.09e-04 gnorm 1.86 411 seq/s GPU 71°C 284.96W
+passo 1200/2400 loss 2.5255 lr 2.94e-04 gnorm 0.25 412 seq/s GPU 72°C 285.42W
+passo 1250/2400 loss 2.6163 lr 2.78e-04 gnorm 0.23 406 seq/s GPU 72°C 284.28W
+passo 1300/2400 loss 2.5598 lr 2.63e-04 gnorm 0.14 414 seq/s GPU 72°C 284.31W
+passo 1350/2400 loss 2.5534 lr 2.47e-04 gnorm 0.12 415 seq/s GPU 72°C 291.04W
+passo 1400/2400 loss 6.5303 lr 2.32e-04 gnorm 0.47 415 seq/s GPU 72°C 283.71W
+[checkpoint] passo 1417 salvato (periodico, 0.5s)
+passo 1450/2400 loss 8.7475 lr 2.17e-04 gnorm 0.55 408 seq/s GPU 72°C 284.56W
+passo 1500/2400 loss 2.5512 lr 2.02e-04 gnorm 0.12 415 seq/s GPU 72°C 287.23W
+passo 1550/2400 loss 2.6134 lr 1.88e-04 gnorm 0.10 416 seq/s GPU 71°C 286.38W
+passo 1600/2400 loss 2.4858 lr 1.74e-04 gnorm 0.13 402 seq/s GPU 72°C 286.56W
+[eval] passo 1600: val_loss=0.165 acc_token=0.9749 acc_token_senza_pad=0.9748 sequenze_perfette=0.1191 norma_codebook_max=20.71 norma_codebook_l0_mediana=0.0005169 codici_usati_media=0.4341 acc_per_livello=[0.06573, 0.09498, 0.13654, 0.19268, 0.26916, 0.31673, 0.39766, 0.57068, 0.66016, 0.75218, 0.82677, 0.97488] codici_usati_per_livello=[0.0032, 0.0867, 0.1206, 0.1804, 0.3132, 0.3159, 0.4419, 0.7268, 0.7012, 0.7188, 0.6284, 0.9719]
+passo 1650/2400 loss 7.7096 lr 1.60e-04 gnorm 0.56 309 seq/s GPU 72°C 283.87W
+passo 1700/2400 loss 2.4429 lr 1.47e-04 gnorm 0.12 402 seq/s GPU 72°C 286.85W
+passo 1750/2400 loss 2.3077 lr 1.35e-04 gnorm 0.11 402 seq/s GPU 73°C 285.88W
+passo 1800/2400 loss 3.9216 lr 1.23e-04 gnorm 0.26 399 seq/s GPU 72°C 285.08W
+passo 1850/2400 loss 8.1086 lr 1.12e-04 gnorm 0.60 393 seq/s GPU 72°C 283.26W
+[checkpoint] passo 1875 salvato (periodico, 0.5s)
+passo 1900/2400 loss 2.4394 lr 1.02e-04 gnorm 0.11 386 seq/s GPU 71°C 282.79W
+passo 1950/2400 loss 8.3574 lr 9.21e-05 gnorm 0.48 393 seq/s GPU 72°C 288.47W
+passo 2000/2400 loss 2.4198 lr 8.35e-05 gnorm 0.11 391 seq/s GPU 72°C 283.12W
+passo 2050/2400 loss 2.4780 lr 7.58e-05 gnorm 0.12 393 seq/s GPU 71°C 280.05W
+passo 2100/2400 loss 2.3753 lr 6.91e-05 gnorm 0.10 393 seq/s GPU 71°C 283.3W
+passo 2150/2400 loss 2.4107 lr 6.33e-05 gnorm 0.09 393 seq/s GPU 72°C 284.9W
+passo 2200/2400 loss 2.3320 lr 5.86e-05 gnorm 0.09 394 seq/s GPU 72°C 288.51W
+passo 2250/2400 loss 4.3080 lr 5.49e-05 gnorm 0.27 394 seq/s GPU 71°C 289.96W
+passo 2300/2400 loss 6.5187 lr 5.22e-05 gnorm 0.31 395 seq/s GPU 72°C 286.3W
+[checkpoint] passo 2336 salvato (periodico, 0.5s)
+passo 2350/2400 loss 4.2173 lr 5.06e-05 gnorm 0.37 388 seq/s GPU 73°C 286.17W
+passo 2400/2400 loss 2.3143 lr 5.00e-05 gnorm 0.12 396 seq/s GPU 71°C 285.0W
+[eval] passo 2400: val_loss=0.1047 acc_token=0.9834 acc_token_senza_pad=0.9834 sequenze_perfette=0.2195 norma_codebook_max=19.59 norma_codebook_l0_mediana=7.681e-22 codici_usati_media=0.4901 acc_per_livello=[0.07156, 0.09556, 0.1394, 0.19744, 0.27469, 0.32481, 0.40833, 0.58307, 0.67925, 0.77159, 0.84546, 0.9834] codici_usati_per_livello=[0.0037, 0.0396, 0.1265, 0.2156, 0.3967, 0.4502, 0.5833, 0.8586, 0.7771, 0.7776, 0.6721, 0.9805]
+[checkpoint] passo 2400 salvato (fine, 0.6s)
+VQVAE, Total parameter count: 36.43M
+VQVAE, Non embedding parameter count: 33.24M
+[export] ./runs/mytok-12std-dati-rv-corr-mix_614400_2400x256_s42/export: acc_token 0.98340, sequenze perfette 0.2195, codici uguali a upstream 1.000000, instabili 0.00022
+done
+[nome] mytok-12std-dati-rv-bil-mix_614400_2400x256_s42
+VQVAE, Total parameter count: 36.43M
+VQVAE, Non embedding parameter count: 33.24M
+[tokenizer] 12 livelli (ufficiale), 641 codici per storia, 641 posizioni per il generatore: [1, 8, 16, 24, 32, 40, 52, 64, 76, 92, 108, 128]
+[W1124 18:13:35.544044159 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 956301312 bytes (free: 594083840, total: 12486836224).
+[W1124 18:13:38.335097894 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1610612736 bytes (free: 761921536, total: 12486836224).
+[tokenizer] codebook inizializzati dai dati (8192 storie)
+passo 50/2400 loss 7.5089 lr 2.08e-04 gnorm 1.09 794 seq/s GPU 70°C 291.11W
+passo 100/2400 loss 4.8342 lr 4.17e-04 gnorm 0.56 839 seq/s GPU 71°C 283.22W
+passo 150/2400 loss 3.4586 lr 5.00e-04 gnorm 0.30 858 seq/s GPU 72°C 289.85W
+passo 200/2400 loss 6.4007 lr 4.99e-04 gnorm 0.98 858 seq/s GPU 72°C 290.32W
+passo 250/2400 loss 2.0743 lr 4.96e-04 gnorm 0.23 865 seq/s GPU 73°C 293.72W
+passo 300/2400 loss 6.1665 lr 4.93e-04 gnorm 0.97 865 seq/s GPU 73°C 289.51W
+passo 350/2400 loss 3.8150 lr 4.89e-04 gnorm 0.72 866 seq/s GPU 73°C 290.19W
+passo 400/2400 loss 6.7133 lr 4.84e-04 gnorm 0.61 862 seq/s GPU 73°C 294.32W
+passo 450/2400 loss 6.7534 lr 4.77e-04 gnorm 1.98 867 seq/s GPU 73°C 290.08W
+passo 500/2400 loss 1.3632 lr 4.70e-04 gnorm 0.14 868 seq/s GPU 73°C 289.49W
+passo 550/2400 loss 4.2224 lr 4.62e-04 gnorm 0.37 868 seq/s GPU 73°C 292.37W
+passo 600/2400 loss 1.2781 lr 4.53e-04 gnorm 0.14 872 seq/s GPU 74°C 290.42W
+passo 650/2400 loss 1.2093 lr 4.43e-04 gnorm 0.14 870 seq/s GPU 73°C 295.55W
+passo 700/2400 loss 1.1867 lr 4.32e-04 gnorm 0.12 867 seq/s GPU 73°C 295.35W
+passo 750/2400 loss 1.1737 lr 4.21e-04 gnorm 0.20 871 seq/s GPU 73°C 292.95W
+passo 800/2400 loss 2.4518 lr 4.09e-04 gnorm 0.25 872 seq/s GPU 73°C 293.68W
+[eval] passo 800: val_loss=0.4135 acc_token=0.9463 acc_token_senza_pad=0.9461 sequenze_perfette=0.07373 norma_codebook_max=19.6 norma_codebook_l0_mediana=19.6 codici_usati_media=0.306 acc_per_livello=[0.06013, 0.08495, 0.12666, 0.18929, 0.26744, 0.31529, 0.39371, 0.56594, 0.64825, 0.72923, 0.79964, 0.94629] codici_usati_per_livello=[0.0076, 0.0103, 0.032, 0.0933, 0.2036, 0.1973, 0.283, 0.4624, 0.4771, 0.5479, 0.5203, 0.8376]
+passo 850/2400 loss 1.1015 lr 3.96e-04 gnorm 0.11 529 seq/s GPU 73°C 298.58W
+passo 900/2400 loss 1.1544 lr 3.82e-04 gnorm 0.10 874 seq/s GPU 73°C 295.57W
+passo 950/2400 loss 1.1438 lr 3.68e-04 gnorm 0.19 873 seq/s GPU 74°C 299.78W
+[checkpoint] passo 977 salvato (periodico, 0.5s)
+passo 1000/2400 loss 1.0862 lr 3.54e-04 gnorm 0.09 838 seq/s GPU 73°C 291.57W
+passo 1050/2400 loss 3.0280 lr 3.39e-04 gnorm 0.33 867 seq/s GPU 72°C 293.34W
+passo 1100/2400 loss 3.0044 lr 3.25e-04 gnorm 0.45 872 seq/s GPU 72°C 292.26W
+passo 1150/2400 loss 5.7739 lr 3.09e-04 gnorm 0.71 872 seq/s GPU 73°C 297.31W
+passo 1200/2400 loss 1.0599 lr 2.94e-04 gnorm 0.09 866 seq/s GPU 72°C 283.66W
+passo 1250/2400 loss 1.0631 lr 2.78e-04 gnorm 0.10 883 seq/s GPU 72°C 296.46W
+passo 1300/2400 loss 1.0218 lr 2.63e-04 gnorm 0.09 882 seq/s GPU 72°C 294.48W
+passo 1350/2400 loss 1.0432 lr 2.47e-04 gnorm 0.06 882 seq/s GPU 72°C 296.36W
+passo 1400/2400 loss 4.1586 lr 2.32e-04 gnorm 0.31 874 seq/s GPU 72°C 292.85W
+passo 1450/2400 loss 6.4177 lr 2.17e-04 gnorm 0.55 880 seq/s GPU 72°C 295.05W
+passo 1500/2400 loss 1.0333 lr 2.02e-04 gnorm 0.08 882 seq/s GPU 72°C 293.04W
+passo 1550/2400 loss 1.0039 lr 1.88e-04 gnorm 0.06 878 seq/s GPU 72°C 296.47W
+passo 1600/2400 loss 1.0193 lr 1.74e-04 gnorm 0.07 885 seq/s GPU 72°C 296.39W
+[eval] passo 1600: val_loss=0.2125 acc_token=0.9697 acc_token_senza_pad=0.9696 sequenze_perfette=0.2146 norma_codebook_max=20.92 norma_codebook_l0_mediana=0.0005169 codici_usati_media=0.4245 acc_per_livello=[0.07546, 0.0984, 0.14101, 0.20024, 0.27926, 0.33075, 0.41723, 0.60054, 0.69026, 0.77668, 0.84582, 0.96971] codici_usati_per_livello=[0.0037, 0.0813, 0.1406, 0.2043, 0.3252, 0.3118, 0.4221, 0.6729, 0.6472, 0.6846, 0.634, 0.9668]
+passo 1650/2400 loss 5.6063 lr 1.60e-04 gnorm 0.43 534 seq/s GPU 73°C 298.51W
+passo 1700/2400 loss 0.9685 lr 1.47e-04 gnorm 0.19 878 seq/s GPU 72°C 294.3W
+passo 1750/2400 loss 0.9874 lr 1.35e-04 gnorm 0.08 861 seq/s GPU 73°C 298.93W
+passo 1800/2400 loss 2.0041 lr 1.23e-04 gnorm 0.20 861 seq/s GPU 73°C 295.05W
+passo 1850/2400 loss 5.9484 lr 1.12e-04 gnorm 0.36 861 seq/s GPU 73°C 297.22W
+passo 1900/2400 loss 0.9676 lr 1.02e-04 gnorm 0.05 861 seq/s GPU 72°C 297.12W
+passo 1950/2400 loss 6.4794 lr 9.21e-05 gnorm 0.33 859 seq/s GPU 72°C 296.02W
+[checkpoint] passo 1966 salvato (periodico, 0.4s)
+passo 2000/2400 loss 0.9468 lr 8.35e-05 gnorm 0.06 834 seq/s GPU 73°C 297.74W
+passo 2050/2400 loss 0.9525 lr 7.58e-05 gnorm 0.06 866 seq/s GPU 73°C 295.4W
+passo 2100/2400 loss 0.9231 lr 6.91e-05 gnorm 0.06 832 seq/s GPU 72°C 291.21W
+passo 2150/2400 loss 0.9517 lr 6.33e-05 gnorm 0.07 856 seq/s GPU 72°C 296.51W
+passo 2200/2400 loss 0.9261 lr 5.86e-05 gnorm 0.06 871 seq/s GPU 73°C 296.43W
+passo 2250/2400 loss 2.4951 lr 5.49e-05 gnorm 0.21 864 seq/s GPU 73°C 295.1W
+passo 2300/2400 loss 4.4226 lr 5.22e-05 gnorm 0.30 894 seq/s GPU 72°C 297.49W
+passo 2350/2400 loss 2.4143 lr 5.06e-05 gnorm 0.21 892 seq/s GPU 72°C 298.12W
+passo 2400/2400 loss 0.9160 lr 5.00e-05 gnorm 0.07 894 seq/s GPU 73°C 296.31W
+[eval] passo 2400: val_loss=0.147 acc_token=0.9786 acc_token_senza_pad=0.9785 sequenze_perfette=0.3081 norma_codebook_max=19.59 norma_codebook_l0_mediana=7.708e-22 codici_usati_media=0.4758 acc_per_livello=[0.07912, 0.10118, 0.14609, 0.20476, 0.286, 0.34028, 0.42791, 0.61354, 0.70814, 0.79466, 0.86063, 0.97857] codici_usati_per_livello=[0.0027, 0.0454, 0.1389, 0.2234, 0.3818, 0.4153, 0.5354, 0.8154, 0.72, 0.7571, 0.6899, 0.9844]
+[checkpoint] passo 2400 salvato (fine, 0.5s)
+VQVAE, Total parameter count: 36.43M
+VQVAE, Non embedding parameter count: 33.24M
+[export] ./runs/mytok-12std-dati-rv-bil-mix_614400_2400x256_s42/export: acc_token 0.97857, sequenze perfette 0.3081, codici uguali a upstream 1.000000, instabili 0.00032
+done
+[ciclo] 18:26 training CORR (gen-mytok12std-dati-rv-corr-mix-2400x256_51200_400x128_c50_lr1e-3_flex_s42)
+[ciclo] 18:37 valutazione Gen. PPL di CORR
+1 --n 256 --bs 128 --out ./runs/gen-mytok12std-dati-rv-corr-mix-2400x256_51200_400x128_c50_lr1e-3_flex_s42/eval/genppl/shard_0.pkl
+[gen_ppl] valutazione con GPT-2 large ...
+[gen_ppl] Gen. PPL 660.16 ± 34.97 | entropia 3.8605 | 1280 campioni | 45s -> ./runs/gen-mytok12std-dati-rv-corr-mix-2400x256_51200_400x128_c50_lr1e-3_flex_s42/eval/genppl
+ 
+[ciclo] 18:38 training BIL (gen-mytok12std-dati-rv-bil-mix-2400x256_51200_400x128_c50_lr1e-3_flex_s42)
+[ciclo] 18:50 valutazione Gen. PPL di BIL
+ 1 --n 256 --bs 128 --out ./runs/gen-mytok12std-dati-rv-bil-mix-2400x256_51200_400x128_c50_lr1e-3_flex_s42/eval/genppl/shard_0.pkl
+[gen_ppl] valutazione con GPT-2 large ...
+[gen_ppl] Gen. PPL 1052.17 ± 45.30 | entropia 3.9690 | 1280 campioni | 45s -> ./runs/gen-mytok12std-dati-rv-bil-mix-2400x256_51200_400x128_c50_lr1e-3_flex_s42/eval/genppl
+ 
+[ciclo] 18:50 training TS_2400 (gen-mytok12std-dati-rv-mix-2400x256_51200_400x128_c50_lr1e-3_flex_ts-inizi_s42)
+[ciclo] 19:02 valutazione Gen. PPL di TS_2400
+56 --bs 128 --out ./runs/gen-mytok12std-dati-rv-mix-2400x256_51200_400x128_c50_lr1e-3_flex_ts-inizi_s42/eval/genppl/shard_0.pkl
+[gen_ppl] valutazione con GPT-2 large ...
+[gen_ppl] Gen. PPL 141.45 ± 0.94 | entropia 3.8403 | 1280 campioni | 44s -> ./runs/gen-mytok12std-dati-rv-mix-2400x256_51200_400x128_c50_lr1e-3_flex_ts-inizi_s42/eval/genppl
+ 
+[ciclo] 19:02 training TS_38k (gen-mytok12std-dati-rv-mix-38400x256_51200_400x128_c50_lr1e-3_flex_ts-inizi_s42)
+[ciclo] 19:14 valutazione Gen. PPL di TS_38k
+ --bs 128 --out ./runs/gen-mytok12std-dati-rv-mix-38400x256_51200_400x128_c50_lr1e-3_flex_ts-inizi_s42/eval/genppl/shard_0.pkl
+[gen_ppl] valutazione con GPT-2 large ...
+[gen_ppl] Gen. PPL 204.75 ± 4.25 | entropia 3.9620 | 1280 campioni | 44s -> ./runs/gen-mytok12std-dati-rv-mix-38400x256_51200_400x128_c50_lr1e-3_flex_ts-inizi_s42/eval/genppl
+ 
+[ciclo] 19:15 completato
+[ciclo] tabella: ./runs/_cicli/2026-11-24_mix-f1b.md

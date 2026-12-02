@@ -1,0 +1,22 @@
+# v0.3, fase 1, parte B (2026-11-24): ricetta del tokenizer sul dataset misto e aggancio a TinyStories.
+# Tokenizer brevi (2.400 passi x 256, R12, 12 livelli) con codici corrotti nel training (CORR) e con sorgenti bilanciate
+# (BIL), lanciati prima di questo ciclo. Generatore standard sul mix sopra ciascuno. Aggancio: generatore allenato solo
+# sugli inizi delle storie TinyStories (data.solo_fonte=0, data.solo_inizi=true) sopra i tokenizer del mix a 2.400 e 38.400
+# passi, da confrontare con i tokenizer TinyStories della v0.1. Regola: docs/esperimenti/2026-11-24_mix-f1b-ricetta.md
+nome: 2026-11-24_mix-f1b
+riferimento: L12
+rumore: [L12, L12_s43]
+base_overrides:
+  - train.steps=400
+  - train.accum=8
+  - train.warmup=20
+  - train.eval_every=200
+  - train.log_every=10
+  - train.keep_ckpts=1
+runs:
+  - {id: L12, run: gen-mytok12std-dati-rv-mix-2400x256_51200_400x128_c50_lr1e-3_flex_s42, descr: "12 livelli, 2.400 passi (fase 1A)", overrides: [train.seed=42]}
+  - {id: L12_s43, run: gen-mytok12std-dati-rv-mix-2400x256_51200_400x128_c50_lr1e-3_flex_s43, descr: "12 livelli, 2.400 passi, seed 43 (fase 1A)", overrides: [train.seed=43]}
+  - {id: CORR, descr: "codici corrotti nel training del tokenizer", overrides: [train.seed=42, base_config=runs/mytok-12std-dati-rv-corr-mix_614400_2400x256_s42/export/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4]}
+  - {id: BIL, descr: "tokenizer allenato con sorgenti bilanciate", overrides: [train.seed=42, base_config=runs/mytok-12std-dati-rv-bil-mix_614400_2400x256_s42/export/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4]}
+  - {id: TS_2400, descr: "aggancio: solo inizi TinyStories, tokenizer mix 2.400 passi", overrides: [train.seed=42, base_config=runs/mytok-12std-dati-rv-mix_614400_2400x256_s42/export/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4, data.solo_fonte=0, data.solo_inizi=true]}
+  - {id: TS_38k, descr: "aggancio: solo inizi TinyStories, tokenizer mix 38.400 passi", overrides: [train.seed=42, base_config=runs/mytok-12std-dati-rv-mix_9830400_38400x256_s42/export/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4, data.solo_fonte=0, data.solo_inizi=true]}

@@ -69,10 +69,38 @@ def build(config, dev="cuda"):
           f"{posizioni_generatore(levels)} posizioni per il generatore: {levels}", flush=True)
 
     # ---------- loss: ricostruzione (padding incluso) + termini VQ ----------
+    corr = config.tokenizer.get("corruzione_codici") or {}
+    corr_on = bool(corr.get("enabled", False))
+    corr_basso, corr_alto = float(corr.get("basso", 0.0)), float(corr.get("alto", 1.0))
+    corr_peso, corr_salta0 = float(corr.get("peso", 0.5)), bool(corr.get("salta_livello0", True))
+
+    @torch.no_grad()
+    def corrompi(codes):
+        """ Codici sbagliati di proposito (2026-11-24, come ja-ncm / config LM1B degli autori): in ogni storia una
+        frazione r ~ U(basso, alto) dei codici di ogni livello (escluso il livello 0) diventa un codice a caso. """
+        r = corr_basso + (corr_alto - corr_basso) * torch.rand(codes.shape[0], 1, device=codes.device)
+        out, off = codes.clone(), 0
+        for k, (lv, v) in enumerate(zip(vq.levels, vq.vqvae_vocab_sizes)):
+            if not (k == 0 and corr_salta0):
+                seg = out[:, off:off + lv]
+                m = torch.rand(seg.shape, device=codes.device) < r
+                out[:, off:off + lv] = torch.where(m, torch.randint_like(seg, 0, int(v)), seg)
+            off += lv
+        return out
+
     def loss_fn(model, x):
         logits, vq_loss, *_ = model(x)
         ce = F.cross_entropy(logits.float().reshape(-1, logits.shape[-1]), x.reshape(-1))
-        return ce + vq_loss, {"ce": ce.detach(), "vq_loss": vq_loss.detach()}
+        if not corr_on:
+            return ce + vq_loss, {"ce": ce.detach(), "vq_loss": vq_loss.detach()}
+        # Ramo con codici corrotti: il decoder ricostruisce la storia da codici in parte sbagliati; ingresso
+        # straight-through (valori dei codici corrotti, gradiente verso l'encoder), peso `peso`.
+        z = model._encode_pre_quant(x).float()
+        with torch.no_grad(), torch.autocast("cuda", enabled=False):
+            z_c = vq.idx_to_zhats(corrompi(vq.z_to_idx(z.detach())), return_zlevels=False)[0][-1]
+        logits_c = model.decoder(z + (z_c - z).detach())
+        ce_c = F.cross_entropy(logits_c.float().reshape(-1, logits_c.shape[-1]), x.reshape(-1))
+        return ce + vq_loss + corr_peso * ce_c, {"ce": ce.detach(), "vq_loss": vq_loss.detach(), "ce_corrotti": ce_c.detach()}
 
     def dopo_passo(_step):
         vq.ema_step()
@@ -80,9 +108,9 @@ def build(config, dev="cuda"):
     @torch.no_grad()
     def init_dai_dati(n_storie=None):
         """ R1: codebook dai dati, su storie del train prese con un seed diverso da quello del training. """
-        from common.data import TrainStories
+        from common.data import dati_train
         n_storie = int(n_storie or rim.get("init_storie", 8192))
-        ds = TrainStories(P(config.data.dir), L, seed=int(config.data.seed) + 777)
+        ds = dati_train(config, seed_extra=777)   # stessa selezione dei dati del training
         era = net.training
         net.eval()
         z = torch.cat([net._encode_pre_quant(ds.next_batch(256).to(dev)).float() for _ in range(n_storie // 256)])

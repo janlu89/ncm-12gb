@@ -1,0 +1,22 @@
+# v0.3, analisi del tokenizer lungo (2026-11-24): perché il tokenizer del mix a 38.400 passi dà testo
+# peggiore di quello a 2.400? Generatori brevi sulle copie dello stesso tokenizer ai passi 9.600 e 19.200 (stessa run,
+# learning rate ancora alto: non equivalgono a training completi di quella durata), sul mix e sugli inizi TinyStories.
+# Regola: docs/esperimenti/2026-11-24_mix-tok-lungo.md
+nome: 2026-11-24_mix-tok-lungo
+riferimento: L12
+rumore: [L12, L12_s43]
+base_overrides:
+  - train.steps=400
+  - train.accum=8
+  - train.warmup=20
+  - train.eval_every=200
+  - train.log_every=10
+  - train.keep_ckpts=1
+runs:
+  - {id: L12, run: gen-mytok12std-dati-rv-mix-2400x256_51200_400x128_c50_lr1e-3_flex_s42, descr: "tokenizer 2.400 passi (fase 1A)", overrides: [train.seed=42]}
+  - {id: L12_s43, run: gen-mytok12std-dati-rv-mix-2400x256_51200_400x128_c50_lr1e-3_flex_s43, descr: "tokenizer 2.400 passi, seed 43 (fase 1A)", overrides: [train.seed=43]}
+  - {id: P9600, descr: "copia al passo 9.600 del tokenizer lungo", overrides: [train.seed=42, base_config=runs/mytok-12std-dati-rv-mix_9830400_38400x256_s42/export/passo_00009600/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4]}
+  - {id: P19200, descr: "copia al passo 19.200 del tokenizer lungo", overrides: [train.seed=42, base_config=runs/mytok-12std-dati-rv-mix_9830400_38400x256_s42/export/passo_00019200/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4]}
+  - {id: L12_38k, run: gen-mytok12std-dati-rv-mix-38400x256_51200_400x128_c50_lr1e-3_flex_s42, descr: "tokenizer 38.400 passi (fase 1A)", overrides: [train.seed=42]}
+  - {id: TS_P9600, descr: "inizi TinyStories, copia al passo 9.600", overrides: [train.seed=42, base_config=runs/mytok-12std-dati-rv-mix_9830400_38400x256_s42/export/passo_00009600/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4, data.solo_fonte=0, data.solo_inizi=true]}
+  - {id: TS_P19200, descr: "inizi TinyStories, copia al passo 19.200", overrides: [train.seed=42, base_config=runs/mytok-12std-dati-rv-mix_9830400_38400x256_s42/export/passo_00019200/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4, data.solo_fonte=0, data.solo_inizi=true]}

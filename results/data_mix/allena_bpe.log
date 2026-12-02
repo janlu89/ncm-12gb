@@ -1,0 +1,7 @@
+campione: 11.0% delle storie di ogni sorgente (~2.0 GB)
+allenato in 221 s, vocabolario 8192
+pickle scritti: vocabolario 8192, fusioni 7934
+verifica tinystories: {'storie': 666, 'codifiche_diverse': 0, 'token_medi': 199.8, 'caratteri_per_token': 3.94}
+verifica simplestories: {'storie': 666, 'codifiche_diverse': 0, 'token_medi': 288.0, 'caratteri_per_token': 4.231}
+verifica cosmopedia: {'storie': 666, 'codifiche_diverse': 0, 'token_medi': 605.5, 'caratteri_per_token': 4.494}
+fatto

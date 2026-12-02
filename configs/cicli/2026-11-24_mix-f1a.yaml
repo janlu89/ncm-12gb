@@ -1,0 +1,20 @@
+# v0.3, fase 1, parte A (2026-11-24): livelli del tokenizer sul dataset misto.
+# Tokenizer brevi (2.400 passi x 256, ricetta R12) a 8, 12 e 16 livelli, lanciati prima di questo ciclo; generatore
+# standard (51.200 pezzi, ricetta migliore) sopra ciascuno. Ancora: lo stesso generatore sul tokenizer del mix a 38.400 passi.
+# Regola: docs/esperimenti/2026-11-24_mix-f1a-livelli.md
+nome: 2026-11-24_mix-f1a
+riferimento: L12
+rumore: [L12, L12_s43]
+base_overrides:
+  - train.steps=400
+  - train.accum=8
+  - train.warmup=20
+  - train.eval_every=200
+  - train.log_every=10
+  - train.keep_ckpts=1
+runs:
+  - {id: L12, descr: "12 livelli, 2.400 passi", overrides: [train.seed=42, base_config=runs/mytok-12std-dati-rv-mix_614400_2400x256_s42/export/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4]}
+  - {id: L12_s43, descr: "12 livelli, 2.400 passi, generatore seed 43", overrides: [train.seed=43, base_config=runs/mytok-12std-dati-rv-mix_614400_2400x256_s42/export/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4]}
+  - {id: L8, descr: "8 livelli, 2.400 passi", overrides: [train.seed=42, base_config=runs/mytok-8lin-dati-rv-mix_614400_2400x256_s42/export/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4]}
+  - {id: L16, descr: "16 livelli, 2.400 passi", overrides: [train.seed=42, base_config=runs/mytok-16lin-dati-rv-mix_614400_2400x256_s42/export/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4, train.micro_batch=8, train.accum=16, eval.batch=16, eval.encode_batch=64]}
+  - {id: L12_38k, descr: "12 livelli, 38.400 passi (ancora)", overrides: [train.seed=42, base_config=runs/mytok-12std-dati-rv-mix_9830400_38400x256_s42/export/config.yaml, data.dir=data/mix/bpe8192, data.codes_file=null, corruption.rate_first=0.5, corruption.rate_last=0.5, model_overrides.use_flex_attention=true, model_overrides.flex_block_size=64, train.lr=1.0e-3, train.min_lr=1.0e-4]}

@@ -1,0 +1,52 @@
+[ciclo] 20:52 training P9600 (gen-mytok12std-dati-rv-mix-38400x256-p9600_51200_400x128_c50_lr1e-3_flex_s42)
+[ciclo] 21:03 valutazione Gen. PPL di P9600
+n 256 --bs 128 --out ./runs/gen-mytok12std-dati-rv-mix-38400x256-p9600_51200_400x128_c50_lr1e-3_flex_s42/eval/genppl/shard_0.pkl
+[gen_ppl] valutazione con GPT-2 large ...
+[gen_ppl] Gen. PPL 960.32 ± 42.61 | entropia 3.9069 | 1280 campioni | 44s -> ./runs/gen-mytok12std-dati-rv-mix-38400x256-p9600_51200_400x128_c50_lr1e-3_flex_s42/eval/genppl
+ 
+[ciclo] 21:04 training P19200 (gen-mytok12std-dati-rv-mix-38400x256-p19200_51200_400x128_c50_lr1e-3_flex_s42)
+[ciclo] 21:16 valutazione Gen. PPL di P19200
+56 --bs 128 --out ./runs/gen-mytok12std-dati-rv-mix-38400x256-p19200_51200_400x128_c50_lr1e-3_flex_s42/eval/genppl/shard_0.pkl
+[gen_ppl] valutazione con GPT-2 large ...
+[gen_ppl] Gen. PPL 1071.72 ± 34.27 | entropia 3.9625 | 1280 campioni | 44s -> ./runs/gen-mytok12std-dati-rv-mix-38400x256-p19200_51200_400x128_c50_lr1e-3_flex_s42/eval/genppl
+ 
+[ciclo] 21:16 training TS_P9600 (gen-mytok12std-dati-rv-mix-38400x256-p9600_51200_400x128_c50_lr1e-3_flex_ts-inizi_s42)
+[ciclo] 21:28 valutazione Gen. PPL di TS_P9600
+out ./runs/gen-mytok12std-dati-rv-mix-38400x256-p9600_51200_400x128_c50_lr1e-3_flex_ts-inizi_s42/eval/genppl/shard_0.pkl
+[gen_ppl] valutazione con GPT-2 large ...
+[gen_ppl] Gen. PPL 190.67 ± 2.14 | entropia 3.8816 | 1280 campioni | 43s -> ./runs/gen-mytok12std-dati-rv-mix-38400x256-p9600_51200_400x128_c50_lr1e-3_flex_ts-inizi_s42/eval/genppl
+ 
+[ciclo] 21:29 training TS_P19200 (gen-mytok12std-dati-rv-mix-38400x256-p19200_51200_400x128_c50_lr1e-3_flex_ts-inizi_s42)
+[ciclo] 21:40 valutazione Gen. PPL di TS_P19200
+t ./runs/gen-mytok12std-dati-rv-mix-38400x256-p19200_51200_400x128_c50_lr1e-3_flex_ts-inizi_s42/eval/genppl/shard_0.pkl
+[gen_ppl] valutazione con GPT-2 large ...
+[gen_ppl] Gen. PPL 200.32 ± 5.61 | entropia 3.9314 | 1280 campioni | 44s -> ./runs/gen-mytok12std-dati-rv-mix-38400x256-p19200_51200_400x128_c50_lr1e-3_flex_ts-inizi_s42/eval/genppl
+ 
+[ciclo] 21:41 completato
+[ciclo] tabella: ./runs/_cicli/2026-11-24_mix-tok-lungo.md
+Loading weights:   0%|          | 0/436 [00:00<?, ?it/s]Loading weights: 100%|██████████| 436/436 [00:00<00:00, 8322.03it/s]
+[W1124 21:41:19.536579224 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 817889280 bytes (free: 327745536, total: 12486836224).
+[W1124 21:41:31.984413401 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 882900992 bytes (free: 183042048, total: 12486836224).
+[W1124 21:41:34.893524748 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 901775360 bytes (free: 797507584, total: 12486836224).
+[testo vero] tutto, pezzi a caso: Gen. PPL 18.73 ± 0.67, entropia 4.225 (19s)
+[testo vero] tutto, inizi di storia: Gen. PPL 12.62 ± 0.22, entropia 4.259 (18s)
+[testo vero] tinystories, inizi di storia: Gen. PPL 8.40 ± 0.12, entropia 3.977 (18s)
+[W1124 21:42:22.670837072 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 914358272 bytes (free: 862519296, total: 12486836224).
+[testo vero] tinystories, pezzi a caso: Gen. PPL 10.50 ± 0.27, entropia 3.763 (18s)
+[testo vero] simplestories, inizi di storia: Gen. PPL 14.68 ± 0.27, entropia 4.200 (18s)
+[testo vero] simplestories, pezzi a caso: Gen. PPL 16.11 ± 0.15, entropia 4.012 (18s)
+[testo vero] cosmopedia, inizi di storia: Gen. PPL 15.13 ± 0.31, entropia 4.450 (17s)
+[W1124 21:43:33.463026689 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1029701632 bytes (free: 973602816, total: 12486836224).
+[testo vero] cosmopedia, pezzi a caso: Gen. PPL 22.51 ± 0.39, entropia 4.351 (18s)
+-> ./evaluation/results/genppl_testo_vero_bpe8192.json
+Loading weights:   0%|          | 0/436 [00:00<?, ?it/s]Loading weights: 100%|██████████| 436/436 [00:00<00:00, 8307.93it/s]
+[W1124 21:43:48.930322943 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 920649728 bytes (free: 315162624, total: 12486836224).
+[testo vero] tutto, pezzi a caso: Gen. PPL 8.57 ± 0.05, entropia 3.955 (19s)
+Traceback (most recent call last):
+  File "./evaluation/genppl_testo_vero.py", line 70, in <module>
+    ds = TrainStories(dati, a.length, seed=4242, **opz)
+  File "./common/data.py", line 44, in __init__
+    fonte = np.load(os.path.join(data_dir, "train_fonte.npy"))
+  File "~/venv/ncm/lib/python3.10/site-packages/numpy/lib/_npyio_impl.py", line 451, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+FileNotFoundError: [Errno 2] No such file or directory: './data/raw/tinystories/train_fonte.npy'

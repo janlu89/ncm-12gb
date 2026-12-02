@@ -1,0 +1,46 @@
+{
+  "passo": 2400,
+  "data": "2026-11-24 16:19:04",
+  "livelli": [
+    1,
+    19,
+    37,
+    55,
+    74,
+    92,
+    110,
+    128
+  ],
+  "schema": "lineare",
+  "codici_per_storia": 516,
+  "posizioni_generatore": 516,
+  "codici_uguali_a_upstream": 1.0,
+  "codici_instabili_batch256_vs_16": 0.00014004965487401932,
+  "val_loss": 0.12917423900216818,
+  "acc_token": 0.9799270629882812,
+  "acc_token_senza_pad": 0.9798716251883927,
+  "sequenze_perfette": 0.173095703125,
+  "norma_codebook_max": 19.593610763549805,
+  "norma_codebook_l0_mediana": 7.662532371499832e-22,
+  "codici_usati_media": 0.56085205078125,
+  "acc_per_livello": [
+    0.07566,
+    0.16168,
+    0.29901,
+    0.41973,
+    0.5595,
+    0.70079,
+    0.81181,
+    0.97993
+  ],
+  "codici_usati_per_livello": [
+    0.0051,
+    0.1216,
+    0.3408,
+    0.5957,
+    0.8281,
+    0.8508,
+    0.7634,
+    0.9812
+  ]
+}
