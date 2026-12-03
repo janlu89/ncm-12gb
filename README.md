@@ -19,7 +19,7 @@
 
 | Version | Date | What's new | Conclusions changed? | DOI |
 |:---|:---|:---|:---|:---|
-| **v0.3** | 2 Dec 2026 | Mixed dataset (TinyStories + SimpleStories + Cosmopedia stories) and its BPE; our tokenizer at the paper's exposure; three generators at 5.53M texts; short tests did not predict the long result on the mix | No; the 1.39× gap of v0.1 is qualified: 1.10× with the longer-trained mixed-data tokenizer and a long generator (reduced, not shown closed) | Assigned by Zenodo on release · all versions: [10.5281/zenodo.24408540](https://doi.org/10.5281/zenodo.24408540) |
+| **v0.3** | 2 Dec 2026 | Mixed dataset (TinyStories + SimpleStories + Cosmopedia stories) and its BPE; our tokenizer at the paper's exposure; three generators at 5.53M texts; short tests did not predict the long result on the mix | No; the 1.39× gap of v0.1 is qualified: 1.10× with the longer-trained mixed-data tokenizer and a long generator (reduced, not shown closed) | [10.5281/zenodo.24749412](https://doi.org/10.5281/zenodo.24749412) |
 | [v0.2](https://github.com/janlu89/ncm-12gb/tree/v0.2) | 23 Nov 2026 | Looped generator grown in depth; two negative tokenizer tests; WSD and descent-branch tooling (not yet used) | No; one finding added | [10.5281/zenodo.24478988](https://doi.org/10.5281/zenodo.24478988) |
 | [v0.1](https://github.com/janlu89/ncm-12gb/tree/v0.1) | 20 Nov 2026 (UTC), archived on Zenodo 21 Nov | Initial release: data-initialised codebooks, retuned short-budget recipe, remaining 1.39× tokenizer gap | — | [10.5281/zenodo.24408541](https://doi.org/10.5281/zenodo.24408541) |
 
@@ -265,7 +265,7 @@ The weights are on Hugging Face: **[huggingface.co/janlu89/ncm-12gb](https://hug
 
 ## Citation, credit and contact
 
-Meola, G. (2026). *Training a Next-Concept Model on a single 12 GB GPU* (v0.3, research note). Zenodo. https://doi.org/10.5281/zenodo.24408540
+Meola, G. (2026). *Training a Next-Concept Model on a single 12 GB GPU* (v0.3, research note). Zenodo. https://doi.org/10.5281/zenodo.24749412
 
 ```bibtex
 @misc{meola2026ncm12gb,
@@ -273,12 +273,12 @@ Meola, G. (2026). *Training a Next-Concept Model on a single 12 GB GPU* (v0.3, r
   title  = {Training a Next-Concept Model on a single 12 GB GPU},
   year   = {2026},
   note   = {v0.3, work in progress},
-  doi    = {10.5281/zenodo.24408540},
+  doi    = {10.5281/zenodo.24749412},
   url    = {https://github.com/janlu89/ncm-12gb}
 }
 ```
 
-The DOI above, [10.5281/zenodo.24408540](https://doi.org/10.5281/zenodo.24408540), always points to the latest version. The version-specific DOI of v0.3 is assigned by Zenodo on release; v0.2 is [10.5281/zenodo.24478988](https://doi.org/10.5281/zenodo.24478988) and v0.1 is [10.5281/zenodo.24408541](https://doi.org/10.5281/zenodo.24408541). [CITATION.cff](CITATION.cff) provides machine-readable citation metadata.
+The DOI above is for v0.3; [10.5281/zenodo.24408540](https://doi.org/10.5281/zenodo.24408540) always points to the latest version; v0.2 is [10.5281/zenodo.24478988](https://doi.org/10.5281/zenodo.24478988) and v0.1 is [10.5281/zenodo.24408541](https://doi.org/10.5281/zenodo.24408541). [CITATION.cff](CITATION.cff) provides machine-readable citation metadata.
 
 Built on [HazyResearch/ncm](https://github.com/HazyResearch/ncm) and the [NCM paper](https://arxiv.org/abs/2610.14162), with TinyStories data by Eldan and Li ([arXiv:2305.07759](https://arxiv.org/abs/2305.07759); licence CDLA-Sharing-1.0) as pre-tokenised by the NCM authors. *New in v0.3:* the mixed dataset also uses [SimpleStories](https://huggingface.co/datasets/SimpleStories/SimpleStories) (Finke et al., 2025, [arXiv:2504.09184](https://arxiv.org/abs/2504.09184); MIT) and the `stories` subset of [Cosmopedia](https://huggingface.co/datasets/HuggingFaceTB/cosmopedia) (Ben Allal et al., 2024; Apache-2.0); no dataset is redistributed here, see [data/mix/README.md](data/mix/README.md). Upstream attribution and its pinned revision are in [NOTICE](NOTICE) and [third_party/README.md](third_party/README.md). Code is released under [MIT](LICENSE); see the dataset cards for data terms.
 

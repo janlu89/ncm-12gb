@@ -735,7 +735,7 @@ with PdfPages(PDF, metadata=metadata) as pdf:
     p=Page(16,'Version history','10  Version history','This note is updated as new experiments finish. Each version keeps earlier results unless a correction is listed.')
     y=p.y
     y=p.table(['Version','Date','What’s new','Conclusions changed?','DOI'],[
-        ['v0.3','2 Dec 2026','Mixed dataset and its BPE; our tokenizer at the paper’s exposure; three generators at 5.53M texts (section 6); short tests did not predict the long result on the mix','No; the 1.39× gap is qualified: 1.10× in the long runs, reduced, not shown closed','Assigned on release; all versions 10.5281/zenodo.24408540'],
+        ['v0.3','2 Dec 2026','Mixed dataset and its BPE; our tokenizer at the paper’s exposure; three generators at 5.53M texts (section 6); short tests did not predict the long result on the mix','No; the 1.39× gap is qualified: 1.10× in the long runs, reduced, not shown closed','10.5281/zenodo.24749412'],
         ['v0.2','23 Nov 2026','Looped generator grown in depth (section 5); two negative tokenizer tests; WSD and descent-branch tooling, not yet used; upstream checkpoint revision pinned','No; one finding added','10.5281/zenodo.24478988'],
         ['v0.1','20 Nov 2026 (UTC); Zenodo 21 Nov','Initial release: data-initialised codebooks, short-budget recipe, remaining 1.39× tokenizer gap','—','10.5281/zenodo.24408541'],
     ],[38,58,200,96,CW-392],y,size=8.3,leading=11)

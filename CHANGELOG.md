@@ -4,7 +4,7 @@ All notable changes to this research note, its results and its code. The format 
 
 ## 0.3 — 2026-12-02
 
-DOI: assigned by Zenodo on release (all versions: [10.5281/zenodo.24408540](https://doi.org/10.5281/zenodo.24408540)).
+DOI: [10.5281/zenodo.24749412](https://doi.org/10.5281/zenodo.24749412) (all versions: [10.5281/zenodo.24408540](https://doi.org/10.5281/zenodo.24408540)).
 
 ### Findings added
 - **With a tokenizer trained here at the paper's exposure on mixed data, and generators trained 13.5 times longer, the Gen. PPL ratio to the official tokenizer is 1.10×: reduced, not shown closed** ([README section 5](README.md#5-a-mixed-dataset-a-tokenizer-at-the-papers-exposure-three-long-generators--new-in-v03); PDF section 6; EXPERIMENTS sections 23-27; section numbers below are those of EXPERIMENTS.md). Three standard 12-layer generators, improved recipe, 5,529,600 texts (43,200 steps × 128), seed 42: official tokenizer on TinyStories 18.66; our mixed-data tokenizer with a generator trained on the TinyStories story openings of the mix ("bridge") 20.59; our tokenizer with a generator trained on the whole mix 184.54 (mixed-style text, not comparable with the other two). v0.1 measured 1.39× and 1.62× with TinyStories-only tokenizers at shorter budgets. Rule fixed before the runs: closed at 1.05 or below, reduced below 1.39.
